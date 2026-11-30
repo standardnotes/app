@@ -11,20 +11,20 @@
     },
     "B6.Preferences.HomeServer.Error": {
       "Home server data location is not set.": [
-        "L'emplacement des données du serveur domestique n'est pas défini."
+        "L’emplacement des données du serveur domestique n’est pas défini."
       ]
     },
     "B6.Preferences.HomeServer.Info": {
       "Put this file inside your home server data location to restore your home server configuration.": [
-        "Placez ce fichier dans l'emplacement des données de votre serveur domestique pour restaurer la configuration de votre serveur domestique."
+        "Placez ce fichier dans le répertoire des données de votre serveur domestique pour restaurer sa configuration."
       ],
       "The values below are encrypted with a key created by the desktop application after installation. The key is stored in your secure device keychain.": [
-        "Les valeurs ci-dessous sont chiffrées avec une clé créée par l'application de bureau après l'installation. La clé est stockée dans le trousseau sécurisé de votre appareil."
+        "Les valeurs ci-dessous sont chiffrées à l’aide d’une clé générée par l’application de bureau après son installation. Cette clé est stockée dans le trousseau sécurisé de votre appareil."
       ]
     },
     "B8.MobileDesktopShared.Desktop.ContextMenu.Label": {
       "Learn Spelling": [
-        "Mémoriser l'orthographe"
+        "Mémoriser l’orthographe"
       ],
       "No Suggestions": [
         "Aucune suggestion"
@@ -32,43 +32,43 @@
     },
     "B8.MobileDesktopShared.Desktop.Error": {
       "Could not move directory contents: ${ errorMessage }": [
-        "Impossible de déplacer le contenu du dossier : ${ errorMessage }"
+        "Impossible de déplacer le contenu du dossier : ${ errorMessage }"
       ]
     },
     "B8.MobileDesktopShared.Desktop.Extensions.Error": {
       "The extension was not found on your system, possibly because it is still downloading. If the extension doesn't load, try uninstalling then reinstalling the extension.": [
-        "L'extension est introuvable sur votre système, peut-être parce qu'elle est encore en cours de téléchargement. Si l'extension ne se charge pas, essayez de la désinstaller puis de la réinstaller."
+        "L’extension est introuvable sur votre système. Elle est peut-être encore en cours de téléchargement. Si le problème persiste, désinstallez-la, puis réinstallez-la."
       ],
       "Unable to load extension. Please restart the application and try again. If the issue persists, try uninstalling then reinstalling the extension.": [
-        "Impossible de charger l'extension. Redémarrez l'application et réessayez. Si le problème persiste, essayez de désinstaller puis de réinstaller l'extension."
+        "Impossible de charger l’extension. Redémarrez l’application, puis réessayez. Si le problème persiste, désinstallez l’extension, puis réinstallez-la."
       ]
     },
     "B8.MobileDesktopShared.Desktop.Info": {
       "Directory contents moved successfully": [
-        "Le contenu du répertoire a été déplacé."
+        "Le contenu du répertoire a été déplacé"
       ],
       "Directory deleted successfully": [
         "Le répertoire a été supprimé."
       ],
       "Directory moved successfully": [
-        "Le répertoire a été déplacé."
+        "Le répertoire a été déplacé"
       ]
     },
     "B8.MobileDesktopShared.Desktop.Menu.Info": {
       "Last checked ${ dateString }": [
-        "Dernière vérification : ${ dateString }"
+        "Dernière vérification : ${ dateString }"
       ],
       "Latest Version: ${ number }": [
-        "Dernière version : ${ number }"
+        "Dernière version : ${ number }"
       ],
       "Version: ${ number }": [
-        "Version : ${ number }"
+        "Version : ${ number }"
       ],
       "Your menu bar preference has been saved. Please restart the application for the change to take effect.": [
-        "Votre préférence de barre de menus a été enregistrée. Veuillez redémarrer l'application pour que la modification prenne effet."
+        "Votre préférence concernant la barre de menus a été enregistrée. Redémarrez l’application pour appliquer la modification."
       ],
       "Your Version: ${ number }": [
-        "Votre version : ${ number }"
+        "Votre version : ${ number }"
       ]
     },
     "B8.MobileDesktopShared.Desktop.Menu.Label": {
@@ -91,13 +91,13 @@
         "Tout ramener au premier plan"
       ],
       "Check for Update": [
-        "Rechercher les mises à jour"
+        "Rechercher des mises à jour"
       ],
       "Checking for update…": [
-        "Recherche de mise à jour…"
+        "Recherche de mises à jour…"
       ],
       "Clear Cache and Reload": [
-        "Effacer le cache et recharger"
+        "Effacer le cache et actualiser"
       ],
       "Close": [
         "Fermer"
@@ -121,10 +121,10 @@
         "Téléchargement de la mise à jour…"
       ],
       "Edit": [
-        "Édition"
+        "Modifier"
       ],
       "Email Support": [
-        "Contacter le support par e-mail"
+        "Assistance e-mail"
       ],
       "Enable Automatic Backups": [
         "Activer les sauvegardes automatiques"
@@ -163,7 +163,7 @@
         "Ouvrir le répertoire de données"
       ],
       "Open Download Location": [
-        "Ouvrir l'emplacement de téléchargement"
+        "Ouvrir l’emplacement de téléchargement"
       ],
       "Paste": [
         "Coller"
@@ -196,7 +196,7 @@
         "Synthèse vocale"
       ],
       "Spellchecker Languages": [
-        "Langues du correcteur orthographique"
+        "Langues de correction orthographique"
       ],
       "Start Speaking": [
         "Commencer à parler"
@@ -208,7 +208,7 @@
         "Activer/désactiver les Outils de Développement"
       ],
       "Toggle Error Console": [
-        "Afficher/Masquer la console d'erreurs"
+        "Afficher/masquer la console d’erreurs"
       ],
       "Toggle Full Screen": [
         "Basculer en mode plein écran"
@@ -270,7 +270,7 @@
         "Sécurité"
       ],
       "Use password storage to store password": [
-        "Utiliser l'espace de stockage des mots de passe pour enregistrer le mot de passe"
+        "Utiliser le stockage des mots de passe pour enregistrer le mot de passe."
       ]
     },
     "B8.MobileDesktopShared.Desktop.Tray.Label": {
@@ -294,10 +294,10 @@
     },
     "B8.MobileDesktopShared.Desktop.Updates.Error": {
       "An error occurred while trying to download your update file. Please try again.": [
-        "Une erreur s'est produite lors du téléchargement de votre fichier de mise à jour. Nous vous invitons à réessayer."
+        "Une erreur s’est produite lors du téléchargement du fichier de mise à jour. Veuillez réessayer."
       ],
       "An issue occurred while checking for updates. Please try again.\nIf this issue persists please contact support with the following information: ${ description }": [
-        "Un problème est survenu lors de la recherche de mises à jour. Nous vous invitons à réessayer.\nSi ce problème persiste, veuillez contacter le support avec les informations suivantes : ${ description }"
+        "Un problème est survenu lors de la recherche de mises à jour. Veuillez réessayer.\nSi le problème persiste, contactez l’assistance en lui communiquant les informations suivantes : ${ description }"
       ]
     },
     "B8.MobileDesktopShared.Desktop.Updates.Info": {
@@ -305,22 +305,22 @@
         "Une nouvelle mise à jour (version ${ version }) est prête à être installée."
       ],
       "A new update is available (version ${ newVersion }). You can wait for the app to update itself, or manually download and install this update.": [
-        "Une nouvelle mise à jour est disponible (version ${ newVersion }). Vous pouvez attendre que l'application se mette à jour elle-même, ou télécharger et installer manuellement cette mise à jour."
+        "Une nouvelle version de l’application est disponible (version ${ newVersion }). Vous pouvez attendre son installation automatique ou télécharger la mise à jour et l’installer vous-même."
       ],
       "An update is ready to install, but your backups folder does not appear to contain a recent enough backup. Please download a backup manually before proceeding with the installation.": [
-        "Une mise à jour est prête à être installée, mais votre dossier de sauvegardes ne semble pas contenir une sauvegarde suffisamment récente. Téléchargez une sauvegarde manuellement avant de procéder à l'installation."
+        "Une mise à jour est prête à être installée, mais votre dossier de sauvegarde ne semble pas contenir de sauvegarde suffisamment récente. Téléchargez-en une manuellement avant de procéder à l’installation."
       ],
       "Automatic updates have been enabled. Please note that this functionality is currently in beta, and that you are advised to periodically check in and ensure you are running the latest version.": [
-        "Les mises à jour automatiques ont été activées. Veuillez noter que cette fonctionnalité est actuellement en version bêta et qu'il est recommandé de vérifier régulièrement que vous utilisez bien la dernière version."
+        "Les mises à jour automatiques ont été activées. Cette fonctionnalité étant encore en version bêta, nous vous recommandons de vérifier régulièrement que vous utilisez bien la dernière version de l’application."
       ],
       "Unknown": [
         "Inconnu"
       ],
       "You can download a backup from the Account menu in the bottom-left corner of the app.": [
-        "Vous pouvez télécharger une sauvegarde depuis le menu Compte, dans le coin inférieur gauche de l'application."
+        "Vous pouvez télécharger une sauvegarde depuis le menu « Compte », en bas à gauche de l’application."
       ],
       "Your backups folder is empty.": [
-        "Votre dossier de sauvegardes est vide."
+        "Votre dossier de sauvegarde est vide."
       ],
       "Your latest automatic backup is from ${ backupDateString }.": [
         "Votre dernière sauvegarde automatique date du ${ backupDateString }."
@@ -331,21 +331,21 @@
     },
     "B8.MobileDesktopShared.Desktop.Updates.Label": {
       "I have downloaded a backup, proceed with installation": [
-        "J'ai téléchargé une sauvegarde, procéder à l'installation"
+        "J’ai téléchargé une sauvegarde, procéder à l’installation"
       ]
     },
     "B8.MobileDesktopShared.Desktop.Updates.Title": {
       "Automatic Updates Enabled.": [
-        "Les mises à jour automatiques sont activées."
+        "Mises à jour automatiques activées."
       ],
       "Error Downloading": [
-        "Erreur lors du téléchargement"
+        "Erreur de téléchargement"
       ],
       "Finished checking for updates.": [
-        "La recherche de mises à jour est terminée."
+        "Vérification des mises à jour terminée."
       ],
       "Update Ready": [
-        "La mise à jour est prête."
+        "La mise à jour est prête"
       ]
     }
   }

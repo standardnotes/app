@@ -11,12 +11,12 @@
     },
     "B6.Preferences.HomeServer.Error": {
       "Home server data location is not set.": [
-        "ホームサーバーのデータの位置が設定されていません。"
+        "ホームサーバーのデータ保存場所が設定されていません。"
       ]
     },
     "B6.Preferences.HomeServer.Info": {
       "Put this file inside your home server data location to restore your home server configuration.": [
-        "ホームサーバーの構成を復元するには、このファイルをホームサーバーのデータ位置に配置してください。"
+        "ホームサーバーの構成を復元するには、このファイルをホームサーバーのデータの保存場所に配置してください。"
       ],
       "The values below are encrypted with a key created by the desktop application after installation. The key is stored in your secure device keychain.": [
         "以下の値は、インストール後にデスクトップアプリで作成されたキーによって暗号化されています。キーはデバイスのセキュアなキーチェーンに保管されています。"
@@ -32,43 +32,43 @@
     },
     "B8.MobileDesktopShared.Desktop.Error": {
       "Could not move directory contents: ${ errorMessage }": [
-        "ディレクトリの内容を移動できませんでした: ${ errorMessage }"
+        "ディレクトリの内容を移動できませんでした：${ errorMessage }"
       ]
     },
     "B8.MobileDesktopShared.Desktop.Extensions.Error": {
       "The extension was not found on your system, possibly because it is still downloading. If the extension doesn't load, try uninstalling then reinstalling the extension.": [
-        "プラグインがシステムに見つかりませんでした。まだダウンロード中の可能性があります。プラグインが読み込まれない場合は、一度アンインストールしてから再インストールしてください。"
+        "拡張機能がシステムに見つかりませんでした。まだダウンロード中の可能性があります。拡張機能が読み込まれない場合は、一度アンインストールしてから再インストールしてください。"
       ],
       "Unable to load extension. Please restart the application and try again. If the issue persists, try uninstalling then reinstalling the extension.": [
-        "プラグインを読み込めません。アプリを再起動してもう一度お試しください。問題が解決しない場合は、プラグインを一度アンインストールしてから再インストールしてください。"
+        "拡張機能を読み込めません。アプリを再起動してもう一度お試しください。問題が解決しない場合は、拡張機能を一度アンインストールしてから再インストールしてください。"
       ]
     },
     "B8.MobileDesktopShared.Desktop.Info": {
       "Directory contents moved successfully": [
-        "ディレクトリの内容が正常に移動されました。"
+        "ディレクトリの内容を移動しました。"
       ],
       "Directory deleted successfully": [
-        "ディレクトリが正常に削除されました。"
+        "ディレクトリを削除しました。"
       ],
       "Directory moved successfully": [
-        "ディレクトリが正常に移動されました。"
+        "ディレクトリを移動しました。"
       ]
     },
     "B8.MobileDesktopShared.Desktop.Menu.Info": {
       "Last checked ${ dateString }": [
-        "最終確認: ${ dateString }"
+        "最終確認：${ dateString }"
       ],
       "Latest Version: ${ number }": [
-        "最新バージョン: ${ number }"
+        "最新バージョン：${ number }"
       ],
       "Version: ${ number }": [
-        "バージョン: ${ number }"
+        "バージョン：${ number }"
       ],
       "Your menu bar preference has been saved. Please restart the application for the change to take effect.": [
         "メニューバーの設定が保存されました。変更を有効にするにはアプリを再起動してください。"
       ],
       "Your Version: ${ number }": [
-        "使用中のバージョン: ${ number }"
+        "使用中のバージョン：${ number }"
       ]
     },
     "B8.MobileDesktopShared.Desktop.Menu.Label": {
@@ -79,7 +79,7 @@
         "${ appName }について"
       ],
       "Actual Size": [
-        "実際のサイズ"
+        "等倍表示"
       ],
       "Automatic Updates Disabled": [
         "自動更新は無効化されています"
@@ -172,7 +172,7 @@
         "書式を統一して貼り付け"
       ],
       "Quit ${ appName }": [
-        "${ appName } を終了する"
+        "${ appName }を終了する"
       ],
       "Redo": [
         "やり直す"
@@ -229,7 +229,7 @@
         "表示"
       ],
       "View ${ versionNumber } Release Notes": [
-        "${ versionNumber } の更新情報を表示"
+        "${ versionNumber }の更新情報を表示"
       ],
       "Website": [
         "ウェブサイト"
@@ -238,7 +238,7 @@
         "ウィンドウ"
       ],
       "Zoom": [
-        "Zoom"
+        "ズーム"
       ],
       "Zoom In": [
         "拡大"
@@ -262,7 +262,7 @@
     },
     "B8.MobileDesktopShared.Desktop.Security.Info": {
       "${ AppName } will try to use your system's password storage facility to store your password the next time you start it.": [
-        "次回の起動時、${ AppName } はシステムのパスワード保存機能を使用してパスワードを保存しようとします。"
+        "次回の起動時、${ AppName }はシステムのパスワード保存機能を使用してパスワードを保存しようとします。"
       ]
     },
     "B8.MobileDesktopShared.Desktop.Security.Label": {
@@ -297,15 +297,15 @@
         "更新ファイルのダウンロード中にエラーが発生しました。もう一度お試しください。"
       ],
       "An issue occurred while checking for updates. Please try again.\nIf this issue persists please contact support with the following information: ${ description }": [
-        "更新の確認中に問題が発生しました。もう一度お試しください。\n問題が解決しない場合は、以下の情報を添えてサポートまでご連絡ください: ${ description }"
+        "更新の確認中に問題が発生しました。もう一度お試しください。\n問題が解決しない場合は、以下の情報を添えてサポートまでご連絡ください：${ description }"
       ]
     },
     "B8.MobileDesktopShared.Desktop.Updates.Info": {
       "A new update (version ${ version }) is ready to install.": [
-        "新しい更新(バージョン ${ version })のインストール準備ができました。"
+        "新しい更新（バージョン ${ version }）のインストール準備ができました。"
       ],
       "A new update is available (version ${ newVersion }). You can wait for the app to update itself, or manually download and install this update.": [
-        "新しい更新(バージョン ${ newVersion })が利用可能です。アプリが自動的に更新されるのを待つことも、この更新を手動でダウンロードしてインストールすることもできます。"
+        "新しい更新（バージョン ${ newVersion }）が利用可能です。アプリが自動的に更新されるのを待つことも、この更新を手動でダウンロードしてインストールすることもできます。"
       ],
       "An update is ready to install, but your backups folder does not appear to contain a recent enough backup. Please download a backup manually before proceeding with the installation.": [
         "更新のインストール準備ができていますが、バックアップフォルダーに十分新しいバックアップが含まれていないようです。インストールを続行する前に、バックアップを手動でダウンロードしてください。"
@@ -323,7 +323,7 @@
         "バックアップフォルダーは空です。"
       ],
       "Your latest automatic backup is from ${ backupDateString }.": [
-        "最新の自動バックアップは ${ backupDateString } のものです。"
+        "最新の自動バックアップは${ backupDateString }のものです。"
       ],
       "Your version (${ currentVersion }) is the latest available version.": [
         "使用中のバージョン (${ currentVersion }) は最新です。"
