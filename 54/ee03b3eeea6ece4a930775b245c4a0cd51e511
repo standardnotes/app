@@ -1,0 +1,8 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "54ee03b3eeea6ece4a930775b245c4a0cd51e511",
+  "prompts": {},
+  "proton_build": "1.7.6-proton.8"
+}
