@@ -16,7 +16,7 @@
     },
     "B6.Preferences.HomeServer.Info": {
       "Put this file inside your home server data location to restore your home server configuration.": [
-        "Lege diese Datei in deinem Home-Server-Datenstandort ab, um deine Home-Server-Konfiguration wiederherzustellen."
+        "Lege diese Datei im Datenstandort deines Home-Servers ab, um deine Home-Server-Konfiguration wiederherzustellen."
       ],
       "The values below are encrypted with a key created by the desktop application after installation. The key is stored in your secure device keychain.": [
         "Die folgenden Werte sind mit einem Schlüssel verschlüsselt, der von der Desktop-Anwendung nach der Installation erstellt wurde. Der Schlüssel ist in deinem sicheren Geräteschlüsselbund gespeichert."
@@ -37,10 +37,10 @@
     },
     "B8.MobileDesktopShared.Desktop.Extensions.Error": {
       "The extension was not found on your system, possibly because it is still downloading. If the extension doesn't load, try uninstalling then reinstalling the extension.": [
-        "Das Plugin wurde auf deinem System nicht gefunden, möglicherweise weil es noch heruntergeladen wird. Wenn das Plugin nicht geladen wird, deinstalliere es und installiere es anschließend erneut."
+        "Die Erweiterung wurde auf deinem System nicht gefunden; möglicherweise wird sie noch heruntergeladen. Wenn die Erweiterung nicht geladen wird, deinstalliere sie und installiere sie anschließend wieder."
       ],
       "Unable to load extension. Please restart the application and try again. If the issue persists, try uninstalling then reinstalling the extension.": [
-        "Das Plugin konnte nicht geladen werden. Bitte starte die Anwendung neu und versuche es erneut. Wenn das Problem weiterhin besteht, deinstalliere das Plugin und installiere es anschließend erneut."
+        "Die Erweiterung konnte nicht geladen werden. Bitte starte die Anwendung neu und versuche es noch einmal. Wenn das Problem weiterhin besteht, deinstalliere die Erweiterung und installiere sie anschließend wieder."
       ]
     },
     "B8.MobileDesktopShared.Desktop.Info": {
@@ -65,7 +65,7 @@
         "Version: ${ number }"
       ],
       "Your menu bar preference has been saved. Please restart the application for the change to take effect.": [
-        "Deine Einstellung für die Menüleiste wurde gespeichert. Bitte starte die Anwendung neu, damit die Änderung wirksam wird."
+        "Deine Einstellungen für die Menüleiste wurde gespeichert. Bitte starte die Anwendung neu, damit die Änderung wirksam wird."
       ],
       "Your Version: ${ number }": [
         "Deine Version: ${ number }"
@@ -94,10 +94,10 @@
         "Nach Updates suchen"
       ],
       "Checking for update…": [
-        "Nach Updates wird gesucht…"
+        "Es wird nach Updates gesucht …"
       ],
       "Clear Cache and Reload": [
-        "Cache entfernen und neu laden"
+        "Cache löschen und neu laden"
       ],
       "Close": [
         "Schließen"
@@ -118,7 +118,7 @@
         "Discord"
       ],
       "Downloading Update…": [
-        "Update wird heruntergeladen…"
+        "Update wird heruntergeladen …"
       ],
       "Edit": [
         "Bearbeiten"
@@ -249,7 +249,7 @@
     },
     "B8.MobileDesktopShared.Desktop.Menu.Title": {
       "Preference Changed": [
-        "Einstellung geändert"
+        "Einstellungen geändert"
       ]
     },
     "B8.MobileDesktopShared.Desktop.Security.Action": {
@@ -294,7 +294,7 @@
     },
     "B8.MobileDesktopShared.Desktop.Updates.Error": {
       "An error occurred while trying to download your update file. Please try again.": [
-        "Beim Herunterladen deiner Update-Datei ist ein Fehler aufgetreten. Bitte versuche es erneut."
+        "Beim Herunterladen deiner Update-Datei ist ein Fehler aufgetreten. Bitte versuche es noch einmal."
       ],
       "An issue occurred while checking for updates. Please try again.\nIf this issue persists please contact support with the following information: ${ description }": [
         "Beim Prüfen auf Updates ist ein Problem aufgetreten. Bitte versuche es erneut.\nWenn dieses Problem weiterhin besteht, wende dich bitte mit den folgenden Informationen an den Support: ${ description }"
@@ -311,7 +311,7 @@
         "Ein Update ist zur Installation bereit, aber dein Sicherungsordner scheint keine ausreichend aktuelle Sicherung zu enthalten. Bitte lade manuell eine Sicherung herunter, bevor du mit der Installation fortfährst."
       ],
       "Automatic updates have been enabled. Please note that this functionality is currently in beta, and that you are advised to periodically check in and ensure you are running the latest version.": [
-        "Automatische Updates wurden aktiviert. Bitte beachte, dass sich diese Funktion derzeit in der Beta befindet und du regelmäßig überprüfen solltest, ob du die neueste Version verwendest."
+        "Automatische Updates wurden aktiviert. Bitte beachte, dass sich diese Funktion derzeit in der Betaphase befindet. Wir raten dir, regelmäßig zu überprüfen, ob du die neueste Version verwendest."
       ],
       "Unknown": [
         "Unbekannt"
@@ -320,7 +320,7 @@
         "Du kannst eine Sicherung über das Konto-Menü unten links in der App herunterladen."
       ],
       "Your backups folder is empty.": [
-        "Dein Sicherungs-Ordner ist leer."
+        "Dein Sicherungsordner ist leer."
       ],
       "Your latest automatic backup is from ${ backupDateString }.": [
         "Deine letzte automatische Sicherung stammt vom ${ backupDateString }."
@@ -331,7 +331,7 @@
     },
     "B8.MobileDesktopShared.Desktop.Updates.Label": {
       "I have downloaded a backup, proceed with installation": [
-        "Sicherung heruntergeladen, mit Installation fortfahren"
+        "Ich habe eine Sicherung heruntergeladen, mit der Installation fortfahren"
       ]
     },
     "B8.MobileDesktopShared.Desktop.Updates.Title": {

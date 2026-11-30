@@ -37,10 +37,10 @@
     },
     "B8.MobileDesktopShared.Desktop.Extensions.Error": {
       "The extension was not found on your system, possibly because it is still downloading. If the extension doesn't load, try uninstalling then reinstalling the extension.": [
-        "O plug-in não foi encontrado no seu sistema, possivelmente porque ainda está sendo baixado. Se o plug-in não carregar, tente desinstalá-lo e reinstalá-lo."
+        "A extensão não foi encontrada no seu sistema, possivelmente porque ainda está sendo baixada. Se a extensão não carregar, tente desinstalá-la e reinstalá-la."
       ],
       "Unable to load extension. Please restart the application and try again. If the issue persists, try uninstalling then reinstalling the extension.": [
-        "Não foi possível carregar o plug-in. Reinicie o aplicativo e tente novamente. Se o problema persistir, tente desinstalar e reinstalar o plug-in."
+        "Não foi possível carregar a extensão. Reinicie o aplicativo e tente novamente. Se o problema persistir, tente desinstalar e reinstalar a extensão."
       ]
     },
     "B8.MobileDesktopShared.Desktop.Info": {
@@ -88,7 +88,7 @@
         "Backups"
       ],
       "Bring All to Front": [
-        "Trazer tudo para frente"
+        "Trazer todas para frente"
       ],
       "Check for Update": [
         "Verificar atualização"
@@ -142,7 +142,7 @@
         "Ocultar o ${ appName }"
       ],
       "Hide Menu Bar": [
-        "Ocultar barra de menu"
+        "Ocultar barra de menus"
       ],
       "Hide Others": [
         "Ocultar outros"
