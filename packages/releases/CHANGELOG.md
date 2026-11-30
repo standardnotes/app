@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.4.922](https://github.com/standardnotes/app/compare/@standardnotes/releases@1.4.921...@standardnotes/releases@1.4.922) (2026-11-30)
+
+**Note:** Version bump only for package @standardnotes/releases
+
 ## [1.4.921](https://github.com/standardnotes/app/compare/@standardnotes/releases@1.4.920...@standardnotes/releases@1.4.921) (2026-11-23)
 
 **Note:** Version bump only for package @standardnotes/releases

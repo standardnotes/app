@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.203.4](https://github.com/standardnotes/app/compare/@standardnotes/web@3.203.3...@standardnotes/web@3.203.4) (2026-11-30)
+
+**Note:** Version bump only for package @standardnotes/web
+
 ## [3.203.3](https://github.com/standardnotes/app/compare/@standardnotes/web@3.203.2...@standardnotes/web@3.203.3) (2026-11-23)
 
 ### Bug Fixes
