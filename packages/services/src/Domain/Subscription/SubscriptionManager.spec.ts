@@ -5,8 +5,10 @@ import { StorageServiceInterface } from './../Storage/StorageServiceInterface'
 import { SessionsClientInterface } from './../Session/SessionsClientInterface'
 import { SubscriptionApiServiceInterface } from '@standardnotes/api'
 import { Invitation } from '@standardnotes/models'
+import { Subscription } from '@standardnotes/responses'
 import { InternalEventBusInterface } from '..'
 import { SubscriptionManager } from './SubscriptionManager'
+import { SubscriptionManagerEvent } from './SubscriptionManagerEvent'
 import { IsApplicationUsingThirdPartyHost } from '../UseCase/IsApplicationUsingThirdPartyHost'
 import { Result } from '@standardnotes/domain-core'
 
@@ -49,6 +51,8 @@ describe('SubscriptionManager', () => {
 
       expect(manager.fetchOnlineSubscription).toHaveBeenCalledTimes(1)
       expect(manager.fetchAvailableSubscriptions).toHaveBeenCalledTimes(1)
+
+      manager.deinit()
     })
 
     it('should fetch online subscription when user roles have changed', async () => {
@@ -89,6 +93,118 @@ describe('SubscriptionManager', () => {
       })
 
       expect(manager.loadSubscriptionFromStorage).toHaveBeenCalled()
+    })
+  })
+
+  describe('refreshing an expired subscription', () => {
+    const Minute = 60_000
+    const Day = 24 * 60 * Minute
+    const now = new Date('2026-12-01T12:00:00.000Z').getTime()
+
+    let manager: SubscriptionManager
+    let observer: jest.Mock
+
+    const createSubscription = (endsAt: number): Subscription => ({
+      planName: 'PRO_PLAN',
+      endsAt: endsAt * 1_000,
+      createdAt: 0,
+      updatedAt: 0,
+      cancelled: false,
+    })
+
+    const serverReturns = (subscription: Subscription | undefined) => {
+      subscriptionApiService.getUserSubscription = jest.fn().mockResolvedValue({ data: { subscription } })
+    }
+
+    const launch = async () => {
+      await manager.handleEvent({ type: ApplicationEvent.Launched, payload: {} })
+      await jest.advanceTimersByTimeAsync(0)
+      manager.addEventObserver(observer)
+    }
+
+    beforeEach(() => {
+      jest.useFakeTimers({ now })
+
+      storage.setValue = jest.fn()
+      subscriptionApiService.getAvailableSubscriptions = jest.fn().mockResolvedValue({ data: {} })
+      observer = jest.fn()
+      manager = createManager()
+    })
+
+    afterEach(() => {
+      manager.deinit()
+      jest.useRealTimers()
+    })
+
+    it('should pick up a renewal that happens while the application is open', async () => {
+      serverReturns(createSubscription(now + 5 * Minute))
+      await launch()
+
+      const renewed = createSubscription(now + 365 * Day)
+      serverReturns(renewed)
+      await jest.advanceTimersByTimeAsync(7 * Minute)
+
+      expect(manager.isUserSubscriptionExpired).toBe(false)
+      expect(storage.setValue).toHaveBeenLastCalledWith(expect.anything(), renewed)
+      expect(observer).toHaveBeenCalledTimes(1)
+      expect(observer).toHaveBeenCalledWith(SubscriptionManagerEvent.DidFetchSubscription, undefined)
+    })
+
+    it('should keep checking if the renewal is delayed or a request fails', async () => {
+      serverReturns(createSubscription(now - Minute))
+      await launch()
+
+      subscriptionApiService.getUserSubscription = jest.fn().mockRejectedValue(new Error('Offline'))
+      await jest.advanceTimersByTimeAsync(2 * Minute)
+      expect(subscriptionApiService.getUserSubscription).toHaveBeenCalled()
+      expect(manager.isUserSubscriptionExpired).toBe(true)
+
+      serverReturns(createSubscription(now + 365 * Day))
+      await jest.advanceTimersByTimeAsync(10 * Minute)
+      expect(manager.isUserSubscriptionExpired).toBe(false)
+    })
+
+    it('should not notify observers while the server still reports the subscription as expired', async () => {
+      serverReturns(createSubscription(now + Minute))
+      await launch()
+
+      await jest.advanceTimersByTimeAsync(30 * Minute)
+
+      expect(subscriptionApiService.getUserSubscription).toHaveBeenCalled()
+      expect(manager.isUserSubscriptionExpired).toBe(true)
+      expect(observer).not.toHaveBeenCalled()
+    })
+
+    it('should not make extra requests while the subscription is active', async () => {
+      serverReturns(createSubscription(now + 365 * Day))
+      await launch()
+
+      await jest.advanceTimersByTimeAsync(Day)
+
+      expect(subscriptionApiService.getUserSubscription).toHaveBeenCalledTimes(1)
+    })
+
+    it('should back off to at most one request per hour', async () => {
+      serverReturns(createSubscription(now - Minute))
+      await launch()
+      await jest.advanceTimersByTimeAsync(Day)
+
+      serverReturns(createSubscription(now - Minute))
+      await jest.advanceTimersByTimeAsync(Day)
+
+      const requests = (subscriptionApiService.getUserSubscription as jest.Mock).mock.calls.length
+      expect(requests).toBeGreaterThanOrEqual(23)
+      expect(requests).toBeLessThanOrEqual(24)
+    })
+
+    it('should stop checking when deinitialized', async () => {
+      serverReturns(createSubscription(now - Minute))
+      await launch()
+
+      manager.deinit()
+      await jest.advanceTimersByTimeAsync(Day)
+
+      expect(subscriptionApiService.getUserSubscription).toHaveBeenCalledTimes(1)
     })
   })
 
