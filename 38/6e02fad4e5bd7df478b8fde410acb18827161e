@@ -1,0 +1,68 @@
+packages/desktop/app/javascripts/Main/FileBackups/FileBackupsManager.ts
+  s_9b480e6a51e78d::t_82fb0d3262c5b2 334,337
+packages/desktop/test/plaintextBackupsManager.spec.ts
+  s_9b480e6a51e78d::t_e266c86eb5f803 12-15
+  s_3fc293bbdb2f0e::t_273de53f5d817c 51,60
+  s_3fc293bbdb2f0e::t_aa795847a764e2 3,6-11,16
+  s_3fc293bbdb2f0e::t_118f1ed36f6ef9 43,49,58
+  s_9b480e6a51e78d::t_8302a1baf0f9b3 1-2,4-5,17-42,44-48,50,52-57,59,61
+  s_9b480e6a51e78d::t_77d1038649e435 62-76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "386e02fad4e5bd7df478b8fde410acb18827161e",
+  "prompts": {},
+  "sessions": {
+    "s_3fc293bbdb2f0e": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "4f513568-30fe-487b-ba0a-9453ed0e4074",
+        "model": "gpt-5.6-sol-medium"
+      },
+      "human_author": "Antonella Sgarlatta <anto@standardnotes.com>"
+    },
+    "s_9b480e6a51e78d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "53ed8bd0-997e-4519-a1ee-729f482e8b03",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Antonella Sgarlatta <anto@standardnotes.com>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 3,
+        "output_tokens": 159,
+        "cache_creation_input_tokens": 58660,
+        "cache_read_input_tokens": 0
+      },
+      "by_tool_model": {
+        "cursor::gpt-5.6-sol-medium": {
+          "input_tokens": 3,
+          "output_tokens": 159,
+          "cache_creation_input_tokens": 58660,
+          "cache_read_input_tokens": 0
+        }
+      },
+      "tool_uses": {
+        "delete": 1,
+        "grep": 49,
+        "read": 60,
+        "shell": 54,
+        "write": 8
+      }
+    },
+    "by_prompt": {
+      "s_3fc293bbdb2f0e": {
+        "input_tokens": 3,
+        "output_tokens": 159,
+        "cache_creation_input_tokens": 58660,
+        "cache_read_input_tokens": 0
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
