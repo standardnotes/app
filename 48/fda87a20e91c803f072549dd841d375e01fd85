@@ -23,6 +23,20 @@ packages/web/src/javascripts/Components/Tags/TagDisclosureButton.spec.tsx
       "human_author": "Antonella Sgarlatta <anto@standardnotes.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 117,
+    "ai_accepted": 117,
+    "git_diff_deleted_lines": 13,
+    "git_diff_added_lines": 117,
+    "tool_model_breakdown": {
+      "cursor::gpt-5.6-sol-medium": {
+        "ai_additions": 117,
+        "ai_accepted": 117
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "tool_uses": {
@@ -32,6 +46,12 @@ packages/web/src/javascripts/Components/Tags/TagDisclosureButton.spec.tsx
         "write": 7
       }
     }
+  },
+  "activity": {
+    "added_sloc": 107,
+    "deleted_sloc": 21,
+    "checkpoints": 7,
+    "span_seconds": 249
   },
   "proton_build": "1.7.6-proton.8"
 }
