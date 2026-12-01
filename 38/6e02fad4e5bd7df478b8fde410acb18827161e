@@ -31,6 +31,24 @@ packages/desktop/test/plaintextBackupsManager.spec.ts
       "human_author": "Antonella Sgarlatta <anto@standardnotes.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 78,
+    "ai_accepted": 78,
+    "git_diff_deleted_lines": 2,
+    "git_diff_added_lines": 78,
+    "tool_model_breakdown": {
+      "cursor::gpt-5.6-sol": {
+        "ai_additions": 65,
+        "ai_accepted": 65
+      },
+      "cursor::gpt-5.6-sol-medium": {
+        "ai_additions": 13,
+        "ai_accepted": 13
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -63,6 +81,12 @@ packages/desktop/test/plaintextBackupsManager.spec.ts
         "cache_read_input_tokens": 0
       }
     }
+  },
+  "activity": {
+    "added_sloc": 88,
+    "deleted_sloc": 27,
+    "checkpoints": 8,
+    "span_seconds": 1019
   },
   "proton_build": "1.7.6-proton.8"
 }
