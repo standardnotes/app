@@ -1,0 +1,35 @@
+packages/web/package.json
+  h_ddce7f0538b395 34,36-37,43-47,49-50,54
+yarn.lock
+  h_ddce7f0538b395 9707-9709,9711,9713-9714,9725-9730,9734-9736,9738-9740,9782-9784,9791-9792,9938-9940,9942,9945,10186-10191,10195-10197,10199-10201,10205-10208,10212-10215,10219-10221,10223,10225,10394-10396,10398-10400,10482-10484,10486-10488,10630-10632,10634-10636,10812,10814-10815,10823-10827,10829-10830,10834
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "97256f2bd3605692429a51551cc72ce8aef81495",
+  "prompts": {},
+  "humans": {
+    "h_ddce7f0538b395": {
+      "author": "Antonella Sgarlatta <anto@standardnotes.com>"
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 72,
+        "output_tokens": 4911,
+        "cache_creation_input_tokens": 13569,
+        "cache_read_input_tokens": 3509909
+      },
+      "by_tool_model": {
+        "cursor::gpt-6.2-sol-medium": {
+          "input_tokens": 72,
+          "output_tokens": 4911,
+          "cache_creation_input_tokens": 13569,
+          "cache_read_input_tokens": 3509909
+        }
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
