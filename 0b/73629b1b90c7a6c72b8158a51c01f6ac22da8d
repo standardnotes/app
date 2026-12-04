@@ -1,0 +1,76 @@
+packages/web/src/javascripts/Components/NoteView/NoteView.test.ts
+  s_225ceb9ac94499::t_695e4cc06a6e1e 198
+  s_225ceb9ac94499::t_3e32c1f530dfde 12,54-55,199-204,211
+  s_225ceb9ac94499::t_d72c343590146f 53,197
+  s_225ceb9ac94499::t_66c858de6eda75 180-181,183-187,190-196,207-210
+  s_225ceb9ac94499::t_f8ef8692c02afb 56,182,188-189,205-206
+  s_225ceb9ac94499::t_6d3404465ae151 212-213
+packages/web/src/javascripts/Components/NoteView/EditorPosition/restoreSuperEditorCaret.spec.tsx
+  s_225ceb9ac94499::t_6524e24d48961f 114-129
+packages/web/src/javascripts/Components/NoteView/EditorPosition/restoreSuperEditorCaret.ts
+  s_225ceb9ac94499::t_b6002dc41e1c39 3-4,17-18,20,24-42,44-45
+  s_225ceb9ac94499::t_0c9eb90586da01 43
+packages/web/src/javascripts/Components/NoteView/NoteView.tsx
+  s_225ceb9ac94499::t_6a518816c6ebc8 565-567,571-573,1070
+  s_225ceb9ac94499::t_6ce2832c979f3a 172,175
+  s_225ceb9ac94499::t_a8478a99b8457e 173-174
+  s_225ceb9ac94499::t_693016c42954a7 12,79-86,568-570
+  s_225ceb9ac94499::t_f2395bc5004782 176-177
+packages/web/src/javascripts/Components/ComponentView/IframeFeatureView.tsx
+  s_225ceb9ac94499::t_b88f5d365bb57f 25,40,134,136-137,148
+  s_225ceb9ac94499::t_253a2655ed3566 135
+packages/web/src/javascripts/Components/Preferences/Panes/General/Defaults.tsx
+  s_225ceb9ac94499::t_dbba432ad10b2c 129-143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0b73629b1b90c7a6c72b8158a51c01f6ac22da8d",
+  "prompts": {},
+  "sessions": {
+    "s_225ceb9ac94499": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "d7e2c929-8b62-46ec-a3b3-6497947d217b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Antonella Sgarlatta <anto@standardnotes.com>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 770523,
+        "output_tokens": 164867,
+        "cache_creation_input_tokens": 2159788,
+        "cache_read_input_tokens": 62926065
+      },
+      "by_tool_model": {
+        "cursor::gpt-6.2-sol": {
+          "input_tokens": 770523,
+          "output_tokens": 164867,
+          "cache_creation_input_tokens": 2159788,
+          "cache_read_input_tokens": 62926065
+        }
+      },
+      "tool_uses": {
+        "delete": 1,
+        "grep": 195,
+        "read": 270,
+        "readlints": 4,
+        "shell": 143,
+        "websearch": 1,
+        "write": 94
+      }
+    },
+    "by_prompt": {
+      "s_225ceb9ac94499": {
+        "input_tokens": 770523,
+        "output_tokens": 164867,
+        "cache_creation_input_tokens": 2159788,
+        "cache_read_input_tokens": 62926065
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
