@@ -1,0 +1,57 @@
+packages/ui-services/src/Keyboard/KeyboardService.ts
+  s_225ceb9ac94499::t_d516a2bf6d9b4f 110-115
+  s_225ceb9ac94499::t_d702455aa0f6bc 109,116
+  s_225ceb9ac94499::t_e62e64a3169879 4,108,117
+packages/ui-services/src/Keyboard/KeyboardService.spec.ts
+  s_225ceb9ac94499::t_9157247d971ed2 15,38,41-43,50-52
+  s_225ceb9ac94499::t_1137cd35189e04 1-10,12-14,16-23,25-29,34-37,39-40,44-49,53-56
+  s_225ceb9ac94499::t_1defd65bf51048 11,24,30-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "560ffd948cc0fd5b4d7fe81900e2ed1edf0a7b42",
+  "prompts": {},
+  "sessions": {
+    "s_225ceb9ac94499": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "d7e2c929-8b62-46ec-a3b3-6497947d217b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Antonella Sgarlatta <anto@standardnotes.com>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 12,
+        "output_tokens": 1465,
+        "cache_creation_input_tokens": 8486,
+        "cache_read_input_tokens": 524087
+      },
+      "by_tool_model": {
+        "cursor::gpt-6.2-sol": {
+          "input_tokens": 12,
+          "output_tokens": 1465,
+          "cache_creation_input_tokens": 8486,
+          "cache_read_input_tokens": 524087
+        }
+      },
+      "tool_uses": {
+        "grep": 4,
+        "read": 8,
+        "shell": 3
+      }
+    },
+    "by_prompt": {
+      "s_225ceb9ac94499": {
+        "input_tokens": 12,
+        "output_tokens": 1465,
+        "cache_creation_input_tokens": 8486,
+        "cache_read_input_tokens": 524087
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
