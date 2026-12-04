@@ -1,0 +1,69 @@
+packages/web/docs/note-caret-position-and-scroll-to-bottom.md
+  s_225ceb9ac94499::t_153df1faa9015f 78-79,81
+  s_225ceb9ac94499::t_cb9c01bccfe8a5 51-76
+  s_225ceb9ac94499::t_1fe956a9bbba03 82
+  s_225ceb9ac94499::t_3369edcb2b5f4d 80
+  s_225ceb9ac94499::t_d12136be36e292 48-50
+  s_225ceb9ac94499::t_461dadb65cf010 77
+  s_225ceb9ac94499::t_b99ec5a03493bc 83-85
+packages/mobile/ios/Podfile.lock
+  s_433d713f3d0c1c::t_00986b8f857820 2086,2090
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d0d3a05707257444e605f08a22eaa7f06fe1119e",
+  "prompts": {},
+  "sessions": {
+    "s_225ceb9ac94499": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "d7e2c929-8b62-46ec-a3b3-6497947d217b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Antonella Sgarlatta <anto@standardnotes.com>"
+    },
+    "s_433d713f3d0c1c": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "c4fa2f2b-3c35-4537-b165-a373050af2a6",
+        "model": "gpt-5.6-sol-medium"
+      },
+      "human_author": "Antonella Sgarlatta <anto@standardnotes.com>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 39,
+        "output_tokens": 2732,
+        "cache_creation_input_tokens": 36677,
+        "cache_read_input_tokens": 952003
+      },
+      "by_tool_model": {
+        "cursor::gpt-6.2-sol": {
+          "input_tokens": 39,
+          "output_tokens": 2732,
+          "cache_creation_input_tokens": 36677,
+          "cache_read_input_tokens": 952003
+        }
+      },
+      "tool_uses": {
+        "grep": 20,
+        "mcp:searchjiraissuesusingjql": 2,
+        "read": 16,
+        "shell": 5,
+        "write": 1
+      }
+    },
+    "by_prompt": {
+      "s_225ceb9ac94499": {
+        "input_tokens": 39,
+        "output_tokens": 2732,
+        "cache_creation_input_tokens": 36677,
+        "cache_read_input_tokens": 952003
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
