@@ -1,0 +1,54 @@
+packages/web/src/javascripts/Components/NoteView/Controller/NoteViewController.ts
+  s_225ceb9ac94499::t_86ecebe2b5b1b4 49,123-124,141-142,153,158
+packages/web/src/javascripts/Components/NoteView/Controller/NoteViewController.spec.ts
+  s_225ceb9ac94499::t_1cbbb9a8b1fb27 191,225-226,244-272,326,335-336
+packages/web/src/javascripts/Components/NoteView/NoteView.tsx
+  s_225ceb9ac94499::t_ad7540d9e67444 332-336
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7a990080850f50b49e8e29d2652bf307d8f019d8",
+  "prompts": {},
+  "sessions": {
+    "s_225ceb9ac94499": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "d7e2c929-8b62-46ec-a3b3-6497947d217b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Antonella Sgarlatta <anto@standardnotes.com>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 15,
+        "output_tokens": 645,
+        "cache_creation_input_tokens": 4851,
+        "cache_read_input_tokens": 770830
+      },
+      "by_tool_model": {
+        "cursor::gpt-6.2-sol": {
+          "input_tokens": 15,
+          "output_tokens": 645,
+          "cache_creation_input_tokens": 4851,
+          "cache_read_input_tokens": 770830
+        }
+      },
+      "tool_uses": {
+        "grep": 3,
+        "read": 4
+      }
+    },
+    "by_prompt": {
+      "s_225ceb9ac94499": {
+        "input_tokens": 15,
+        "output_tokens": 645,
+        "cache_creation_input_tokens": 4851,
+        "cache_read_input_tokens": 770830
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
