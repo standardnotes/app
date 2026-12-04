@@ -9,6 +9,7 @@ import { WebApplication } from '@/Application/WebApplication'
 import { NotesController } from '@/Controllers/NotesController/NotesController'
 import {
   ApplicationEvent,
+  InternalFeatureService,
   ProposedSecondsToDeferUILevelSessionExpirationDuringActiveInteraction,
   SNNote,
   NoteType,
@@ -49,6 +50,10 @@ describe('NoteView', () => {
       noteViewController,
       vaults,
       featuresController: { hasScrollToBottom: false },
+      itemControllerGroup: { activeItemViewController: noteViewController },
+      preferences: {
+        getValue: jest.fn().mockReturnValue(true),
+      },
     } as unknown as jest.Mocked<WebApplication>
 
     application.hasProtectionSources = jest.fn().mockReturnValue(true)
@@ -169,6 +174,40 @@ describe('NoteView', () => {
       view.onNoteInnerChange(changedItem, PayloadEmitSource.LocalChanged)
 
       expect(view.reloadEditorComponent).toHaveBeenCalled()
+    })
+  })
+
+  describe('deinit', () => {
+    beforeEach(() => {
+      jest.spyOn(InternalFeatureService.get(), 'isFeatureEnabled').mockReturnValue(true)
+      noteViewController.item = {
+        locked: false,
+      } as jest.Mocked<SNNote>
+      noteViewController.persistCaret = jest.fn().mockResolvedValue(undefined)
+    })
+
+    afterEach(() => jest.restoreAllMocks())
+
+    it('persists the caret when only the view is closing', () => {
+      createNoteView().deinit()
+
+      expect(noteViewController.persistCaret).toHaveBeenCalledTimes(1)
+    })
+
+    it('leaves caret persistence to a controller that has been closed', () => {
+      Object.assign(application.itemControllerGroup, { activeItemViewController: undefined })
+
+      createNoteView().deinit()
+
+      expect(noteViewController.persistCaret).not.toHaveBeenCalled()
+    })
+
+    it('does not run caret persistence when the internal flag is off', () => {
+      jest.mocked(InternalFeatureService.get().isFeatureEnabled).mockReturnValue(false)
+
+      createNoteView().deinit()
+
+      expect(noteViewController.persistCaret).not.toHaveBeenCalled()
     })
   })
 

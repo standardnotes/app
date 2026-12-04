@@ -22,6 +22,7 @@ interface Props {
   componentViewer: ComponentViewerInterface
   requestReload?: (viewer: ComponentViewerInterface, force?: boolean) => void
   onLoad?: () => void
+  shouldFocusOnLoad?: () => boolean
   readonly?: boolean
   usedInModal?: boolean
 }
@@ -36,6 +37,7 @@ const MSToWaitAfterIframeLoadToAvoidFlicker = 35
 
 const IframeFeatureView: FunctionComponent<Props> = ({
   onLoad,
+  shouldFocusOnLoad,
   componentViewer,
   requestReload,
   readonly = false,
@@ -129,6 +131,10 @@ const IframeFeatureView: FunctionComponent<Props> = ({
     }
 
     try {
+      if (shouldFocusOnLoad?.()) {
+        // Give the frame focus before setWindow asks the editor to focus its input.
+        iframe.focus({ preventScroll: true })
+      }
       componentViewer.setWindow(contentWindow)
     } catch (error) {
       console.error(error)
@@ -139,7 +145,7 @@ const IframeFeatureView: FunctionComponent<Props> = ({
       setHasIssueLoading(false)
       onLoad?.()
     }, MSToWaitAfterIframeLoadToAvoidFlicker)
-  }, [componentViewer, onLoad, loadTimeout])
+  }, [componentViewer, onLoad, loadTimeout, shouldFocusOnLoad])
 
   useEffect(() => {
     const removeFeaturesChangedObserver = componentViewer.addEventObserver((event) => {
