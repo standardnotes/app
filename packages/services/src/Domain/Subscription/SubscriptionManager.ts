@@ -25,12 +25,19 @@ import { ApplicationStageChangedEventPayload } from '../Event/ApplicationStageCh
 import { IsApplicationUsingThirdPartyHost } from '../UseCase/IsApplicationUsingThirdPartyHost'
 import { c } from 'ttag'
 
+const ExpiredSubscriptionCheckInterval = 60_000
+const MaxExpiredSubscriptionRefreshDelay = 60 * 60_000
+
 export class SubscriptionManager
   extends AbstractService<SubscriptionManagerEvent>
   implements SubscriptionManagerInterface, InternalEventHandlerInterface
 {
   private onlineSubscription?: Subscription
   private availableSubscriptions?: AvailableSubscriptions | undefined
+
+  private expiredSubscriptionCheckInterval?: ReturnType<typeof setInterval>
+  private expiredSubscriptionRefreshDelay = ExpiredSubscriptionCheckInterval
+  private nextExpiredSubscriptionRefreshAt = 0
 
   constructor(
     private subscriptionApiService: SubscriptionApiServiceInterface,
@@ -42,10 +49,18 @@ export class SubscriptionManager
     super(internalEventBus)
   }
 
+  override deinit(): void {
+    clearInterval(this.expiredSubscriptionCheckInterval)
+    this.expiredSubscriptionCheckInterval = undefined
+
+    super.deinit()
+  }
+
   async handleEvent(event: InternalEventInterface): Promise<void> {
     switch (event.type) {
       case ApplicationEvent.Launched: {
         void this.fetchOnlineSubscription()
+        this.beginExpiredSubscriptionCheckTimer()
 
         const isThirdPartyHostUsedOrError = this.isApplicationUsingThirdPartyHostUseCase.execute()
         if (isThirdPartyHostUsedOrError.isFailed()) {
@@ -207,6 +222,59 @@ export class SubscriptionManager
       const subscription = result.data.subscription
 
       this.handleReceivedOnlineSubscriptionFromServer(subscription)
+    } catch (error) {
+      void error
+    }
+  }
+
+  /**
+   * A renewal changes the subscription's end date but not necessarily the user's roles, so it may not trigger any
+   * of the events that refetch the subscription. The current time is checked on an interval, rather than scheduling
+   * a single timeout for the end date, so that this also works after the device wakes from sleep.
+   */
+  private beginExpiredSubscriptionCheckTimer(): void {
+    clearInterval(this.expiredSubscriptionCheckInterval)
+
+    this.expiredSubscriptionCheckInterval = setInterval(() => {
+      void this.refreshSubscriptionIfExpired()
+    }, ExpiredSubscriptionCheckInterval)
+  }
+
+  private async refreshSubscriptionIfExpired(): Promise<void> {
+    if (!this.onlineSubscription || !this.isUserSubscriptionExpired) {
+      this.expiredSubscriptionRefreshDelay = ExpiredSubscriptionCheckInterval
+      this.nextExpiredSubscriptionRefreshAt = 0
+      return
+    }
+
+    if (!this.sessions.isSignedIn() || Date.now() < this.nextExpiredSubscriptionRefreshAt) {
+      return
+    }
+
+    this.nextExpiredSubscriptionRefreshAt = Date.now() + this.expiredSubscriptionRefreshDelay
+    this.expiredSubscriptionRefreshDelay = Math.min(
+      this.expiredSubscriptionRefreshDelay * 2,
+      MaxExpiredSubscriptionRefreshDelay,
+    )
+
+    try {
+      const result = await this.subscriptionApiService.getUserSubscription({ userUuid: this.sessions.userUuid })
+
+      const wasDeinitialized = this.expiredSubscriptionCheckInterval === undefined
+      if (wasDeinitialized || isErrorResponse(result)) {
+        return
+      }
+
+      const subscription = result.data.subscription
+      const isRenewed = subscription && convertTimestampToMilliseconds(subscription.endsAt) > Date.now()
+
+      /**
+       * The renewal may not have been processed by the server yet. Only a renewed subscription is applied, since
+       * notifying observers of one that is still expired could make an editor read-only while it's being used.
+       */
+      if (isRenewed) {
+        this.handleReceivedOnlineSubscriptionFromServer(subscription)
+      }
     } catch (error) {
       void error
     }
