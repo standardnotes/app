@@ -39,35 +39,37 @@ packages/ui-services/src/Keyboard/KeyboardService.spec.ts
   "token_usage": {
     "attributable": {
       "total": {
-        "input_tokens": 12,
-        "output_tokens": 1465,
-        "cache_creation_input_tokens": 8486,
-        "cache_read_input_tokens": 524087
+        "input_tokens": 160847,
+        "output_tokens": 37202,
+        "cache_creation_input_tokens": 484501,
+        "cache_read_input_tokens": 8260074
       },
       "by_tool_model": {
         "cursor::gpt-6.2-sol": {
-          "input_tokens": 12,
-          "output_tokens": 1465,
-          "cache_creation_input_tokens": 8486,
-          "cache_read_input_tokens": 524087
+          "input_tokens": 160847,
+          "output_tokens": 37202,
+          "cache_creation_input_tokens": 484501,
+          "cache_read_input_tokens": 8260074
         }
       },
       "tool_uses": {
-        "grep": 4,
-        "read": 8,
-        "shell": 3
+        "grep": 21,
+        "read": 29,
+        "shell": 34,
+        "write": 6
       }
     },
     "by_prompt": {
       "s_225ceb9ac94499": {
-        "input_tokens": 12,
-        "output_tokens": 1465,
-        "cache_creation_input_tokens": 8486,
-        "cache_read_input_tokens": 524087
+        "input_tokens": 160847,
+        "output_tokens": 37202,
+        "cache_creation_input_tokens": 484501,
+        "cache_read_input_tokens": 8260074
       }
     },
     "origins": [
-      "560ffd948cc0fd5b4d7fe81900e2ed1edf0a7b42"
+      "560ffd948cc0fd5b4d7fe81900e2ed1edf0a7b42",
+      "5bd0435d9a351cd054ed54e4fb69afab031f1025"
     ]
   },
   "activity": {
