@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.28.142](https://github.com/standardnotes/app/compare/@standardnotes/filepicker@1.28.141...@standardnotes/filepicker@1.28.142) (2026-12-04)
+
+**Note:** Version bump only for package @standardnotes/filepicker
+
 ## [1.28.141](https://github.com/standardnotes/app/compare/@standardnotes/filepicker@1.28.140...@standardnotes/filepicker@1.28.141) (2026-10-30)
 
 **Note:** Version bump only for package @standardnotes/filepicker

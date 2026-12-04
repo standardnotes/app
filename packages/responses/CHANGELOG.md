@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.13.62](https://github.com/standardnotes/app/compare/@standardnotes/responses@1.13.61...@standardnotes/responses@1.13.62) (2026-12-04)
+
+**Note:** Version bump only for package @standardnotes/responses
+
 ## [1.13.61](https://github.com/standardnotes/app/compare/@standardnotes/responses@1.13.60...@standardnotes/responses@1.13.61) (2026-10-08)
 
 **Note:** Version bump only for package @standardnotes/responses

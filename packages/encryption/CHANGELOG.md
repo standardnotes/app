@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.21.121](https://github.com/standardnotes/app/compare/@standardnotes/encryption@1.21.120...@standardnotes/encryption@1.21.121) (2026-12-04)
+
+**Note:** Version bump only for package @standardnotes/encryption
+
 ## [1.21.120](https://github.com/standardnotes/app/compare/@standardnotes/encryption@1.21.119...@standardnotes/encryption@1.21.120) (2026-10-30)
 
 **Note:** Version bump only for package @standardnotes/encryption

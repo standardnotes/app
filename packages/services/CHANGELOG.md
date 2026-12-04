@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.73.2](https://github.com/standardnotes/app/compare/@standardnotes/services@1.73.1...@standardnotes/services@1.73.2) (2026-12-04)
+
+**Note:** Version bump only for package @standardnotes/services
+
 ## [1.73.1](https://github.com/standardnotes/app/compare/@standardnotes/services@1.73.0...@standardnotes/services@1.73.1) (2026-11-12)
 
 ### Bug Fixes
