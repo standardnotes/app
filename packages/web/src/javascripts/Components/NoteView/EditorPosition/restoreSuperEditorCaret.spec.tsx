@@ -111,6 +111,22 @@ describe('restoreSuperEditorCaret', () => {
     expect(selection?.focusOffset).toBe(3)
   })
 
+  it.each([20, 200])('reveals the restored paragraph only if it fits (%ipx)', (height) => {
+    const editable = contentEditable() as HTMLElement
+    const paragraph = editable.lastElementChild as HTMLElement
+    Object.defineProperty(editable, 'clientHeight', { value: 100 })
+    Object.defineProperty(paragraph, 'offsetHeight', { value: height })
+    paragraph.scrollIntoView = jest.fn()
+
+    restore({ lastCaretOffset: 5, lastCaretAt: 2_000, userModifiedDate: new Date(2_000) })
+
+    if (height <= 100) {
+      expect(paragraph.scrollIntoView).toHaveBeenCalledWith({ block: 'nearest', inline: 'nearest' })
+    } else {
+      expect(paragraph.scrollIntoView).not.toHaveBeenCalled()
+    }
+  })
+
   it('focuses the editor when there is no caret to restore', () => {
     restore({ userModifiedDate: new Date(2_000) })
 

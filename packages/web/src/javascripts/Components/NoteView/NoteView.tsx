@@ -9,6 +9,7 @@ import { StringDeleteLockedAttempt, StringDeleteNote, StringDeletePlaceholderAtt
 import { log, LoggingDomain } from '@/Logging'
 import { debounce, isDesktopApplication, isMobileScreen } from '@/Utils'
 import { c } from 'ttag'
+import { NativeFeatureIdentifier } from '@standardnotes/features'
 import { classNames, compareArrayReferences, pluralize } from '@standardnotes/utils'
 import {
   ApplicationEvent,
@@ -74,6 +75,14 @@ function sortAlphabetically(array: ComponentInterface[]): ComponentInterface[] {
 }
 
 type CaretReaderOwner = 'plain' | 'super' | 'component'
+
+const BundledEditorsWithCaretRestore = new Set<string>([
+  NativeFeatureIdentifier.TYPES.DeprecatedCodeEditor,
+  NativeFeatureIdentifier.TYPES.DeprecatedMarkdownProEditor,
+  NativeFeatureIdentifier.TYPES.DeprecatedMarkdownBasicEditor,
+  NativeFeatureIdentifier.TYPES.DeprecatedMarkdownMathEditor,
+  NativeFeatureIdentifier.TYPES.DeprecatedMarkdownMinimistEditor,
+])
 
 type State = {
   availableStackComponents: ComponentInterface[]
@@ -160,6 +169,12 @@ class NoteView extends AbstractComponent<NoteViewProps, State> {
   }
 
   override deinit() {
+    if (
+      isRestoreEditorPositionEnabled(this.application.preferences) &&
+      this.application.itemControllerGroup.activeItemViewController === this.controller
+    ) {
+      void this.controller.persistCaret().catch(console.error)
+    }
     super.deinit()
     for (const dispose of Object.values(this.caretReaderDisposers)) {
       dispose()
@@ -545,6 +560,15 @@ class NoteView extends AbstractComponent<NoteViewProps, State> {
     }
 
     return shouldRestoreCaret(note, preferences) ? { type: 'offset', offset: note.lastCaretOffset } : { type: 'focus' }
+  }
+
+  private shouldFocusComponentEditorOnLoad = (): boolean => {
+    const feature = this.state.editorComponentViewer?.getComponentOrFeatureItem()
+    return (
+      !!feature?.isNativeFeature &&
+      BundledEditorsWithCaretRestore.has(feature.featureIdentifier) &&
+      this.getCaretRestoration() !== undefined
+    )
   }
 
   public editorComponentViewerRequestsReload = async (
@@ -1043,6 +1067,7 @@ class NoteView extends AbstractComponent<NoteViewProps, State> {
                 key={this.state.editorComponentViewer.identifier}
                 componentViewer={this.state.editorComponentViewer}
                 onLoad={this.onEditorComponentLoad}
+                shouldFocusOnLoad={this.shouldFocusComponentEditorOnLoad}
                 requestReload={this.editorComponentViewerRequestsReload}
                 readonly={this.state.readonly}
               />

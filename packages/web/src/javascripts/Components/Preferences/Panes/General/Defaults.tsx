@@ -109,21 +109,6 @@ const Defaults: FunctionComponent<Props> = ({ application }) => {
           <Switch onChange={toggleSpellcheck} checked={spellcheck} />
         </div>
         <HorizontalSeparator classes="my-4" />
-        {restoreEditorPositionEnabled && (
-          <>
-            <div className="flex justify-between gap-2 md:items-center">
-              <div className="flex flex-col">
-                <Subtitle>{c('B6.Preferences.General.Subtitle').t`Restore cursor position`}</Subtitle>
-                <Text>
-                  {c('B6.Preferences.General.Info')
-                    .t`When enabled, reopening a note restores the caret to where you left off, synced across your devices. The editor will also be focused automatically whenever you navigate to a note.`}
-                </Text>
-              </div>
-              <Switch onChange={toggleRestoreEditorPosition} checked={restoreEditorPosition} />
-            </div>
-            <HorizontalSeparator classes="my-4" />
-          </>
-        )}
         <div className="flex justify-between gap-2 md:items-center">
           <div className="flex flex-col">
             <Subtitle>{c('B6.Preferences.General.Subtitle')
@@ -141,6 +126,21 @@ const Defaults: FunctionComponent<Props> = ({ application }) => {
           />
         </div>
         <HorizontalSeparator classes="my-4" />
+        {restoreEditorPositionEnabled && (
+          <>
+            <div className="flex justify-between gap-2 md:items-center">
+              <div className="flex flex-col">
+                <Subtitle>{c('B6.Preferences.General.Subtitle').t`Restore cursor position`}</Subtitle>
+                <Text>
+                  {c('B6.Preferences.General.Info')
+                    .t`When enabled, reopening a note restores the caret to where you left off, synced across your devices. The editor will also be focused automatically whenever you navigate to a note.`}
+                </Text>
+              </div>
+              <Switch onChange={toggleRestoreEditorPosition} checked={restoreEditorPosition} />
+            </div>
+            <HorizontalSeparator classes="my-4" />
+          </>
+        )}
         {application.featuresController.hasScrollToBottom && (
           <>
             <div className="flex justify-between gap-2 md:items-center">

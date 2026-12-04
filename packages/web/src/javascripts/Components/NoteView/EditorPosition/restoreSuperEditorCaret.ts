@@ -1,6 +1,7 @@
 import { SNNote } from '@standardnotes/models'
 import { PreferenceServiceInterface } from '@standardnotes/snjs'
-import type { LexicalEditor } from 'lexical'
+import { $findMatchingParent } from '@lexical/utils'
+import { $getSelection, $isElementNode, $isRangeSelection, $isRootNode, LexicalEditor, NodeKey } from 'lexical'
 import { isRestoreEditorPositionEnabled, shouldRestoreCaret } from './shouldRestoreCaret'
 import { $selectCaretTextOffset } from './superCaretOffset'
 
@@ -13,11 +14,33 @@ export function restoreSuperEditorCaret(
     return
   }
 
-  editor.getRootElement()?.focus({ preventScroll: true })
+  const root = editor.getRootElement()
+  root?.focus({ preventScroll: true })
 
-  if (!shouldRestoreCaret(note, preferences)) {
+  if (!root || !shouldRestoreCaret(note, preferences)) {
     return
   }
 
-  editor.update(() => $selectCaretTextOffset(note.lastCaretOffset), { discrete: true })
+  let blockKey: NodeKey | undefined
+  editor.update(
+    () => {
+      if (!$selectCaretTextOffset(note.lastCaretOffset)) {
+        return
+      }
+
+      const selection = $getSelection()
+      if ($isRangeSelection(selection)) {
+        blockKey = $findMatchingParent(
+          selection.anchor.getNode(),
+          (node) => $isElementNode(node) && !node.isInline() && !$isRootNode(node),
+        )?.getKey()
+      }
+    },
+    { discrete: true },
+  )
+
+  const block = blockKey && editor.getElementByKey(blockKey)
+  if (block && block.offsetHeight > 0 && block.offsetHeight <= root.clientHeight) {
+    block.scrollIntoView({ block: 'nearest', inline: 'nearest' })
+  }
 }
