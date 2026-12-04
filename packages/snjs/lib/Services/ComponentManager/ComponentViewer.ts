@@ -361,9 +361,16 @@ export class ComponentViewer implements ComponentViewerInterface {
       }
 
       const matchingItem = nondeletedItems.find((item) => item.uuid === optionsItem.uuid)
-      if (matchingItem && !this.isCaretOnlyChange(matchingItem)) {
-        this.sendContextItemThroughBridge(matchingItem, source)
+      if (!matchingItem) {
+        return
       }
+
+      if (this.isCaretOnlyChange(matchingItem)) {
+        this.lastContextItem = matchingItem
+        return
+      }
+
+      this.sendContextItemThroughBridge(matchingItem, source)
     }
   }
 
@@ -388,6 +395,10 @@ export class ComponentViewer implements ComponentViewerInterface {
     const previous = this.lastContextItem
 
     if (!previous || !isNote(previous) || !isNote(item)) {
+      return false
+    }
+
+    if (previous.lastCaretOffset === item.lastCaretOffset && previous.lastCaretAt === item.lastCaretAt) {
       return false
     }
 

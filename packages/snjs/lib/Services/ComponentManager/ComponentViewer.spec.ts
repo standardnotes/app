@@ -5,6 +5,7 @@ import {
   Environment,
   FillItemContent,
   NoteContent,
+  PayloadEmitSource,
   Platform,
   PayloadTimestampDefaults,
   SNNote,
@@ -160,6 +161,32 @@ describe('ComponentViewer caret', () => {
       internals.handleChangesInItems([withContent(note, { lastCaretOffset: 3, lastCaretAt: 1 })], 0)
 
       expect(send).not.toHaveBeenCalled()
+    })
+
+    it('sends a metadata update when content has not changed', () => {
+      const note = createNote({ text: 'hello' })
+      const { internals, send } = setup(note)
+      internals.sendContextItemThroughBridge(note)
+      send.mockClear()
+
+      const updated = withContent(note, {})
+      internals.handleChangesInItems([updated], PayloadEmitSource.RemoteSaved)
+
+      expect(send).toHaveBeenCalledWith(updated, PayloadEmitSource.RemoteSaved)
+    })
+
+    it('sends a sync update following a suppressed caret change', () => {
+      const note = createNote({ text: 'hello' })
+      const { internals, send } = setup(note)
+      internals.sendContextItemThroughBridge(note)
+      send.mockClear()
+
+      const updated = withContent(note, { lastCaretOffset: 3, lastCaretAt: 1 })
+      internals.handleChangesInItems([updated], PayloadEmitSource.LocalChanged)
+      expect(send).not.toHaveBeenCalled()
+
+      internals.handleChangesInItems([updated], PayloadEmitSource.RemoteSaved)
+      expect(send).toHaveBeenCalledWith(updated, PayloadEmitSource.RemoteSaved)
     })
 
     it('sends the note when its text changed', () => {
