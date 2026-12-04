@@ -46,7 +46,7 @@ export class NoteViewController implements ItemViewControllerInterface {
   private disposers: (() => void)[] = []
   private defaultTagUuid: UuidString | undefined
   private defaultTag?: SNTag
-  private caretReader?: () => number | undefined
+  private caretReader?: { read: () => number | undefined; canWrite: (note: SNNote) => boolean }
 
   private syncController!: NoteSyncController
 
@@ -120,7 +120,8 @@ export class NoteViewController implements ItemViewControllerInterface {
       return undefined
     }
 
-    return this.caretReader?.()
+    const reader = this.caretReader
+    return reader?.canWrite(this.item) ? reader.read() : undefined
   }
 
   private async saveCaretOnly(offset: number): Promise<void> {
@@ -137,7 +138,8 @@ export class NoteViewController implements ItemViewControllerInterface {
     void this.sync.sync()
   }
 
-  public registerCaretReader(reader: () => number | undefined): () => void {
+  public registerCaretReader(read: () => number | undefined, canWrite: (note: SNNote) => boolean): () => void {
+    const reader = { read, canWrite }
     this.caretReader = reader
 
     return () => {
@@ -148,11 +150,12 @@ export class NoteViewController implements ItemViewControllerInterface {
   }
 
   public async persistCaret(): Promise<void> {
+    const reader = this.caretReader
     const offset = this.readCaretOffset()
 
     await this.syncController.savingLocallyPromise?.promise
 
-    if (offset !== undefined) {
+    if (offset !== undefined && reader?.canWrite(this.item)) {
       await this.saveCaretOnly(offset)
     }
   }

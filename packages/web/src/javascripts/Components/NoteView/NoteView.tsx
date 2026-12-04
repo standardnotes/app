@@ -329,7 +329,11 @@ class NoteView extends AbstractComponent<NoteViewProps, State> {
     delete this.caretReaderDisposers[owner]
 
     if (reader) {
-      this.caretReaderDisposers[owner] = this.controller.registerCaretReader(reader)
+      const { vaults, vaultUsers } = this.application
+      this.caretReaderDisposers[owner] = this.controller.registerCaretReader(reader, (note) => {
+        const vault = vaults.getItemVault(note)
+        return !vault || !vaultUsers.isCurrentUserReadonlyVaultMember(vault)
+      })
     }
   }
 

@@ -188,6 +188,7 @@ describe('note view controller', () => {
     let controller: NoteViewController
     let note: SNNote
     let emitNoteChange: (note: SNNote) => void
+    let canWriteCaret: jest.Mock<boolean>
 
     const setRestoreEditorPositionPreference = (enabled: boolean) => {
       application.preferences.getValue = jest.fn((key: PrefKey) => {
@@ -221,7 +222,8 @@ describe('note view controller', () => {
         application.isNativeMobileWebUseCase,
       )
       await controller.initialize()
-      controller.registerCaretReader(() => 7)
+      canWriteCaret = jest.fn(() => true)
+      controller.registerCaretReader(() => 7, canWriteCaret)
     })
 
     it('saves the caret together with the content', async () => {
@@ -237,6 +239,35 @@ describe('note view controller', () => {
       await controller.saveAndAwaitLocalPropagation({ text: 'hi', bypassDebouncer: true })
 
       expect(mutated.lastCaretOffset).toBeUndefined()
+    })
+
+    it('does not write or sync a caret on blur or close for a read-only note', async () => {
+      canWriteCaret.mockReturnValue(false)
+
+      await controller.persistCaret()
+      controller.deinit()
+
+      expect(changeItem).not.toHaveBeenCalled()
+      expect(application.sync.sync).not.toHaveBeenCalled()
+      expect(controller.dealloced).toBe(true)
+    })
+
+    it('does not add a caret to a content save when caret writes are disallowed', async () => {
+      canWriteCaret.mockReturnValue(false)
+
+      await controller.saveAndAwaitLocalPropagation({ text: 'hi', bypassDebouncer: true })
+
+      expect(mutated.text).toBe('hi')
+      expect(mutated.lastCaretOffset).toBeUndefined()
+    })
+
+    it('checks permission again before writing a captured caret', async () => {
+      const save = controller.persistCaret()
+      canWriteCaret.mockReturnValue(false)
+
+      await save
+
+      expect(changeItem).not.toHaveBeenCalled()
     })
 
     it('saves only the caret, without updating timestamps, when closed', async () => {
@@ -292,7 +323,7 @@ describe('note view controller', () => {
     })
 
     it('does not write a caret once the editor reader is disposed', async () => {
-      const dispose = controller.registerCaretReader(() => 12)
+      const dispose = controller.registerCaretReader(() => 12, canWriteCaret)
       dispose()
 
       await controller.persistCaret()
@@ -301,8 +332,8 @@ describe('note view controller', () => {
     })
 
     it('does not let an old reader disposer unregister a newer reader', async () => {
-      const disposeOldReader = controller.registerCaretReader(() => 3)
-      controller.registerCaretReader(() => 9)
+      const disposeOldReader = controller.registerCaretReader(() => 3, canWriteCaret)
+      controller.registerCaretReader(() => 9, canWriteCaret)
       disposeOldReader()
 
       await controller.persistCaret()
