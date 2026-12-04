@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.40.11](https://github.com/standardnotes/app/compare/@standardnotes/ui-services@1.40.10...@standardnotes/ui-services@1.40.11) (2026-12-04)
+
+**Note:** Version bump only for package @standardnotes/ui-services
+
 ## [1.40.10](https://github.com/standardnotes/app/compare/@standardnotes/ui-services@1.40.9...@standardnotes/ui-services@1.40.10) (2026-11-23)
 
 ### Bug Fixes

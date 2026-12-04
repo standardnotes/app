@@ -11,7 +11,7 @@
     },
     "B8.MobileDesktopShared.Mobile.Database.Title": {
       "Unable to load item(s)": [
-        "Não foi possível carregar o(s) item(ns)"
+        "Não foi possível carregar os itens"
       ]
     },
     "B8.MobileDesktopShared.Mobile.Device.Action": {
@@ -21,7 +21,7 @@
     },
     "B8.MobileDesktopShared.Mobile.Device.Confirmation": {
       "Do you want to close the app?": [
-        "Você deseja fechar o aplicativo?"
+        "Deseja fechar o aplicativo?"
       ]
     },
     "B8.MobileDesktopShared.Mobile.Device.Error": {

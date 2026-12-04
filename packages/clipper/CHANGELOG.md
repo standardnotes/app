@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.1.613](https://github.com/standardnotes/app/compare/@standardnotes/clipper@1.1.612...@standardnotes/clipper@1.1.613) (2026-12-04)
+
+**Note:** Version bump only for package @standardnotes/clipper
+
+## [1.1.612](https://github.com/standardnotes/app/compare/@standardnotes/clipper@1.1.611...@standardnotes/clipper@1.1.612) (2026-11-30)
+
+**Note:** Version bump only for package @standardnotes/clipper
+
 ## [1.1.611](https://github.com/standardnotes/app/compare/@standardnotes/clipper@1.1.610...@standardnotes/clipper@1.1.611) (2026-11-23)
 
 **Note:** Version bump only for package @standardnotes/clipper

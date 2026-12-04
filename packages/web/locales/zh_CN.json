@@ -34,7 +34,7 @@
     },
     "B1.Account.ImportExport.Error": {
       "Could not import ${ count } item (click for details)": [
-        "无法导入 ${ count } 个项目 (点击查看详情)"
+        "无法导入 ${ count } 个项目（点击查看详情）"
       ],
       "Could not import file": [
         "无法导入文件"
@@ -370,7 +370,7 @@
         "更新设置时出错。请重试。"
       ],
       "We were unable to load your server session. This represents an inconsistency with your application state. Please take an opportunity to backup your data, then sign out and sign back in to resolve this issue.": [
-        "无法加载您的服务器会话。这表示您的应用状态存在不一致。请备份您的数据，然后登出并重新登录以解决此问题。"
+        "无法加载您的服务器会话。这表示您的应用程序状态存在不一致。请备份您的数据，然后登出并重新登录以解决此问题。"
       ],
       "Your account was unable to be deleted due to an error. Please try your request again.": [
         "由于出现错误，无法删除您的账户。请重新尝试您的请求。"
@@ -405,7 +405,7 @@
         "请使用硬件安全密钥进行身份验证。"
       ],
       "Please enter your account email and password.": [
-        "请输入您的账户电子邮件和密码。"
+        "请输入您的账户电子邮箱和密码。"
       ],
       "Please enter your two-factor authentication code.": [
         "请输入您的双因素身份验证代码。"
@@ -467,7 +467,7 @@
         "当前会话"
       ],
       "Email": [
-        "邮箱"
+        "电子邮箱"
       ],
       "General account menu": [
         "通用账户菜单"
@@ -614,10 +614,10 @@
         "主服务器未运行。请打开首选项和主服务器选项卡以启动它。"
       ],
       "Invalid email or password.": [
-        "无效的邮箱或密码。"
+        "电子邮箱或密码无效。"
       ],
       "Invalid password.": [
-        "密码不正确。"
+        "密码无效。"
       ],
       "No options returned from server": [
         "服务器未返回任何选项"
@@ -635,7 +635,7 @@
         "更改您的凭证时出现问题。您的凭证未更改。请重试。"
       ],
       "Strict Sign In has refused the server's sign-in parameters. The latest account version is ${ latest }, but the server is reporting a version of ${ current } for your account. If you'd like to proceed with sign in anyway, please disable Strict Sign In and try again.": [
-        "严格登录模式已拒绝服务器的登录参数。最新的账户版本为 ${ latest }，但服务器报告您的账户版本为 ${ current }。如果您仍想继续登录，请停用严格登录模式后重试。"
+        "严格登录模式已拒绝服务器的登录参数。最新的账户版本为 ${ latest }，但服务器报告您的账户版本为 ${ current }。如果您仍想继续登录，请禁用严格登录模式后重试。"
       ],
       "The protocol version associated with your account is outdated and no longer supported by this application. Please visit ${ HelpSecurityUrl } for more information.": [
         "与您账户关联的协议版本已过时，此应用不再支持。欲了解更多信息，请访问 ${ HelpSecurityUrl }。"
@@ -644,7 +644,7 @@
         "您输入的两个密码不一致。请重试。"
       ],
       "This version of the application does not support your newer account type. Please upgrade to the latest version of ${ AppName } to sign in.": [
-        "此应用版本不支持您较新的账户类型。请升级到最新版本的 ${ AppName } 以便登录。"
+        "此应用程序版本不支持您较新的账户类型。请升级到最新版本的 ${ AppName } 以便登录。"
       ],
       "Unable to compute private username.": [
         "无法计算隐私用户名。"
@@ -972,7 +972,7 @@
         "请求过多。请稍后再试。"
       ],
       "Too many successive server requests. Please wait a few minutes and try again.": [
-        "服务器请求过于频繁，请等待几分钟后再试。"
+        "服务器请求过于频繁。请等待几分钟后再试。"
       ],
       "Unable to change your credentials due to a sync error. Please try again.": [
         "由于同步错误，无法更改您的凭证。请重试。"
@@ -1022,7 +1022,7 @@
         "${ component.displayName } 想要与您的 ${ permissionsString } 进行交互"
       ],
       "Add a passcode or create an account to require authentication to view this ${ itemTypeLabel }.": [
-        "添加密码或创建账户，以便在查看此${ itemTypeLabel }时要求进行身份验证。"
+        "添加密码或创建账户，即可设置查看此${ itemTypeLabel }所需的身份验证。"
       ],
       "Authenticate to view this ${ itemTypeLabel }.": [
         "请进行身份验证以查看此 ${ itemTypeLabel }。"
@@ -1117,7 +1117,7 @@
         "设备："
       ],
       "Encryption upgrade available.": [
-        "加密升级可用。"
+        "有可用的加密升级。"
       ],
       "Error": [
         "错误"
@@ -1171,7 +1171,7 @@
         "预览："
       ],
       "Protected overlay": [
-        "受保护覆盖层"
+        "受保护叠加层"
       ],
       "Recent": [
         "最近使用"
@@ -1296,7 +1296,7 @@
         "拍摄照片"
       ],
       "This ${ itemTypeLabel } is protected": [
-        "此 ${ itemTypeLabel } 受到保护"
+        "此 ${ itemTypeLabel } 已受到保护"
       ],
       "Vault options": [
         "保险库选项"
@@ -1307,7 +1307,7 @@
         "${ LegacyAppHost } 已不再维护。请切换至"
       ],
       "The extension you are attempting to install comes from an untrusted source. Untrusted extensions may lower the security of your data. Do you want to continue?": [
-        "您尝试安装的插件来自不受信任的来源。不受信任的插件可能会降低数据的安全性。是否要继续？"
+        "您尝试安装的扩展程序来自不受信任的来源。不受信任的扩展程序可能会降低数据的安全性。是否要继续？"
       ],
       "This extension is deprecated.": [
         "此插件已弃用。"
@@ -1384,16 +1384,16 @@
         "编辑链接"
       ],
       "Generate ${ length }-character cryptographically secure password": [
-        "生成 ${ length } 个字符的密码学安全的密码"
+        "生成 ${ length } 个字符的加密安全密码"
       ],
       "Generate cryptographically secure password": [
-        "生成密码学安全的密码"
+        "生成加密安全密码"
       ],
       "Go to next search result": [
-        "转到下一个搜索结果"
+        "前往下一个搜索结果"
       ],
       "Go to previous search result": [
-        "转到上一个搜索结果"
+        "前往上一个搜索结果"
       ],
       "Highlight": [
         "突出显示"
@@ -1532,7 +1532,7 @@
         "可能会导致性能下降，尤其是在处理大型文档时。"
       ],
       "This editor does not support search result highlighting yet.": [
-        "此编辑器尚不支持搜索结果高亮。"
+        "此编辑器尚不支持搜索结果高亮显示。"
       ]
     },
     "B3.Notes.EditorToolbar.Label": {
@@ -1555,7 +1555,7 @@
         "区分大小写"
       ],
       "Case sensitive (${ caseSensitivityShortcut })": [
-        "区分大小写 (${ caseSensitivityShortcut })"
+        "区分大小写（${ caseSensitivityShortcut }）"
       ],
       "Change code block language": [
         "更改代码块语言"
@@ -1567,7 +1567,7 @@
         "清除格式"
       ],
       "Close (${ closeShortcut })": [
-        "关闭 (${ closeShortcut })"
+        "关闭（${ closeShortcut }）"
       ],
       "Close (${ searchToggleShortcut })": [
         "关闭 (${ searchToggleShortcut })"
@@ -1606,7 +1606,7 @@
         "突出显示所有结果"
       ],
       "Highlight all unavailable": [
-        "突出显示所有不可用项"
+        "高亮显示所有不可用项"
       ],
       "Insert": [
         "插入"
@@ -1630,7 +1630,7 @@
         "下一个结果"
       ],
       "Next result (Enter)": [
-        "下一个结果 (Enter)"
+        "下一个结果（回车）"
       ],
       "No headings found": [
         "未找到任何标题"
@@ -1654,7 +1654,7 @@
         "上一个结果"
       ],
       "Previous result (Shift + Enter)": [
-        "上一个结果 (Shift + Enter)"
+        "上一个结果（Shift + Enter）"
       ],
       "Quote": [
         "引用"
@@ -1666,10 +1666,10 @@
         "替换 (Ctrl + Enter)"
       ],
       "Replace (Enter)": [
-        "替换 (Enter)"
+        "替换（回车）"
       ],
       "Replace all (Ctrl + Alt + Enter)": [
-        "全部替换 (Ctrl + Alt + Enter)"
+        "全部替换（Ctrl + Alt + Enter）"
       ],
       "Rows:": [
         "行数："
@@ -1702,7 +1702,7 @@
         "切换替换模式"
       ],
       "Toggle Replace Mode (${ replaceShortcut })": [
-        "切换替换模式 (${ replaceShortcut })"
+        "切换替换模式（${ replaceShortcut }）"
       ],
       "Toggle Replace Mode (${ toggleReplaceShortcut })": [
         "切换替换模式 (${ toggleReplaceShortcut })"
@@ -2148,7 +2148,7 @@
         "已选择 ${ selectedItemsCount } 项"
       ],
       "${ titleFormatOptionsLink }. Use ${ bracketsLiteral } to escape formatting.": [
-        "${ titleFormatOptionsLink }。使用 ${ bracketsLiteral } 转义格式。"
+        "${ titleFormatOptionsLink }。使用 ${ bracketsLiteral } 以转义格式。"
       ],
       "and ${ additionalLinksCount } more...": [
         "以及其他 ${ additionalLinksCount } 个链接..."
@@ -2181,7 +2181,7 @@
         "预览：${ titleFormatPreview }"
       ],
       "Upgrade for per-tag preferences": [
-        "升级以解锁按标签自定义首选项"
+        "升级以解锁独立标签首选项"
       ]
     },
     "B3.Notes.NoteList.Label": {
@@ -2204,7 +2204,7 @@
         "八月"
       ],
       "Capture new notes daily with a calendar-based layout": [
-        "使用基于日历的布局每日记录新笔记"
+        "借助日历化布局，轻松记录每日新笔记"
       ],
       "Create powerful workflows and organizational layouts with per-tag display preferences and the all-new Daily Notebook calendar layout.": [
         "借助按标签自定义显示首选项以及全新的“每日笔记本”日历布局，打造高效工作流与井井有条的版面结构。"
@@ -2249,7 +2249,7 @@
         "例如 ${ NOTE_TITLE_FORMAT_PATTERN_EXAMPLE }"
       ],
       "Empty": [
-        "空的"
+        "空白"
       ],
       "Excluding pinned": [
         "不包括已置顶项"
@@ -2312,7 +2312,7 @@
         "周一"
       ],
       "Modified": [
-        "修改日期"
+        "已修改"
       ],
       "Name": [
         "名称"
@@ -2351,7 +2351,7 @@
         "首选项："
       ],
       "Protected": [
-        "受到保护"
+        "受保护"
       ],
       "Protected Contents": [
         "受保护的内容"
@@ -2524,7 +2524,7 @@
         "${ componentDisplayName } 正在尝试保存，但处于锁定状态，无法接受更改。"
       ],
       "${ imgResponse.status }: Could not fetch image": [
-        "${ imgResponse.status }：无法获取图片"
+        "${ imgResponse.status }：无法取得图片"
       ],
       "A component is trying to communicate with ${ AppName }, but there is an error establishing a bridge. Please restart the app and try again.": [
         "一个组件正在尝试与 ${ AppName } 通信，但建立桥接时出错。请重启应用并重试。"
@@ -2692,7 +2692,7 @@
         "正在保存..."
       ],
       "Uploading file \"${ uploadProgress.file.name }\" (${ progress }%)": [
-        "正在上传文件“${ uploadProgress.file.name }” (${ progress }%)"
+        "正在上传文件“${ uploadProgress.file.name }”（${ progress }%）"
       ]
     },
     "B4.Notes.EditingUI.Title": {
@@ -3127,7 +3127,7 @@
         "打开关联项面板"
       ],
       "Protected": [
-        "受到保护"
+        "受保护"
       ],
       "Remove condition": [
         "移除条件"
@@ -3239,7 +3239,7 @@
         "冲突"
       ],
       "Created At": [
-        "创建时间"
+        "创建于"
       ],
       "Created at:": [
         "创建时间："
@@ -3462,12 +3462,12 @@
     },
     "B5.SecuritySync.Biometrics.Info": {
       "Authentication is required to disable biometrics": [
-        "停用生物识别需要身份验证"
+        "禁用生物识别需要进行身份验证"
       ]
     },
     "B5.SecuritySync.Challenge.Action": {
       "Authenticate Device": [
-        "验证设备"
+        "身份验证设备"
       ],
       "Submit": [
         "提交"
@@ -3481,10 +3481,10 @@
     },
     "B5.SecuritySync.Challenge.Error": {
       "Failed to obtain device response": [
-        "获取设备响应失败"
+        "无法获取设备响应"
       ],
       "Incorrect credentials entered. Please try again.": [
-        "输入的凭证有误，请重试。"
+        "输入的凭证有误。请重试。"
       ],
       "Invalid authentication, please try again.": [
         "身份验证无效，请重试。"
@@ -3501,22 +3501,22 @@
     },
     "B5.SecuritySync.Challenge.Info": {
       "Authentication is required to access this file": [
-        "访问此文件需要身份验证"
+        "访问此文件需要进行身份验证"
       ],
       "Authentication is required to add a passcode": [
         "添加密码需要身份验证"
       ],
       "Authentication is required to approve this note for ${ ListedName }": [
-        "需要身份验证才能为 ${ ListedName } 批准此笔记。"
+        "需要进行身份验证才能为 ${ ListedName } 批准此笔记。"
       ],
       "Authentication is required to change your passcode": [
         "更改密码需要身份验证。"
       ],
       "Authentication is required to delete your account": [
-        "删除你的帐户需要进行身份验证"
+        "删除您的帐户需要进行身份验证"
       ],
       "Authentication is required to disable two-factor authentication": [
-        "需完成身份验证才能停用双因素身份验证"
+        "需要进行身份验证才能禁用双因素身份验证"
       ],
       "Authentication is required to export a backup": [
         "导出备份需要进行身份验证"
@@ -3525,7 +3525,7 @@
         "导入备份文件需要身份验证"
       ],
       "Authentication is required to remove your passcode": [
-        "移除密码需要身份验证"
+        "移除密码需要进行身份验证"
       ],
       "Authentication is required to revoke a session": [
         "撤销会话需要身份验证"
@@ -3534,16 +3534,16 @@
         "搜索受保护内容需要进行身份验证"
       ],
       "Authentication is required to select a protected note": [
-        "选择受保护的笔记需要身份验证"
+        "选择受保护的笔记需要进行身份验证"
       ],
       "Authentication is required to unlock the application": [
-        "解锁应用需要身份验证"
+        "解锁应用程序需要进行身份验证"
       ],
       "Authentication is required to unprotect a file": [
         "取消文件保护需要身份验证"
       ],
       "Authentication is required to unprotect a note": [
-        "取消保护笔记需要身份验证"
+        "取消保护笔记需要进行身份验证"
       ],
       "Authentication is required to view this note": [
         "查看此笔记需要身份验证。"
@@ -3558,7 +3558,7 @@
         "请输入在 ${ dateString } 更改后的账号密码。"
       ],
       "Enter your account password as it was when you changed your email on ${ dateString }.": [
-        "请输入您在 ${ dateString } 更改电子邮件时使用的账号密码。"
+        "请输入您在 ${ dateString } 更改电子邮箱时使用的账号密码。"
       ],
       "Enter your account password as it was when you registered ${ dateString }.": [
         "请输入您在 ${ dateString } 注册时使用的账号密码。"
@@ -3582,7 +3582,7 @@
         "您必须输入密码才能保存新的凭证。"
       ],
       "Your account password is required to recover an encryption key.": [
-        "恢复加密密钥需要您的账号密码。"
+        "需要您的账号密码才能恢复加密密钥。"
       ],
       "Your account password is required to revalidate your session.": [
         "需要您的账号密码来重新验证会话。"
@@ -3603,7 +3603,7 @@
         "您需要输入密码才能登入您的帐户。"
       ],
       "Your passcode is required to process your credentials change.": [
-        "处理凭证更改需要您的密码。"
+        "需要提供您的密码才能处理凭证更改。"
       ]
     },
     "B5.SecuritySync.Challenge.Label": {
@@ -3635,7 +3635,7 @@
         "请输入您的应用程序密码"
       ],
       "Enter your application passcode to continue": [
-        "请输入应用程序密码以继续。"
+        "请输入应用程序密码以继续"
       ],
       "Enter your credentials to download a decrypted backup": [
         "输入您的凭证以下载解密后的备份"
@@ -3644,7 +3644,7 @@
         "输入您的凭证以执行加密升级"
       ],
       "Passcode Required": [
-        "需要密码"
+        "必须提供密码"
       ],
       "Previous Password": [
         "先前的密码"
@@ -3667,7 +3667,7 @@
         "应用程序密码"
       ],
       "Two-factor authentication code": [
-        "2FA 验证码"
+        "双因素身份验证码"
       ]
     },
     "B5.SecuritySync.Challenge.Status": {
@@ -3680,7 +3680,7 @@
         "验证身份"
       ],
       "Authentication Required": [
-        "需要身份验证"
+        "需要进行身份验证"
       ],
       "Storage Update": [
         "存储空间更新"
@@ -3701,12 +3701,12 @@
     },
     "B5.SecuritySync.KeyStorage.Error": {
       "Invalid Credentials": [
-        "无效的凭证"
+        "无效凭证"
       ]
     },
     "B5.SecuritySync.KeyStorage.Info": {
       "The email or password you entered is incorrect.\n\nPlease note that this sign-in request is made against the default server. If you are using a custom server, you must uninstall the app then reinstall, and sign back into your account.": [
-        "您输入的电子邮件或密码不正确。\n\n请注意，此登录请求针对的是默认服务器。如果您使用的是自定义服务器，必须先卸载应用再重新安装，然后重新登录您的帐户。"
+        "您输入的电子邮箱或密码不正确。\n\n请注意，此登录请求针对的是默认服务器。如果您使用的是自定义服务器，必须先卸载应用再重新安装，然后重新登录您的帐户。"
       ],
       "We've detected that your keychain has been wiped. This can happen when restoring your device from a backup. Please enter your account password for \"${ email }\" to restore your account keys.": [
         "我们检测到您的密钥串已被清空。从备份恢复设备时可能会出现这种情况。请输入 \"${ email }\" 的账号密码，以恢复您的帐户密钥。"
@@ -3719,7 +3719,7 @@
     },
     "B5.SecuritySync.Mfa.Error": {
       "Incorrect two-factor authentication code. Please try again.": [
-        "双因素身份验证代码错误，请重试。"
+        "双因素身份验证代码错误。请重试。"
       ]
     },
     "B5.SecuritySync.Mfa.Info": {
@@ -3737,7 +3737,7 @@
         "密码更改正在进行中。退出应用可能导致数据丢失。确定要退出吗？"
       ],
       "A passcode removal is in progress. You may lose data if you quit the app. Are you sure you want to quit?": [
-        "密码移除正在进行中，退出应用可能导致数据丢失。确定要退出吗？"
+        "密码移除正在进行中。退出应用可能导致数据丢失。确定要退出吗？"
       ]
     },
     "B5.SecuritySync.Passcode.Error": {
@@ -3758,7 +3758,7 @@
     },
     "B5.SecuritySync.Passcode.Label": {
       "credential manager": [
-        "凭据管理器"
+        "凭证管理器"
       ],
       "keychain": [
         "密钥串"
@@ -3785,7 +3785,7 @@
     },
     "B5.SecuritySync.Passcode.Warning": {
       "Do not close the application until this process completes.": [
-        "在此过程完成前，请勿关闭应用。"
+        "在此过程完成前，请勿关闭应用程序。"
       ]
     },
     "B5.SecuritySync.Protections.Error": {
@@ -3793,7 +3793,7 @@
         "安全内存已销毁此应用实例。请关闭此浏览器标签页并打开新标签页以继续。"
       ],
       "Secure memory has destroyed this application instance. Restart the app to continue.": [
-        "安全内存已销毁此应用实例。请重启应用以继续。"
+        "安全内存已销毁此应用程序实例。请重启应用以继续。"
       ]
     },
     "B5.SecuritySync.Protections.Label": {
@@ -3817,7 +3817,7 @@
     },
     "B5.SecuritySync.Sync.Error": {
       "There was an error while trying to save your items. Please contact support and share this message: ${ message }.": [
-        "尝试保存你的项目时出错。请联系支持人员并分享此消息：${ message }。"
+        "尝试保存您的项目时出错。请联系支持人员并分享此消息：${ message }。"
       ]
     },
     "B5.SecuritySync.Sync.Info": {
@@ -3828,7 +3828,7 @@
         "请先登出您的帐户，然后重新登录。这将确保您的数据与服务器保持一致。执行此操作前，请务必先下载您的数据备份。"
       ],
       "We've detected that the data in the current application session may not match the data on the server. An attempt was made to auto-resolve the issue, but it was unable to reconcile the differences.": [
-        "我们检测到当前应用会话中的数据可能与服务器上的数据不一致。已尝试自动解决该问题，但未能协调这些差异。"
+        "我们检测到当前应用程序会话中的数据可能与服务器上的数据不一致。已尝试自动解决该问题，但未能协调这些差异。"
       ]
     },
     "B5.SecuritySync.Sync.Status": {
@@ -3838,7 +3838,7 @@
     },
     "B5.SecuritySync.Sync.Subtitle": {
       "Option 1 — Restart Application:": [
-        "选项 1 — 重启应用："
+        "选项 1 — 重启应用程序："
       ],
       "Option 2 — Sign Out and Back In:": [
         "选项 2 — 登出后重新登入："
@@ -3859,7 +3859,7 @@
         "取消"
       ],
       "Change email": [
-        "更改邮箱"
+        "更改电子邮箱"
       ],
       "Change password": [
         "更改密码"
@@ -3923,10 +3923,10 @@
         "当前密码设置于 ${ passwordDateSpan }"
       ],
       "Disables email notifications when a new sign-in occurs on your account. (Email notifications are available only to paid subscribers).": [
-        "禁用新登录发生时发送的邮件通知（邮件通知仅对付费订阅用户开放）。"
+        "当您的账户发生新登录时停用电子邮件通知。（电子邮件通知仅面向付费订阅用户提供）。"
       ],
       "Disables email notifications with special deals and promotions.": [
-        "禁用包含特惠和促销活动的邮件通知。"
+        "禁用包含特惠和促销活动的电子邮件通知。"
       ],
       "Files": [
         "文件"
@@ -3944,28 +3944,28 @@
         "正在将您重定向到订阅页面…"
       ],
       "Remove all data related to the current workspace from the application.": [
-        "从应用中移除当前工作区的所有相关数据。"
+        "从应用程序中移除当前工作区的所有相关数据。"
       ],
       "Sign in to sync your notes and preferences across all your devices and enable end-to-end encryption.": [
-        "登录以在所有设备间同步笔记和偏好设置，并启用端到端加密。"
+        "登录即可在所有设备间同步笔记和偏好设置，同时启用端到端加密。"
       ],
       "Sign-in notification emails are available only on a subscription plan. Please upgrade in order to enable sign-in notifications.": [
-        "登录通知邮件仅适用于订阅套餐，请升级以启用登录通知。"
+        "登录通知电子邮件仅适用于订阅套餐。请升级以启用登录通知。"
       ],
       "Storage Quota": [
         "存储空间配额"
       ],
       "This action is irreversible. After deletion completes, you will be signed out on all devices.": [
-        "此操作不可撤销！删除完成后，您将在所有设备上被登出。"
+        "此操作不可逆。删除完成后，您将在所有设备上自动退出登录。"
       ],
       "Want to sign out on all devices except this one?": [
         "是否要登出此设备之外的所有其他设备？"
       ],
       "You're signed in as ${ emailSpan }": [
-        "您已成功登录 ${ emailSpan }"
+        "您已成功登录为 ${ emailSpan }"
       ],
       "Your email has been successfully changed.": [
-        "您的邮箱已更改！"
+        "您的电子邮箱已成功更改！"
       ]
     },
     "B6.Preferences.Account.Label": {
@@ -3973,13 +3973,13 @@
         "当前密码"
       ],
       "Files storage used": [
-        "文件存储空间用量"
+        "已用文件存储空间"
       ],
       "Learn More": [
         "了解详情"
       ],
       "New Email": [
-        "新邮箱"
+        "新电子邮箱"
       ],
       "Upgrade": [
         "升级"
@@ -3987,13 +3987,13 @@
     },
     "B6.Preferences.Account.Subtitle": {
       "Email": [
-        "邮箱"
+        "电子邮箱"
       ],
       "Mute marketing notification emails": [
-        "静默营销通知邮件"
+        "静默营销通知电子邮件"
       ],
       "Mute sign-in notification emails": [
-        "静默登录通知邮件"
+        "静默登录通知电子邮件"
       ],
       "Other devices": [
         "其他设备"
@@ -4007,7 +4007,7 @@
     },
     "B6.Preferences.Account.Title": {
       "Change Email": [
-        "更改邮箱"
+        "更改电子邮箱"
       ],
       "Clear workspace": [
         "清除工作区"
@@ -4062,7 +4062,7 @@
         "切换纯文本笔记和 ${ SuperName } 笔记中的字体样式"
       ],
       "Use opaque style for UI elements instead of translucency": [
-        "界面元素使用不透明样式而非半透明效果"
+        "UI 元素使用不透明样式而非半透明效果"
       ]
     },
     "B6.Preferences.Appearance.Label": {
@@ -4076,7 +4076,7 @@
         "大"
       ],
       "Loose": [
-        "宽松"
+        "宽敞"
       ],
       "Medium": [
         "中"
@@ -4085,7 +4085,7 @@
         "无"
       ],
       "Normal": [
-        "普通"
+        "正常"
       ],
       "Relaxed": [
         "宽松"
@@ -4100,7 +4100,7 @@
         "小"
       ],
       "Snug": [
-        "紧凑"
+        "适中"
       ],
       "Tight": [
         "紧凑"
@@ -4114,7 +4114,7 @@
         "自动浅色主题"
       ],
       "Disable translucent UI": [
-        "停用半透明界面"
+        "禁用半透明 UI"
       ],
       "Editor width": [
         "编辑器宽度"
@@ -4142,7 +4142,7 @@
     },
     "B6.Preferences.Backups.Action": {
       "Attempting to decrypt metadata file...": [
-        "正在尝试解密元数据文件……"
+        "正在尝试解密元数据文件…"
       ],
       "Change Location": [
         "更改位置"
@@ -4194,10 +4194,10 @@
         "请勿编辑此文件。"
       ],
       "Drag and drop this metadata file into the File Backups preferences pane in the ${ AppName } desktop or web application interface.": [
-        "将此元数据文件拖放到 ${ AppName } 桌面或网络应用界面的“文件备份”首选项面板中。"
+        "将此元数据文件拖放到 ${ AppName } 桌面或网络应用程序界面的“文件备份”首选项面板中。"
       ],
       "Files backups are enabled. When you upload a new file on any device and open this application, files will be backed up in encrypted form to:": [
-        "文件备份已启用。当您在任何设备上上传新文件并打开此应用时，文件将以加密形式备份到："
+        "文件备份已启用。当您在任何设备上上传新文件并打开此应用程序时，文件将以加密形式备份到："
       ],
       "How often to receive backups.": [
         "接收备份的频率。"
@@ -4209,22 +4209,22 @@
         "请拖入元数据文件，而不是加密数据文件。"
       ],
       "Receive daily encrypted email backups of all your notes directly in your email inbox.": [
-        "每天在你的电子邮件收件箱中直接接收所有笔记的已加密电子邮件备份。"
+        "每天在您的电子邮件收件箱中直接接收所有笔记的已加密电子邮件备份。"
       ],
       "The file and key data below is encrypted with your account password.": [
         "下方的文件和密钥数据已使用您的账号密码加密。"
       ],
       "To decrypt a backup file, drag and drop the file's respective ${ metadataFileName } file here or select it below.": [
-        "要解密备份文件，请将文件对应的 ${ metadataFileName } 文件拖放到此处，或在下方选择它。"
+        "要解密备份文件，请将文件对应的 ${ metadataFileName } 文件拖放到此处，或在下方进行选择。"
       ],
       "To enable file backups, use the ${ AppName } desktop application.": [
-        "如需启用文件备份，请使用 ${ AppName } 桌面应用。"
+        "如需启用文件备份，请使用 ${ AppName } 桌面应用程序。"
       ],
       "To enable plaintext backups, use the ${ AppName } desktop application.": [
-        "要启用明文备份，请使用 ${ AppName } 桌面应用。"
+        "要启用明文备份，请使用 ${ AppName } 桌面应用程序。"
       ],
       "To enable text backups, use the ${ AppName } desktop application.": [
-        "要启用文本备份，请使用 ${ AppName } 桌面应用。"
+        "要启用文本备份，请使用 ${ AppName } 桌面应用程序。"
       ],
       "Weekly": [
         "每周"
@@ -4299,7 +4299,7 @@
         "2. 解密文件并保存到您的计算机"
       ],
       "Automatically save backups of all your notes into plaintext, non-encrypted folders.": [
-        "自动将所有笔记的备份保存到纯文本、未加密的文件夹中。"
+        "自动将所有笔记的备份保存到纯文本的未加密文件夹中。"
       ],
       "Automatically save backups of all your notes to this computer into plaintext, non-encrypted folders.": [
         "自动将所有笔记的备份以纯文本、未加密的文件夹形式保存到此计算机。"
@@ -4308,7 +4308,7 @@
         "自动保存您文件的已加密备份。"
       ],
       "Automatically save encrypted backups of your uploaded files to this computer.": [
-        "自动将你上传的文件的已加密备份保存到此计算机。"
+        "自动将您所上传文件的已加密备份保存到此计算机。"
       ],
       "Automatically save encrypted text backups of all your note and tag data to this computer.": [
         "自动将所有笔记和标签数据的已加密文本备份保存到此计算机。"
@@ -4345,10 +4345,10 @@
     },
     "B6.Preferences.Error": {
       "Failed to get settings.": [
-        "获取设置失败。"
+        "无法获取设置。"
       ],
       "Failed to update settings.": [
-        "未能更新设置."
+        "无法更新设置。"
       ],
       "Unable to register for ${ ListedName }. Please try again later.": [
         "无法注册 ${ ListedName }。请稍后重试。"
@@ -4405,7 +4405,7 @@
     },
     "B6.Preferences.General.Info": {
       ". Use [] to escape formatting.": [
-        "。使用 [] 可转义格式。"
+        "。使用 [] 即可转义格式。"
       ],
       "Allows using gestures to navigate": [
         "允许使用手势进行导航"
@@ -4420,7 +4420,7 @@
         "JSON 无效。请仔细检查您的输入，然后重试。"
       ],
       "Moments lets you capture photos of yourself throughout the day, creating a visual record of your life, one photo at a time. Using your webcam or mobile selfie-cam, Moments takes a photo of you every half hour. All photos are end-to-end encrypted and stored in your files. Enable Moments on a per-device basis to get started.": [
-        "Moments 可让您全天拍摄自己的照片，每次一张，创建您生活的视觉记录。使用网络摄像头或手机自拍摄像头，Moments 每半小时为您拍摄一张照片。所有照片均经过端到端加密并存储在您的文件中。按设备启用 Moments 即可开始使用。"
+        "“精彩瞬间”功能可让您全天定时自拍，一次一张照片，记录您的生活点滴视觉档案。借助网络摄像头或手机前置摄像头，“精彩瞬间”每半小时为您拍摄一张照片。所有照片均经过端到端加密并存储在您的文件中。在各设备上单独启用“精彩瞬间”即可开始使用。"
       ],
       "No experimental features available.": [
         "没有可用的实验性功能。"
@@ -4438,7 +4438,7 @@
         "启用后，为笔记添加嵌套标签时，会自动添加所有关联的父级标签。"
       ],
       "When enabled, the ${ SuperName } toolbar will always be shown at the top of the note. It can be temporarily toggled using Cmd/Ctrl+Shift+K. When disabled, the ${ SuperName } toolbar will only be shown as a floating toolbar when text is selected.": [
-        "启用后，${ SuperName } 工具栏将始终显示在笔记顶部。可使用 Cmd/Ctrl+Shift+K 临时切换。停用后，${ SuperName } 工具栏仅在选中文本时显示为浮动工具栏。"
+        "启用后，${ SuperName } 工具栏将始终显示在笔记顶部。可使用 Cmd/Ctrl+Shift+K 临时切换。禁用后，${ SuperName } 工具栏仅在选中文本时显示为浮动工具栏。"
       ],
       "Whether a confirmation dialog should be shown before closing the app.": [
         "关闭应用前是否显示确认对话框。"
@@ -4528,7 +4528,7 @@
         "以首选语言使用应用。未设置首选项时，将使用浏览器语言。"
       ],
       "Use the app in your preferred language. Your OS language is used when no preference is set.": [
-        "应用会以您首选的语言显示。未设置偏好时，将使用您的 OS 语言。"
+        "应用会以您首选的语言显示。未设置首选项时，将使用您的操作系统语言。"
       ]
     },
     "B6.Preferences.General.Language.Spotlight.ActionDismiss": {
@@ -4546,7 +4546,7 @@
         "您现在可以使用首选语言来使用本应用。请在“首选项”→“常规”→“语言”中开启此实验室功能。未设置首选项时，将使用您的浏览器语言。"
       ],
       "You can now use the app in your preferred language. Turn on this Labs feature in Preferences → General → Language. Your OS language is used when no preference is set.": [
-        "您现在可以使用首选语言来使用本应用。请在“首选项”→“常规”→“语言”中开启此实验室功能。未设置首选项时，将使用您的 OS 语言。"
+        "您现在可以使用首选语言来使用本应用。请在“首选项”→“常规”→“语言”中开启此实验室功能。未设置首选项时，将使用您的操作系统语言。"
       ]
     },
     "B6.Preferences.General.Language.Subtitle": {
@@ -4564,12 +4564,12 @@
         "例如 ${ NOTE_TITLE_FORMAT_PATTERN_EXAMPLE }"
       ],
       "Select tag to save Moments to...": [
-        "选择要将 Moments 保存到的标签…"
+        "选择要将“精彩瞬间”保存到的标签…"
       ]
     },
     "B6.Preferences.General.Subtitle": {
       "Activate": [
-        "启用"
+        "激活"
       ],
       "Add all parent tags when adding a nested tag to a note": [
         "为笔记添加嵌套标签时，同时添加所有父级标签"
@@ -4613,7 +4613,7 @@
         "实验室"
       ],
       "Moments": [
-        "时刻"
+        "精彩时刻"
       ],
       "New Note Defaults": [
         "新笔记默认设置"
@@ -4628,7 +4628,7 @@
         "升级以使用智能视图"
       ],
       "When opening the app, show...": [
-        "打开应用时，显示……"
+        "打开应用时，显示…"
       ]
     },
     "B6.Preferences.HomeServer.Action": {
@@ -4661,7 +4661,7 @@
     },
     "B6.Preferences.HomeServer.Info": {
       "Accessible on local network at": [
-        "可通过局域网访问："
+        "可通过以下本地网络地址访问："
       ],
       "Activate the Tailscale VPN on your mobile device.": [
         "在移动设备上激活 Tailscale VPN。"
@@ -4743,7 +4743,7 @@
     },
     "B6.Preferences.HomeServer.Placeholder": {
       "Auth JWT Secret": [
-        "身份验证 JWT 密钥"
+        "Auth JWT 密钥"
       ],
       "Encryption Server Key": [
         "加密服务器密钥"
@@ -4773,7 +4773,7 @@
         "用户名"
       ],
       "Valet Token Secret": [
-        "Valet Token 密钥"
+        "Valet 口令密钥"
       ]
     },
     "B6.Preferences.HomeServer.Status": {
@@ -4843,7 +4843,7 @@
         "在运行于家用计算机的私有云上同步您的数据。"
       ],
       "Valet Token Secret": [
-        "Valet Token 密钥"
+        "Valet 口令密钥"
       ]
     },
     "B6.Preferences.HomeServer.Title": {
@@ -4897,7 +4897,7 @@
         "要开始使用，请登入或注册 ${ AppName } 帐户。"
       ],
       "Your new ${ ListedName } blog has been successfully created! You can publish a new post to your blog from ${ AppName } via the <i>Actions</i> menu in the editor pane. Open your blog settings to begin setting it up.": [
-        "你的新 ${ ListedName } 博客已成功创建！你可以通过编辑器窗格中的<i>操作</i>菜单，从 ${ AppName } 向博客发布新帖子。打开博客设置即可开始配置。"
+        "您的新 ${ ListedName } 博客已成功创建！您可以通过编辑器窗格中的<i>操作</i>菜单，从 ${ AppName } 在博客发布新帖子。打开博客设置即可开始配置。"
       ]
     },
     "B6.Preferences.Listed.Status": {
@@ -4956,7 +4956,7 @@
     },
     "B6.Preferences.Other.Error": {
       "Failed to install plugin": [
-        "插件安装失败"
+        "无法安装插件"
       ],
       "Plugins may not be actively maintained. ${ AppName } cannot attest to the quality or user experience of these plugins, and is not responsible for any data loss that may arise from their use.": [
         "插件可能未得到积极维护。${ AppName } 无法保证这些插件的质量或用户体验，并且对因使用这些插件而可能导致的任何数据丢失不承担责任。"
@@ -4996,7 +4996,7 @@
         "通用"
       ],
       "Get a free month": [
-        "免费获得一个月"
+        "免费赠送一个月"
       ],
       "Help & feedback": [
         "帮助和反馈"
@@ -5011,7 +5011,7 @@
         "名称"
       ],
       "New": [
-        "新版本"
+        "最新"
       ],
       "Plugins": [
         "插件"
@@ -5049,7 +5049,7 @@
         "功能"
       ],
       "Get Started": [
-        "立即体验"
+        "开始使用"
       ],
       "What is ${ ListedName }?": [
         "${ ListedName } 是什么？"
@@ -5131,13 +5131,13 @@
         "全部删除"
       ],
       "Disable Biometrics Lock": [
-        "停用生物识别锁"
+        "禁用生物识别锁"
       ],
       "Disable Multitasking Privacy": [
-        "停用多任务隐私保护"
+        "禁用多任务隐私保护"
       ],
       "Disable Multitasking/Screenshot Privacy": [
-        "停用多任务/截图隐私"
+        "禁用多任务/截图隐私保护"
       ],
       "Enable Biometrics Lock": [
         "启用生物识别锁"
@@ -5175,7 +5175,7 @@
     },
     "B6.Preferences.Security.Confirmation": {
       "Are you sure you want to permanently delete ${ count } item(s)?": [
-        "您确定要永久删除这 ${ count } 项吗？"
+        "您确定要永久删除 ${ count } 个项目吗？"
       ],
       "Delete": [
         "删除"
@@ -5200,10 +5200,10 @@
         "${ contentTypeDisplay } 创建于 ${ createdAtString }"
       ],
       "Actions like viewing or searching protected notes, exporting decrypted backups, or revoking an active session require additional authentication such as entering your account password or application passcode.": [
-        "查看或搜索受保护的笔记、导出已解密的备份、撤销活动会话等操作需要额外的身份验证，例如输入您的账号密码或应用程序密码。"
+        "查看或搜索受保护的笔记、导出已解密的备份、撤销活动会话等操作需要进行额外的身份验证，例如输入您的账号密码或应用程序密码。"
       ],
       "Add a passcode to lock the application and encrypt on-device key storage.": [
-        "添加密码以锁定应用并加密设备上的密钥存储空间。"
+        "添加密码以锁定应用程序并加密设备上的密钥存储空间。"
       ],
       "An extra layer of security when logging in to your account.": [
         "登录帐户时增加一层额外的安全保护。"
@@ -5236,7 +5236,7 @@
         "保存您的密钥 ${ safeStorageLink }："
       ],
       "Sign in or register for an account to configure 2FA.": [
-        "请登入或注册帐户以配置双重验证。"
+        "请登入或注册帐户以配置 2FA。"
       ],
       "Sign in or register for an account to configure hardware security keys.": [
         "请登入或注册帐户以配置硬件安全密钥。"
@@ -5254,7 +5254,7 @@
         "您的帐户已成功启用双因素身份验证。"
       ],
       "User agent logging allows you to identify the devices or browsers signed into your account. For increased privacy, you can disable this feature, which will remove all saved user agent values from our server, and disable future logging of this value.": [
-        "用户代理日志记录功能可让您识别已登入帐户的设备或浏览器。为了增强隐私，您可以停用此功能，这将从我们的服务器上移除所有已保存的用户代理值，并停止今后记录此值。"
+        "用户代理日志记录功能可让您识别已登入帐户的设备或浏览器。为了增强隐私，您可以禁用此功能，这将从我们的服务器上移除所有已保存的用户代理值，并停止今后记录此值。"
       ],
       "You can use this key to generate codes if you lose access to your authenticator app.": [
         "如果您无法访问身份验证器应用，可以使用此密钥生成代码。"
@@ -5268,13 +5268,13 @@
         "${ archivedCount } 条已归档笔记"
       ],
       "${ deletedCount } trashed note": [
-        "${ deletedCount } 条废件箱中的笔记"
+        "${ deletedCount } 条已回收至垃圾箱的笔记"
       ],
       "${ filesTotal } file": [
         "${ filesTotal } 个文件"
       ],
       "${ notesCount } note": [
-        "${ notesCount } 笔记"
+        "${ notesCount } 条笔记"
       ],
       "${ tagsCount } tag": [
         "${ tagsCount } 个标签"
@@ -5298,7 +5298,7 @@
         "或"
       ],
       "Require Biometrics": [
-        "需要生物识别"
+        "需要进行生物识别"
       ],
       "Require Passcode": [
         "需要密码"
@@ -5369,7 +5369,7 @@
         "多任务隐私保护"
       ],
       "Multitasking/Screenshot Privacy": [
-        "多任务/截图隐私"
+        "多任务/截图隐私保护"
       ],
       "Passcode Autolock": [
         "密码自动锁定"
@@ -5420,7 +5420,7 @@
     },
     "B6.Preferences.Subscription.Error": {
       "An error occurred while sending the invite. Please try again or contact support if the issue persists.": [
-        "发送邀请时发生错误。请重试；如果问题仍然存在，请联系客服。"
+        "发送邀请时发生错误。请重试；如果问题仍然存在，请联系支持人员。"
       ],
       "Cancelation already in progress.": [
         "取消操作已在进行中。"
@@ -5429,7 +5429,7 @@
         "待处理任务完成前无法关闭窗口。"
       ],
       "Could not cancel invitation. Please try again or contact support if the issue persists.": [
-        "无法取消邀请。请重试；如果问题仍然存在，请联系客服。"
+        "无法取消邀请。请重试；如果问题仍然存在，请联系支持人员。"
       ],
       "The email you entered has an invalid format. Please review your input and try again.": [
         "您输入的电子邮件格式无效。请检查您的输入并重试。"
@@ -5443,10 +5443,10 @@
         "有效邀请"
       ],
       "If an account is found with that email, they will receive an email with your invitation.": [
-        "如果找到使用该电子邮件的帐户，对方将收到一封包含您邀请的电子邮件。"
+        "如果找到使用该电子邮箱的帐户，对方将收到一封包含您邀请的电子邮件。"
       ],
       "Invitee Email": [
-        "受邀者电子邮件"
+        "受邀者电子邮箱"
       ],
       "Make your first subscription invite below.": [
         "请在下方发出您的首个订阅邀请。"
@@ -5464,19 +5464,19 @@
         "订阅共享"
       ],
       "Subscription sharing is available only on the ${ ProfessionalPlanName } plan. Please upgrade in order to share your subscription.": [
-        "订阅分享仅适用于 ${ ProfessionalPlanName } 套餐。请升级以分享您的订阅。"
+        "订阅共享仅适用于 ${ ProfessionalPlanName } 套餐。请升级以共享您的订阅。"
       ],
       "The invitee must have an existing account with ${ AppName }. If they do not have an account yet, instruct them to make an account first.": [
         "受邀者必须已有 ${ AppName } 帐户。如果对方还没有帐户，请让对方先创建一个帐户。"
       ],
       "This subscription has been shared with you and can only be managed by the owner.": [
-        "此订阅已与你分享，只能由所有者管理。"
+        "此订阅已与您分享，且只能由所有者管理。"
       ],
       "You don't have a ${ AppName } subscription yet.": [
         "您还没有 ${ AppName } 订阅。"
       ],
       "You've used ${ usedInvitationsCount } out of ${ allowedInvitationsCount } subscription invite.": [
-        "您已使用 ${ usedInvitationsCount } 个订阅邀请，共 ${ allowedInvitationsCount } 个。"
+        "您已使用 ${ usedInvitationsCount } 个订阅邀请（共 ${ allowedInvitationsCount } 个）。"
       ],
       "Your ${ appNameBold }${ subscriptionTierBold } subscription expired on ${ expirationDateBold }. You may resubscribe below if you wish.": [
         "您的 ${ appNameBold }${ subscriptionTierBold } 订阅已于 ${ expirationDateBold } 过期。如您需要，可在下方重新订阅。"
@@ -5515,7 +5515,7 @@
     },
     "B6.Preferences.Subscription.Title": {
       "Share Your Subscription": [
-        "分享您的订阅"
+        "共享您的订阅"
       ]
     },
     "B6.Preferences.Vaults.Action": {
@@ -5614,21 +5614,21 @@
         "此项目链接到其他不在同一保险库中的项目。请先将这些项目移动到此保险库。"
       ],
       "Unable to create contact. Please try again.": [
-        "无法创建联系人，请重试。"
+        "无法创建联系人。请重试。"
       ],
       "Unable to delete vault. Please try again.": [
-        "无法删除保险库，请重试。"
+        "无法删除保险库。请重试。"
       ],
       "Unable to leave vault. Please try again.": [
-        "无法退出保险库，请重试。"
+        "无法退出保险库。请重试。"
       ]
     },
     "B6.Preferences.Vaults.Info": {
       "Ask your contact for their ${ AppName } CollaborationID via secure email or chat. Then, enter it here to add them as a contact.": [
-        "请通过安全电子邮件或聊天向您的联系人索取其 ${ AppName } CollaborationID，然后在此输入，将其添加为联系人。"
+        "请通过安全电子邮件或聊天向您的联系人索取其 ${ AppName } CollaborationID。然后在此输入，将其添加为联系人。"
       ],
       "Choose your own key for your vault. This is an advanced option and is not recommended for most users.": [
-        "为您的保险库选择自己的密钥。这是一项高级选项，不建议大多数用户使用。"
+        "为您的保险库选择自定义密钥。此项属于高级选项，对于大多数用户，不建议使用。"
       ],
       "No contacts available to invite.": [
         "没有可邀请的联系人。"
@@ -5649,13 +5649,13 @@
         "未指定幸存者的保险库将在所有者帐户被删除时一并删除。为确保不丢失任何数据，请指定幸存者，以便将保险库的所有权转移给该幸存者。"
       ],
       "Your vault key will be encrypted and saved locally on this device. You will need to manually enter your vault key on your other devices.": [
-        "你的保险库密钥将被加密并保存在此设备的本地。你需要手动在其他设备上输入保险库密钥。"
+        "您的保险库密钥将被加密并保存在此本地设备。您需要手动在其他设备上输入保险库密钥。"
       ],
       "Your vault key will be encrypted and synced to your account and automatically available on your other devices.": [
         "您的保险库密钥将被加密并同步到您的帐户，并自动在您的其他设备上可用。"
       ],
       "Your vault key will be randomly generated and synced to your account.": [
-        "你的保险库密钥将被随机生成并同步到你的帐户。"
+        "您的保险库密钥将被随机生成并同步到您的帐户。"
       ],
       "Your vault key will only be stored in memory and will be forgotten when you close the app. You will need to manually enter your vault key on your other devices.": [
         "您的保险库密钥将仅存储在内存中，关闭应用后便会丢失。您需要在其他设备上手动输入保险库密钥。"
@@ -5711,10 +5711,10 @@
         "已同步（推荐）"
       ],
       "Trusted": [
-        "已信任"
+        "受信任"
       ],
       "Trusted Sender:": [
-        "已信任的发件人："
+        "受信任发件人："
       ],
       "Unnamed contact": [
         "未命名联系人"
@@ -5762,7 +5762,7 @@
         "要使用保险库，您必须更新帐户以使用最新的数据加密版本。"
       ],
       "Share your CollaborationID with collaborators to join their vaults.": [
-        "与协作者分享您的 CollaborationID，以加入他们的保险库。"
+        "与协作者共享您的 CollaborationID，以加入他们的保险库。"
       ]
     },
     "B6.Preferences.Vaults.Title": {
@@ -5785,7 +5785,7 @@
         "联系人"
       ],
       "Create New Vault": [
-        "新建保险库"
+        "创建新保险库"
       ],
       "Designate survivor": [
         "指定幸存者"
@@ -5852,7 +5852,7 @@
         "仍然删除"
       ],
       "This file could not be deleted from the server, possibly because you are attempting to delete a file item that was imported from another account. Would you like to remove this file item from your account anyway? If you're sure the file is yours and still exists on the server, do not choose this option, and instead try to delete it again.": [
-        "无法从服务器删除此文件，可能是因为你尝试删除的是从其他帐户导入的文件项目。是否仍要从你的帐户中移除此文件项目？如果你确定该文件属于你且仍存在于服务器上，请不要选择此选项，而应尝试再次删除。"
+        "无法从服务器删除此文件，可能是因为您尝试删除的是从其他帐户导入的文件项目。是否仍要从您的帐户中移除此文件项目？如果您确定该文件属于您且仍存在于服务器上，请不要选择此选项，而应尝试再次删除。"
       ],
       "Unable to Delete": [
         "无法删除"
@@ -5866,7 +5866,7 @@
         "无法关闭上传会话"
       ],
       "Could not create valet token": [
-        "无法创建 Valet Token"
+        "无法创建 Valet 口令"
       ],
       "Could not move file": [
         "无法移动文件"
@@ -5884,13 +5884,13 @@
         "无法关闭上传会话。"
       ],
       "Failed to create file token.": [
-        "创建文件令牌失败。"
+        "无法创建文件令牌。"
       ],
       "Failed to delete file.": [
-        "删除文件失败。"
+        "无法删除文件。"
       ],
       "Failed to download file chunk.": [
-        "下载文件数据块失败。"
+        "无法下载文件数据块。"
       ],
       "Failed to download files as archive": [
         "无法将文件作为存档下载"
@@ -5902,7 +5902,7 @@
         "无法启动上传会话。"
       ],
       "Failed to upload file chunk.": [
-        "上传文件数据块失败。"
+        "无法上传文件数据块。"
       ],
       "File is not in a shared vault": [
         "文件不在共享保险库中"
@@ -5914,10 +5914,10 @@
         "没有有效订阅时无法上传文件。升级套餐即可使用加密文件存储空间。"
       ],
       "Please use ${ FileSafeName } or the ${ BoldName } Editor to attach images and files. Learn more at ${ FileSafeHelpUrl }.": [
-        "请使用 ${ FileSafeName } 或 ${ BoldName } 编辑器来附加图像和文件，访问 ${ FileSafeHelpUrl } 了解更多。"
+        "请使用 ${ FileSafeName } 或 ${ BoldName } 编辑器来附加图像和文件。访问 ${ FileSafeHelpUrl } 了解更多。"
       ],
       "There was an error loading the file. Try again, or download the file and open it using another application.": [
-        "加载文件时出错。请重试，或下载该文件后使用其他应用打开。"
+        "加载文件时出错。请重试，或下载该文件后使用其他应用程序打开。"
       ],
       "There was an error while downloading the file": [
         "下载文件时出错。"
@@ -5932,7 +5932,7 @@
         "没有有效订阅时无法下载此文件。升级套餐即可访问加密文件。"
       ],
       "This file exceeds the limits supported in this browser. To upload files greater than ${ maxFileSizeInMegabytes }MB, please use the desktop application or the Chrome browser.": [
-        "此文件超出此浏览器支持的限制。要上传大于 ${ maxFileSizeInMegabytes }MB 的文件，请使用桌面应用或 Chrome 浏览器。"
+        "此文件超出此浏览器支持的限制。要上传大于 ${ maxFileSizeInMegabytes }MB 的文件，请使用桌面应用程序或 Chrome 浏览器。"
       ]
     },
     "B7.FilesSubscriptionHelp.Files.Info": {
@@ -5943,7 +5943,7 @@
         "将对所有选定的文件执行操作。"
       ],
       "Add a passcode or create an account to require authentication to view this file.": [
-        "添加密码或创建帐户，以便在查看此文件时要求进行身份验证。"
+        "添加密码或创建账户，即可设置查看此文件所需的身份验证。"
       ],
       "Attach to note": [
         "附加到笔记"
@@ -5955,7 +5955,7 @@
         "请进行身份验证以查看此文件。"
       ],
       "Backed up on ${ backedUpOn }": [
-        "备份于 ${ backedUpOn }"
+        "已在 ${ backedUpOn } 备份"
       ],
       "Created:": [
         "创建时间："
@@ -5967,7 +5967,7 @@
         "解密后大小："
       ],
       "Deleted file \"${ fileName }\"": [
-        "已删除文件 \"${ fileName }\""
+        "已删除文件“${ fileName }”"
       ],
       "Deleting file \"${ fileName }\"...": [
         "正在删除文件 \"${ fileName }\"..."
@@ -5982,10 +5982,10 @@
         "正在将 ${ fileCount } 个文件作为存档下载"
       ],
       "Downloading file \"${ fileName }\"": [
-        "正在下载文件 \"${ fileName }\""
+        "正在下载文件“${ fileName }”"
       ],
       "Downloading file \"${ fileName }\" (0%)": [
-        "正在下载文件 \"${ fileName }\" (0%)"
+        "正在下载文件“${ fileName }”（0%）"
       ],
       "Drop your files to upload and link them to the current file": [
         "拖放文件即可上传并将其链接到当前文件"
@@ -6069,7 +6069,7 @@
         "无法预览此视频。"
       ],
       "To view this file, download it and open it using another application.": [
-        "要查看此文件，请将其下载并使用其他应用打开。"
+        "要查看此文件，请将其下载并使用其他应用程序打开。"
       ],
       "Total Size:": [
         "总大小："
@@ -6078,7 +6078,7 @@
         "请重试"
       ],
       "Type:": [
-        "类型:"
+        "类型："
       ],
       "Uploaded file \"${ uploadedFileName }\"": [
         "已上传文件 \"${ uploadedFileName }\""
@@ -6087,7 +6087,7 @@
         "正在上传文件 \"${ fileName }\""
       ],
       "Uploading file \"${ fileName }\" (${ percentComplete }%)": [
-        "正在上传文件“${ fileName }” (${ percentComplete }%)"
+        "正在上传文件“${ fileName }”（${ percentComplete }%）"
       ],
       "View file": [
         "查看文件"
@@ -6158,7 +6158,7 @@
         "显示文件选项"
       ],
       "Show linked items": [
-        "显示关联项"
+        "显示关联项目"
       ],
       "Submit": [
         "提交"
@@ -6266,7 +6266,7 @@
         "扩展程序菜单"
       ],
       "Go to the forum": [
-        "转到论坛"
+        "前往论坛"
       ],
       "Join our Discord": [
         "加入我们的 Discord"
@@ -6382,7 +6382,7 @@
         "支持动态分屏预览的 Markdown 编辑器。"
       ],
       "A minimal Markdown editor with live rendering and in-text search via Ctrl/Cmd + F": [
-        "简洁的 Markdown 编辑器，支持实时渲染，并可通过 Ctrl/Cmd + F 进行文内搜索"
+        "一款极简 Markdown 编辑器，支持实时渲染及通过 Ctrl/Cmd + F 进行文本内搜索"
       ],
       "A powerful spreadsheet editor with formatting and formula support. Not recommended for large data sets, as encryption of such data may decrease editor performance.": [
         "功能强大的电子表格编辑器，支持格式设置和公式。不建议用于大型数据集，因为对此类数据进行加密可能会降低编辑器性能。"
@@ -6397,19 +6397,19 @@
         "访问所有笔记类型，包括 ${ SuperName }、${ MarkdownEditorName }、${ RichTextEditorName }、${ AuthenticatorName }、${ ChecklistEditorName } 和 ${ SpreadsheetName }"
       ],
       "Access to Daily Notebooks and Moments journals": [
-        "访问每日笔记本和 Moments 日记"
+        "访问“每日笔记本”和“精彩时刻”日记"
       ],
       "Basic ${ MarkdownEditorName }": [
         "基础版 ${ MarkdownEditorName }"
       ],
       "Create smart filters for viewing notes matching specific criteria.": [
-        "创建 Smart 筛选器，以便查看符合特定条件的笔记。"
+        "创建智能筛选器，以便查看符合特定条件的笔记。"
       ],
       "Email backups": [
         "电子邮件备份"
       ],
       "Encrypt and protect your 2FA secrets for all your internet accounts. Authenticator handles your 2FA secrets so that you never lose them again, or have to start over when you get a new device.": [
-        "加密并保护您所有互联网帐户的双重验证密钥。身份验证器会妥善保管您的双重验证密钥，让您不再丢失它们，也不必在更换新设备时从头开始。"
+        "为您的所有网络账号加密并保护 2FA 密钥。验证器将妥善管理您的 2FA 密钥，让您永远不必担心丢失，或在更换新设备时被迫重新设置。"
       ],
       "Encrypted attachments for your notes using your Dropbox, Google Drive, or WebDAV server. Limited to 50MB per file.": [
         "使用您的 Dropbox、Google Drive 或 WebDAV 服务器为笔记提供加密附件。每个文件最多 50MB。"
@@ -6421,13 +6421,13 @@
         "尽享全新升级体验。"
       ],
       "Files low storage tier": [
-        "文件低存储空间层级"
+        "文件低存储层级"
       ],
       "Files maximum storage tier": [
         "文件最大存储层级"
       ],
       "Files medium storage tier": [
-        "文件中级存储空间"
+        "文件中等存储层级"
       ],
       "From highlighting to custom font sizes and colors, to tables and lists, this editor is perfect for crafting any document.": [
         "从高亮显示到自定义字体大小和颜色，再到表格和列表，这款编辑器非常适合撰写任何文档。"
@@ -6481,7 +6481,7 @@
         "Smart 标签"
       ],
       "Syntax highlighting and convenient keyboard shortcuts for over 120 programming languages. Ideal for code snippets and procedures.": [
-        "为 120 多种编程语言提供语法高亮和便捷的键盘快捷键，非常适合代码片段和流程说明。"
+        "为 120 多种编程语言提供语法高亮和便捷的键盘快捷键。非常适合代码片段和流程说明。"
       ],
       "Tag folders": [
         "标签文件夹"
@@ -6490,16 +6490,16 @@
         "标签嵌套"
       ],
       "The ${ ProfessionalPlanName } Plan costs $119.99/year and includes benefits like": [
-        "${ ProfessionalPlanName } 套餐每年费用为 $119.99，包含以下权益："
+        "${ ProfessionalPlanName } 套餐费用为 $119.99/年，包含以下权益："
       ],
       "The best way to edit notes. Type / to bring up the block selection menu, or @ to embed images or link other tags and notes. Type - then space to start a list, or [] then space to start a checklist. Drag and drop an image or file to embed it in your note. Cmd/Ctrl + F to bring up search and replace.": [
-        "编辑笔记的最佳方式。输入 / 调出区块选择菜单，或输入 @ 嵌入图片，或链接其他标签和笔记。输入 - 再按空格创建列表，或输入 [] 再按空格创建检查清单。将图片或文件拖放到笔记中即可嵌入。按 Cmd/Ctrl + F 调出搜索和替换。"
+        "编辑笔记的最佳方式。输入 / 调出区块选择菜单，或输入 @ 嵌入图片，或链接其他标签和笔记。输入 - 再按空格创建列表，或输入 [] 再按空格创建检查清单。将图片或文件拖放到笔记中即可嵌入。按 Cmd/Ctrl + F 即可调出搜索和替换。"
       ],
       "To take advantage of ${ featureNameBold } and other advanced features, upgrade your current plan.": [
         "要使用 ${ featureNameBold } 及其他高级功能，请升级当前套餐。"
       ],
       "To take advantage of all the advanced features ${ AppName } has to offer, upgrade your current plan.": [
-        "要享用 ${ AppName } 提供的所有高级功能，请升级您的当前套餐。"
+        "如需使用 ${ AppName } 提供的所有高级功能，请升级您的当前套餐。"
       ],
       "Two factor authentication": [
         "双因素身份验证"
@@ -6514,7 +6514,7 @@
         "解锁功能"
       ],
       "You do not have an active subscription": [
-        "您没有有效的订阅"
+        "您没有有效订阅"
       ],
       "Your purchase was successful!": [
         "您的购买已成功！"
@@ -6531,7 +6531,7 @@
         "${ SuperName } 笔记"
       ],
       "Encrypted File Storage": [
-        "文件加密存储"
+        "加密文件存储"
       ],
       "Manage subscription": [
         "管理订阅"
@@ -6539,7 +6539,7 @@
     },
     "B7.FilesSubscriptionHelp.Subscription.Status": {
       "A great way to manage short-term and long-term to-do\"s. You can mark tasks as completed, change their order, and edit the text naturally in place.": [
-        "管理短期和长期待办事项的好方法。您可以将任务标记为已完成、调整其顺序，并就地自然地编辑文本。"
+        "管理短期和长期待办事项的理想方式。您可以将任务标记为已完成、调整其顺序，并直接在原位自然地编辑文本。"
       ]
     },
     "B7.FilesSubscriptionHelp.Subscription.Title": {
@@ -6568,13 +6568,13 @@
         "已下载 ${ filename }"
       ],
       "Downloading ${ filename }..": [
-        "正在下载 ${ filename }.."
+        "正在下载 ${ filename }..."
       ],
       "Fetching image from link...": [
-        "正在从链接获取图片..."
+        "正在从链接取得图片..."
       ],
       "Successfully created note from shared text": [
-        "已成功从分享的文本创建笔记"
+        "已成功从共享文本创建笔记"
       ]
     }
   }

@@ -105,7 +105,6 @@ export class KeyboardService {
   public handleComponentKeyboardEvent = (eventInit: ComponentKeyboardEventInit, keyEvent: KeyboardKeyEvent): void => {
     const event = new KeyboardEvent(keyEvent === KeyboardKeyEvent.Down ? 'keydown' : 'keyup', eventInit)
     this.updateAllModifiersFromEvent(event)
-    this.handleKeyboardEvent(event, keyEvent)
   }
 
   private handleKeyDown = (event: KeyboardEvent): void => {
