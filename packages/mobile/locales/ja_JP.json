@@ -6,7 +6,7 @@
   "contexts": {
     "B8.MobileDesktopShared.Mobile.Database.Info": {
       "The following items could not be loaded. This may happen if you are in low-memory conditions, or if the note is very large in size. We recommend breaking up large notes into smaller chunks using the desktop or web app.\n\nItems:\n${ items }": [
-        "次のアイテムを読み込めませんでした。これは、メモリ不足の状態にある場合や、メモのサイズが非常に大きい場合に発生することがあります。デスクトップまたはウェブアプリを使用して、大きなメモをより小さなチャンクに分割することをお勧めします。\n\nアイテム :\n${ items }"
+        "次のアイテムを読み込めませんでした。これは、メモリ不足の状態にある場合や、メモのサイズが非常に大きい場合に発生することがあります。デスクトップまたはウェブアプリを使用して、大きなメモを小さく分割することをお勧めします。\n\nアイテム：\n${ items }"
       ]
     },
     "B8.MobileDesktopShared.Mobile.Database.Title": {
@@ -29,7 +29,7 @@
         "認証に失敗しました。タップしてもう一度試してください。"
       ],
       "Authentication failed. Wait 30 seconds to try again.": [
-        "認証に失敗しました。30秒待ってからもう一度試してください。"
+        "認証に失敗しました。30秒後にもう一度試してください。"
       ],
       "Unable to open URL ${ url }.": [
         "URL ${ url }を開けません。"

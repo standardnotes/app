@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.110.221](https://github.com/standardnotes/app/compare/@standardnotes/desktop@3.203.4...@standardnotes/desktop@3.110.221) (2026-12-04)
+
+**Note:** Version bump only for package @standardnotes/desktop
+
+## [3.110.220](https://github.com/standardnotes/app/compare/@standardnotes/desktop@3.203.3...@standardnotes/desktop@3.110.220) (2026-11-30)
+
+**Note:** Version bump only for package @standardnotes/desktop
+
 ## [3.110.219](https://github.com/standardnotes/app/compare/@standardnotes/desktop@3.203.2...@standardnotes/desktop@3.110.219) (2026-11-23)
 
 **Note:** Version bump only for package @standardnotes/desktop

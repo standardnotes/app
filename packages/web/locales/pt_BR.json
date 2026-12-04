@@ -1019,7 +1019,7 @@
         "Não foi possível processar sua solicitação. Tente novamente ou entre em contato com o suporte se o problema persistir."
       ],
       "We were unable to decrypt your local storage. Please restart the app and try again. If you're unable to resolve this issue, and you have an account, you may try uninstalling the app then reinstalling, then signing back into your account. Otherwise, please contact ${ SupportEmail } for support.": [
-        "Não foi possível descriptografar seu armazenamento local. Reinicie o aplicativo e tente novamente. Se você não conseguir resolver este problema e tiver uma conta, tente desinstalar o aplicativo e reinstalá-lo, e então iniciar sessão novamente na sua conta. Caso contrário, entre em contato com ${ SupportEmail } para obter suporte."
+        "Não foi possível descriptografar seu armazenamento local. Reinicie o aplicativo e tente novamente. Se você não conseguir resolver este problema e tiver uma conta, tente desinstalar o aplicativo e reinstalá-lo, e então iniciar sessão novamente na sua conta. Caso contrário, entre em contato com ${ SupportEmail } para obter ajuda."
       ],
       "Your browser is blocking ${ AppName } from deleting the local database. Make sure there are no other open windows of this app and try again. If the issue persists, please manually delete app data to sign out.": [
         "Seu navegador está impedindo ${ AppName } de excluir o banco de dados local. Verifique se não há outras janelas abertas deste aplicativo e tente novamente. Se o problema persistir, exclua manualmente os dados do aplicativo para encerrar a sessão."
@@ -1614,7 +1614,7 @@
         "Destacar todos os resultados"
       ],
       "Highlight all unavailable": [
-        "Destacar todos os indisponíveis"
+        "Destacar indisponíveis"
       ],
       "Insert": [
         "Inserir"
@@ -2046,7 +2046,7 @@
     },
     "B3.Notes.NoteList.Action": {
       "Archived": [
-        "Arquivados"
+        "Arquivadas"
       ],
       "Clear all filters": [
         "Limpar todos os filtros"
@@ -2192,7 +2192,7 @@
         "Pré-visualizar: ${ titleFormatPreview }"
       ],
       "Upgrade for per-tag preferences": [
-        "Fazer upgrade para preferências por etiqueta"
+        "Faça upgrade para obter preferências por tag"
       ]
     },
     "B3.Notes.NoteList.Label": {
@@ -2263,10 +2263,10 @@
         "Vazio"
       ],
       "Excluding pinned": [
-        "Excluindo fixado(s)"
+        "Excluindo fixados"
       ],
       "Excluding pinned and protected": [
-        "Excluindo fixado(s) e protegido(s)"
+        "Excluindo fixados e protegidos"
       ],
       "Excluding protected": [
         "Excluindo itens protegidos"
@@ -2323,7 +2323,7 @@
         "Seg"
       ],
       "Modified": [
-        "Modificado"
+        "Modificada"
       ],
       "Name": [
         "Nome"
@@ -2416,7 +2416,7 @@
         "Data de envio"
       ],
       "View": [
-        "Exibição"
+        "Exibir"
       ],
       "We": [
         "Qua"
@@ -2512,7 +2512,7 @@
     },
     "B4.Notes.EditingUI.Confirmation": {
       "Are you sure you want to change this note's type?": [
-        "Você tem certeza que deseja alterar o tipo desta nota?"
+        "Tem certeza que deseja alterar o tipo desta nota?"
       ],
       "Are you sure you want to discard this clip?": [
         "Tem certeza que deseja descartar este recorte?"
@@ -3084,7 +3084,7 @@
         "Adicionar tag"
       ],
       "Archived": [
-        "Arquivados"
+        "Arquivadas"
       ],
       "Change icon": [
         "Alterar ícone"
@@ -3250,7 +3250,7 @@
         "Conflitos"
       ],
       "Created At": [
-        "Criado em"
+        "Data de criação:"
       ],
       "Created at:": [
         "Criado em:"
@@ -3453,7 +3453,7 @@
         "10 min"
       ],
       "1h": [
-        "1h"
+        "1 h"
       ],
       "1m": [
         "1min"
@@ -3717,7 +3717,7 @@
     },
     "B5.SecuritySync.KeyStorage.Info": {
       "The email or password you entered is incorrect.\n\nPlease note that this sign-in request is made against the default server. If you are using a custom server, you must uninstall the app then reinstall, and sign back into your account.": [
-        "O e-mail ou a senha inseridos estão incorretos.\n\nObserve que esta solicitação de login é feita no servidor padrão. Se você usa um servidor personalizado, é preciso desinstalar o aplicativo, reinstalá-lo e entrar novamente na sua conta."
+        "O e-mail ou a senha inseridos está incorreto.\n\nObserve que esta solicitação de login é feita no servidor padrão. Se você usa um servidor personalizado, é preciso desinstalar o aplicativo, reinstalá-lo e entrar novamente na sua conta."
       ],
       "We've detected that your keychain has been wiped. This can happen when restoring your device from a backup. Please enter your account password for \"${ email }\" to restore your account keys.": [
         "Detectamos que seu keychain foi apagado. Isso pode acontecer ao restaurar seu dispositivo a partir de um backup. Insira a senha da conta \"${ email }\" para restaurar as chaves da sua conta."
@@ -3809,16 +3809,16 @@
     },
     "B5.SecuritySync.Protections.Label": {
       "1 Hour": [
-        "1 Hora"
+        "1 hora"
       ],
       "1 Minute": [
-        "1 Minuto"
+        "1 minuto"
       ],
       "1 Week": [
-        "1 Semana"
+        "1 semana"
       ],
       "5 Minutes": [
-        "5 Minutos"
+        "5 minutos"
       ]
     },
     "B5.SecuritySync.Sync.Action": {
@@ -3849,15 +3849,15 @@
     },
     "B5.SecuritySync.Sync.Subtitle": {
       "Option 1 — Restart Application:": [
-        "Opção 1: Reiniciar aplicativo:"
+        "Opção 1: reiniciar aplicativo:"
       ],
       "Option 2 — Sign Out and Back In:": [
-        "Opção 2 — encerrar sessão e entrar novamente:"
+        "Opção 2 — Encerrar sessão e entrar novamente:"
       ]
     },
     "B5.SecuritySync.Sync.Title": {
       "Out of Sync": [
-        "Fora de sincronização"
+        "Fora de sincronia"
       ]
     },
     "B5.SecuritySync.U2F.Label": {
@@ -3962,7 +3962,7 @@
         "Inicie sessão para sincronizar suas anotações e preferências em todos os seus dispositivos e ativar a criptografia de ponta a ponta."
       ],
       "Sign-in notification emails are available only on a subscription plan. Please upgrade in order to enable sign-in notifications.": [
-        "Os e-mails de notificação de início de sessão estão disponíveis apenas em um plano de assinatura. Faça upgrade para ativar as notificações de início de sessão."
+        "Os e-mails de notificação de início de sessão estão disponíveis apenas em um plano pago. Faça upgrade para ativar as notificações de início de sessão."
       ],
       "Storage Quota": [
         "Cota de armazenamento"
@@ -4045,16 +4045,16 @@
     },
     "B6.Preferences.Appearance.Action": {
       "Select the font size for plaintext notes": [
-        "Selecione o tamanho da fonte para notas de texto simples"
+        "Selecionar o tamanho da fonte para notas de texto não criptografado"
       ],
       "Select the line height for plaintext notes": [
-        "Selecione a altura da linha para notas de texto simples"
+        "Selecionar a altura da linha para notas de texto não criptografado"
       ],
       "Sets the font size in plaintext and ${ SuperName } notes": [
-        "Define o tamanho da fonte em notas de texto simples e notas do ${ SuperName }"
+        "Define o tamanho da fonte em notas de texto não criptografado e notas do ${ SuperName }"
       ],
       "Sets the line height (leading) in plaintext and ${ SuperName } notes": [
-        "Define a altura da linha (entrelinha) em notas de texto simples e ${ SuperName }"
+        "Define a altura da linha (entrelinha) em notas de texto não criptografado e ${ SuperName }"
       ],
       "Sets the max editor width for all notes": [
         "Define a largura máxima do editor para todas as notas"
@@ -4071,7 +4071,7 @@
         "Tema a ser usado no modo claro do sistema:"
       ],
       "Toggles the font style in plaintext and ${ SuperName } notes": [
-        "Alterna o estilo da fonte em notas de texto simples e do ${ SuperName }"
+        "Alterna o estilo da fonte em notas de texto não criptografado e do ${ SuperName }"
       ],
       "Use opaque style for UI elements instead of translucency": [
         "Use estilo opaco para elementos da interface em vez de translucidez"
@@ -4088,7 +4088,7 @@
         "Grande"
       ],
       "Loose": [
-        "Solto"
+        "Muito espaçado"
       ],
       "Medium": [
         "Média"
@@ -4100,7 +4100,7 @@
         "Normal"
       ],
       "Relaxed": [
-        "Relaxado"
+        "Espaçado"
       ],
       "Select the automatic dark theme": [
         "Selecionar o tema escuro automático"
@@ -4115,7 +4115,7 @@
         "Compacto"
       ],
       "Tight": [
-        "Compacto"
+        "Condensado"
       ]
     },
     "B6.Preferences.Appearance.Subtitle": {
@@ -4206,7 +4206,7 @@
         "Não edite este arquivo."
       ],
       "Drag and drop this metadata file into the File Backups preferences pane in the ${ AppName } desktop or web application interface.": [
-        "Arraste e solte este arquivo de metadados no painel de preferências de backups de arquivos na interface do aplicativo para desktop ou web do ${ AppName }."
+        "Arraste e solte este arquivo de metadados no painel de preferências de Backups de arquivos na interface do aplicativo para desktop ou web do ${ AppName }."
       ],
       "Files backups are enabled. When you upload a new file on any device and open this application, files will be backed up in encrypted form to:": [
         "O backup de arquivos está ativado. Quando você envia um novo arquivo em qualquer dispositivo e abre este aplicativo, será feito backup dos arquivos de forma criptografada em:"
@@ -4305,7 +4305,7 @@
     },
     "B6.Preferences.Backups.Subtitle": {
       "1. Choose related data file": [
-        "1. Escolha o arquivo de dados relacionado"
+        "1. Escolher o arquivo de dados relacionado"
       ],
       "2. Decrypt and save file to your computer": [
         "2. Descriptografe e salve o arquivo no seu computador"
@@ -4314,10 +4314,10 @@
         "Salvar automaticamente backups de todas as suas notas em pastas de texto não criptografado."
       ],
       "Automatically save backups of all your notes to this computer into plaintext, non-encrypted folders.": [
-        "Salve automaticamente backups de todas as suas notas neste computador em pastas de texto simples, não criptografadas."
+        "Salvar automaticamente backups de todas as suas notas neste computador em pastas de texto não criptografado, não criptografadas."
       ],
       "Automatically save encrypted backups of your files.": [
-        "Salve automaticamente backups criptografados dos seus arquivos."
+        "Salvar automaticamente backups criptografados dos seus arquivos."
       ],
       "Automatically save encrypted backups of your uploaded files to this computer.": [
         "Salvar automaticamente backups criptografados dos seus arquivos enviados para este computador."
@@ -4377,7 +4377,7 @@
         "Criar vista inteligente"
       ],
       "Create smart views to organize your notes according to conditions you define.": [
-        "Crie visualizações inteligentes para organizar suas anotações de acordo com as condições que você definir."
+        "Crie vistas inteligentes para organizar suas anotações de acordo com as condições que você definir."
       ],
       "Delete": [
         "Excluir"
@@ -4423,7 +4423,7 @@
         "Permite navegar com gestos"
       ],
       "Control whether the animated saving status is shown while editing. Error statuses are always shown regardless of preference.": [
-        "Controla se o status animado de salvamento é exibido durante a edição. Os status de erro são sempre exibidos, independentemente da preferência."
+        "Controlar se o status animado de salvamento é exibido durante a edição. Os status de erro são sempre exibidos, independentemente da preferência."
       ],
       "Default image alignment in ${ SuperName } notes": [
         "Alinhamento de imagem padrão nas notas do ${ SuperName }"
@@ -4576,7 +4576,7 @@
         "ex.: ${ NOTE_TITLE_FORMAT_PATTERN_EXAMPLE }"
       ],
       "Select tag to save Moments to...": [
-        "Selecione a tag na qual salvar os Momentos..."
+        "Selecione a tag na qual salvar os Moments..."
       ]
     },
     "B6.Preferences.General.Subtitle": {
@@ -4625,7 +4625,7 @@
         "Labs"
       ],
       "Moments": [
-        "Momentos"
+        "Moments"
       ],
       "New Note Defaults": [
         "Padrões de novas notas"
@@ -4637,7 +4637,7 @@
         "Ferramentas"
       ],
       "Upgrade for smart views": [
-        "Faça upgrade para visualizações inteligentes"
+        "Faça upgrade para vistas inteligentes"
       ],
       "When opening the app, show...": [
         "Quando você abrir o aplicativo, mostrar..."
@@ -4697,13 +4697,13 @@
         "O servidor local está ativado. Todos os dados são armazenados em:"
       ],
       "In order to connect to a MySQL database, ensure that your system has MySQL installed. For detailed instructions, visit the": [
-        "Para se conectar a um banco de dados MySQL, verifique se o MySQL está instalado no seu sistema. Para instruções detalhadas, acesse a"
+        "Para se conectar a um banco de dados MySQL, verifique se o MySQL está instalado no seu sistema. Para instruções detalhadas, acesse"
       ],
       "Open ${ AppName } on your mobile device and sign into your home server by specifying the sync server URL during sign in. The URL will be the Tailscale-based IP address of this computer, followed by the port number of your home server. For example, if your computer Tailscale IP address is 100.112.45.106 and your home server is running on port 3127, your sync server URL will be http://100.112.45.106:3127.": [
-        "Abra o ${ AppName } no seu dispositivo móvel e inicie sessão no seu servidor local especificando a URL do servidor de sincronização durante o início de sessão. A URL será o endereço IP baseado em Tailscale deste computador, seguido do número da porta do seu servidor local. Por exemplo, se o endereço IP Tailscale do seu computador for 100.112.45.106 e o seu servidor local estiver em execução na porta 3127, a URL do servidor de sincronização será http://100.112.45.106:3127."
+        "Abra o ${ AppName } no seu dispositivo móvel e inicie sessão no seu servidor local especificando o URL do servidor de sincronização durante o início de sessão. O URL será o endereço IP baseado em Tailscale deste computador, seguido do número da porta do seu servidor local. Por exemplo, se o endereço IP Tailscale do seu computador for 100.112.45.106 e o seu servidor local estiver em execução na porta 3127, o URL do servidor de sincronização será http://100.112.45.106:3127."
       ],
       "Restart your home server.": [
-        "Reinicie o servidor local."
+        "Reiniciar o servidor local."
       ],
       "Select a cloud drive to store your server's data in.": [
         "Selecione um drive na nuvem para armazenar os dados do seu servidor."
@@ -4761,7 +4761,7 @@
         "Chave do servidor de criptografia"
       ],
       "host": [
-        "servidor"
+        "host"
       ],
       "JWT Secret": [
         "Segredo JWT"
@@ -4909,7 +4909,7 @@
         "Para começar, inicie sessão ou registre-se para criar uma conta ${ AppName }."
       ],
       "Your new ${ ListedName } blog has been successfully created! You can publish a new post to your blog from ${ AppName } via the <i>Actions</i> menu in the editor pane. Open your blog settings to begin setting it up.": [
-        "Seu novo blog ${ ListedName } foi criado com sucesso! Você pode publicar uma nova publicação no seu blog a partir do ${ AppName } pelo menu <i>Ações</i> no painel do editor. Abra as configurações do seu blog para começar a configurá-lo."
+        "Seu novo blog ${ ListedName } foi criado com sucesso! Você pode publicar uma nova postagem no seu blog via ${ AppName } pelo menu <i>Ações</i> no painel do editor. Abra as configurações do seu blog para começar a configurá-lo."
       ]
     },
     "B6.Preferences.Listed.Status": {
@@ -4942,7 +4942,7 @@
         "Confirmar"
       ],
       "Create a free ${ ListedName } author account to get started.": [
-        "Crie uma conta de autor gratuita no ${ ListedName } para começar."
+        "Criar uma conta gratuita de autor no ${ ListedName }."
       ],
       "Download URL": [
         "URL de download"
@@ -5014,7 +5014,7 @@
         "Ajuda e feedback"
       ],
       "Hosted URL": [
-        "URL hospedada"
+        "URL hospedado"
       ],
       "Latest Version": [
         "Última versão"
@@ -5097,7 +5097,7 @@
     },
     "B6.Preferences.Plugins.Info": {
       "${ pluginName } has been successfully installed.": [
-        "${ pluginName } foi instalado com sucesso."
+        "O plug-in ${ pluginName } foi instalado com sucesso."
       ],
       "Plugins run in a secure sandbox and can only access data you allow it. Note types allow specialized editing experiences, but in most cases, the built-in ${ SuperName } note type can encapsulate any functionality found in plugins.": [
         "Os plug-ins são executados em um sandbox seguro e só podem acessar os dados que você permitir. Os tipos de nota permitem experiências de edição especializadas, mas, na maioria dos casos, o tipo de nota integrado do ${ SuperName } pode abranger qualquer funcionalidade encontrada em plug-ins."
@@ -5293,8 +5293,8 @@
         "${ notesCount } notas"
       ],
       "${ tagsCount } tag": [
-        "${ tagsCount } etiqueta",
-        "${ tagsCount } etiquetas"
+        "${ tagsCount } tag",
+        "${ tagsCount } tag"
       ],
       "authentication code": [
         "código de autenticação"
@@ -5429,7 +5429,7 @@
         "Todos os arquivos enviados por este usuário serão removidos. Esta ação não pode ser desfeita."
       ],
       "Are you sure you want to cancel this invitation?": [
-        "Você tem certeza de que deseja cancelar este convite?"
+        "Tem certeza de que deseja cancelar este convite?"
       ],
       "Cancel Invitation": [
         "Cancelar convite"
@@ -5503,7 +5503,7 @@
         "Sua assinatura ${ appNameBold }${ subscriptionTierBold } foi cancelada e expirou em ${ expirationDateBold }. Você pode assinar novamente abaixo, se desejar."
       ],
       "Your ${ appNameBold }${ subscriptionTierBold } subscription has been canceled but will remain valid until ${ expirationDateBold }. You may resubscribe below if you wish.": [
-        "Sua assinatura ${ appNameBold }${ subscriptionTierBold } foi cancelada, mas permanecerá válida até ${ expirationDateBold }. Você pode assinar novamente abaixo, se quiser."
+        "Sua assinatura do ${ appNameBold }${ subscriptionTierBold } foi cancelada, mas permanecerá válida até ${ expirationDateBold }. Você pode assinar novamente abaixo, se quiser."
       ],
       "Your ${ appNameBold }${ subscriptionTierBold } subscription will be renewed on ${ expirationDateBold }.": [
         "Sua assinatura ${ appNameBold }${ subscriptionTierBold } será renovada em ${ expirationDateBold }."
@@ -5643,7 +5643,7 @@
     },
     "B6.Preferences.Vaults.Info": {
       "Ask your contact for their ${ AppName } CollaborationID via secure email or chat. Then, enter it here to add them as a contact.": [
-        "Peça ao seu contato o CollaborationID no ${ AppName } por e-mail seguro ou chat. Em seguida, insira-o aqui para adicioná-lo como contato."
+        "Peça ao seu contato o CollaborationID no ${ AppName } por chat ou e-mail seguro. Em seguida, insira-o aqui para adicioná-lo como contato."
       ],
       "Choose your own key for your vault. This is an advanced option and is not recommended for most users.": [
         "Escolha sua própria chave para seu cofre. Esta é uma opção avançada e não é recomendada para a maioria dos usuários."
@@ -5932,7 +5932,7 @@
         "Os arquivos não podem ser enviados sem uma assinatura ativa. Faça upgrade do plano para usar o armazenamento de arquivos criptografados."
       ],
       "Please use ${ FileSafeName } or the ${ BoldName } Editor to attach images and files. Learn more at ${ FileSafeHelpUrl }.": [
-        "Use ${ FileSafeName } ou o ${ BoldName } Editor para anexar imagens e arquivos. Saiba mais em ${ FileSafeHelpUrl }."
+        "Use ${ FileSafeName } ou o editor ${ BoldName } para anexar imagens e arquivos. Saiba mais em ${ FileSafeHelpUrl }."
       ],
       "There was an error loading the file. Try again, or download the file and open it using another application.": [
         "Ocorreu um erro ao carregar o arquivo. Tente novamente ou baixe o arquivo e abra-o usando outro aplicativo."
@@ -6060,7 +6060,7 @@
         "Tamanho:"
       ],
       "Successfully downloaded ${ fileCount } files as archive": [
-        "Os ${ fileCount } arquivos foram baixados com sucesso como um arquivo"
+        "${ fileCount } arquivos foram baixados com sucesso como um arquivo"
       ],
       "Successfully downloaded file": [
         "Arquivo baixado com sucesso"
@@ -6131,7 +6131,7 @@
         "Centralizar"
       ],
       "Close modal": [
-        "Fechar modal"
+        "Fechar janela modal"
       ],
       "Done": [
         "Concluído"
@@ -6338,13 +6338,13 @@
         "Não foi possível confirmar a IAP."
       ],
       "Could not get purchase flow URL.": [
-        "Não foi possível obter a URL do fluxo de compra."
+        "Não foi possível obter o URL do fluxo de compra."
       ],
       "Could not get subscription token.": [
         "Não foi possível obter o token da assinatura."
       ],
       "Could not load purchase flow URL.": [
-        "Não foi possível carregar a URL do fluxo de compra."
+        "Não foi possível carregar o URL do fluxo de compra."
       ],
       "Failed to access purchase flow.": [
         "Falha ao acessar o fluxo de compra."
@@ -6370,10 +6370,10 @@
         "O recurso ${ feature.name } está em modo somente leitura."
       ],
       "${ featureNameLabel } is valid and you should not be seeing this message": [
-        "${ featureNameLabel } é válido e esta mensagem não deveria aparecer"
+        "${ featureNameLabel } é um recurso válido e esta mensagem não deveria aparecer"
       ],
       "${ ListedName } Custom Domain": [
-        "${ ListedName } Domínio personalizado"
+        "Domínio personalizado do ${ ListedName }"
       ],
       "${ MarkdownEditorName } Alternative": [
         "Alternativa ao ${ MarkdownEditorName }"
@@ -6421,13 +6421,13 @@
         "${ MarkdownEditorName } básico"
       ],
       "Create smart filters for viewing notes matching specific criteria.": [
-        "Crie filtros Smart para visualizar notas que correspondem a critérios específicos."
+        "Crie filtros inteligentes para visualizar notas que correspondem a critérios específicos."
       ],
       "Email backups": [
         "Backups de e-mail"
       ],
       "Encrypt and protect your 2FA secrets for all your internet accounts. Authenticator handles your 2FA secrets so that you never lose them again, or have to start over when you get a new device.": [
-        "Criptografe e proteja seus segredos de 2FA de todas as suas contas de internet. O autenticador gerencia seus segredos de 2FA para que você nunca mais os perca nem precise recomeçar quando tiver um novo dispositivo."
+        "Criptografe e proteja seus segredos de 2AF de todas as suas contas de internet. O autenticador gerencia seus segredos de 2AF para que você nunca mais os perca nem precise recomeçar quando tiver um novo dispositivo."
       ],
       "Encrypted attachments for your notes using your Dropbox, Google Drive, or WebDAV server. Limited to 50MB per file.": [
         "Anexos criptografados para suas notas usando seu Dropbox, Google Drive ou servidor WebDAV. Limitado a 50 MB por arquivo."

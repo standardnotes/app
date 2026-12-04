@@ -107,6 +107,7 @@ export class KeyboardService {
     this.updateAllModifiersFromEvent(event)
 
     const shortcut = this.commandMap.get(SCROLL_NOTE_TO_BOTTOM_KEYBOARD_COMMAND)
+
     if (
       !this.isDisabled &&
       keyEvent === KeyboardKeyEvent.Down &&

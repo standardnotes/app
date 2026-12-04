@@ -83,7 +83,7 @@
         "${ files }個のファイル"
       ],
       "${ notes } note": [
-        "${ notes }メモ"
+        "${ notes }件のメモ"
       ],
       "${ tags } tag": [
         "${ tags }個のタグ"
@@ -282,7 +282,7 @@
         "ワークスペースを削除"
       ],
       "Email us": [
-        "メールで問い合わせ"
+        "メールで問い合わせる"
       ],
       "End Sessions": [
         "セッションを終了"
@@ -358,7 +358,7 @@
         "アカウントを同期できないようです。理由：${ application.syncStatusController.errorMessage }"
       ],
       "Missing Session": [
-        "セッションが見つかりません。"
+        "セッションが見つかりません"
       ],
       "Please sign in to an account in order to continue with your request.": [
         "リクエストを続行するには、アカウントにサインインしてください。"
@@ -441,7 +441,7 @@
         "サーバーとのアカウントセッションを更新しています。もう一度リクエストを実行してください。"
       ],
       "Your credentials are needed for ${ email } to refresh your session with the server.": [
-        "サーバーとのセッションを再読み込みするには、${ email }の認証情報が必要です。"
+        "サーバーとのセッションを更新するには、${ email }の認証情報が必要です。"
       ],
       "Your credentials are needed to refresh your session with the server.": [
         "サーバーとのセッションを再読み込みするには、認証情報が必要です。"
@@ -1022,10 +1022,10 @@
         "${ component.displayName }が次の項目へのアクセスを求めています：${ permissionsString }"
       ],
       "Add a passcode or create an account to require authentication to view this ${ itemTypeLabel }.": [
-        "この${ itemTypeLabel }を表示する際に認証を求めるには、パスコードを追加するか、アカウントを作成してください。"
+        "${ itemTypeLabel }を表示する際に認証を求めるには、パスコードを追加するか、アカウントを作成してください。"
       ],
       "Authenticate to view this ${ itemTypeLabel }.": [
-        "この${ itemTypeLabel }を表示するには、認証が必要です。"
+        "${ itemTypeLabel }を表示するには、認証が必要です。"
       ],
       "Enable the Hosted option for this component by opening the Preferences > General > Advanced Settings menu and toggling 'Use hosted when local is unavailable' under this component's options. Then press Reload.": [
         "「設定」>「一般」>「詳細設定」メニューを開き、このコンポーネントのオプションにある「ローカルが利用できない場合はホスト型を使用」を切り替えることで、このコンポーネントのホスト型オプションを有効にします。その後、「再読み込み」を押してください。"
@@ -1234,7 +1234,7 @@
         "${ selectedRows.length }行が選択済み"
       ],
       "${ stats.localDataCurrent }/${ stats.localDataTotal } items...": [
-        "${ stats.localDataCurrent }/${ stats.localDataTotal } アイテム..."
+        "${ stats.localDataCurrent }/${ stats.localDataTotal } 件のアイテム..."
       ],
       "Copied!": [
         "コピーしました！"
@@ -1567,7 +1567,7 @@
         "書式をクリア"
       ],
       "Close (${ closeShortcut })": [
-        "閉じる（${ closeShortcut }）"
+        "閉じる (${ closeShortcut })"
       ],
       "Close (${ searchToggleShortcut })": [
         "閉じる（${ searchToggleShortcut }）"
@@ -1603,10 +1603,10 @@
         "見出し 6"
       ],
       "Highlight all results": [
-        "すべての結果をハイライト"
+        "すべての検索結果をハイライト"
       ],
       "Highlight all unavailable": [
-        "利用できないものをすべてハイライト"
+        "すべての結果のハイライト表示は利用できません"
       ],
       "Insert": [
         "挿入"
@@ -1666,7 +1666,7 @@
         "置換 (Ctrl + Enter)"
       ],
       "Replace (Enter)": [
-        "置き換え（Enter）"
+        "置き換え (Enter)"
       ],
       "Replace all (Ctrl + Alt + Enter)": [
         "すべて置換 (Ctrl + Alt + Enter)"
@@ -1702,7 +1702,7 @@
         "置換モードを切り替え"
       ],
       "Toggle Replace Mode (${ replaceShortcut })": [
-        "置換モードを切り替え（${ replaceShortcut }）"
+        "置換モードを切り替え (${ replaceShortcut })"
       ],
       "Toggle Replace Mode (${ toggleReplaceShortcut })": [
         "置換モードを切り替え（${ toggleReplaceShortcut }）"
@@ -2178,7 +2178,7 @@
         "アイテムがありません"
       ],
       "Preview: ${ titleFormatPreview }": [
-        "プレビュー: ${ titleFormatPreview }"
+        "プレビュー：${ titleFormatPreview }"
       ],
       "Upgrade for per-tag preferences": [
         "タグごとの設定を利用するにはアップグレードが必要です"
@@ -2288,7 +2288,7 @@
         "グローバル"
       ],
       "Include": [
-        "含める"
+        "検索対象に含めるもの"
       ],
       "January": [
         "1月"
@@ -2387,7 +2387,7 @@
         "日"
       ],
       "Table view": [
-        "表を表示"
+        "テーブル表示"
       ],
       "Th": [
         "木"
@@ -3476,12 +3476,12 @@
         "ワークスペースを切り替え"
       ],
       "Tap to use biometrics": [
-        "タップして生体認証を使用"
+        "タップして生体認証を行う"
       ]
     },
     "B5.SecuritySync.Challenge.Error": {
       "Failed to obtain device response": [
-        "デバイス応答の取得に失敗しました"
+        "デバイスからの応答を取得できませんでした"
       ],
       "Incorrect credentials entered. Please try again.": [
         "入力された認証情報が正しくありません。もう一度お試しください。"
@@ -3493,7 +3493,7 @@
         "このアイテムは復元できません。"
       ],
       "Unable to find key ${ keyId } for this item. You may try signing out and back in; if that doesn't help, check your backup files for a key with this ID and import it.": [
-        "このアイテムのキー${ keyId }が見つかりません。サインアウトしてから再度サインインしてみてください。それでも解決しない場合は、このIDのキーがないかバックアップファイルを確認し、インポートしてください。"
+        "このアイテムのキー（${ keyId }）が見つかりません。サインアウトしてから再度サインインしてみてください。それでも解決しない場合は、このIDのキーがないかバックアップファイルを確認し、インポートしてください。"
       ],
       "Unable to recover your key with the attempted password. Please try again.": [
         "入力したパスワードでキーを回復できませんでした。再度お試しください。"
@@ -3507,7 +3507,7 @@
         "パスコードを追加するには認証が必要です。"
       ],
       "Authentication is required to approve this note for ${ ListedName }": [
-        "このメモを ${ ListedName } に対して承認するには認証が必要です"
+        "このメモを${ ListedName }に対して承認するには認証が必要です"
       ],
       "Authentication is required to change your passcode": [
         "パスコードを変更するには認証が必要です。"
@@ -3558,25 +3558,25 @@
         "${ dateString }に変更された後のアカウントパスワードを入力してください。"
       ],
       "Enter your account password as it was when you changed your email on ${ dateString }.": [
-        "${ dateString } にメールを変更した時点のアカウントパスワードを入力してください。"
+        "${ dateString }にメールを変更した時点のアカウントパスワードを入力してください。"
       ],
       "Enter your account password as it was when you registered ${ dateString }.": [
-        "${ dateString } に登録した時点のアカウントパスワードを入力してください。"
+        "${ dateString }に登録した時点のアカウントパスワードを入力してください。"
       ],
       "Enter your account password as it was when you upgraded your encryption version on ${ dateString }.": [
         "${ dateString }に暗号化バージョンをアップグレードしたときのアカウントパスワードを入力してください。"
       ],
       "Enter your application passcode after it was changed on ${ dateString }.": [
-        "アプリのパスコードが ${ dateString } に変更された後、新しいパスコードを入力してください。"
+        "アプリのパスコードが${ dateString }に変更された後、新しいパスコードを入力してください。"
       ],
       "Enter your application passcode as it was when you created it on ${ dateString }.": [
         "アプリのパスコードを、${ dateString }に作成したときと同じ内容で入力してください。"
       ],
       "Obtained Device Response": [
-        "デバイスの応答を取得済み"
+        "デバイスからの応答を取得しました"
       ],
       "Unlock ${ vaultName }": [
-        "${ vaultName } のロックを解除"
+        "${ vaultName }のロックを解除"
       ],
       "You must enter your passcode in order to save your new credentials.": [
         "新しい認証情報を保存するには、パスコードを入力する必要があります。"
@@ -3591,10 +3591,10 @@
         "ローカルデータのストレージ構造をアップグレードするには、アプリのパスコードが必要です。"
       ],
       "Your credentials have successfully been updated.": [
-        "認証情報が正常に更新されました。"
+        "認証情報を更新しました。"
       ],
       "Your key has successfully been recovered.": [
-        "鍵の回復に成功しました。"
+        "キーを回復しました。"
       ],
       "Your passcode is required in order to register for an account.": [
         "アカウントの登録には、パスコードが必要です。"
@@ -3611,7 +3611,7 @@
         "アカウントパスワード"
       ],
       "Allow protected access for": [
-        "保護されたアクセスを許可する対象"
+        "保護されたメモへのアクセスを許可する期間："
       ],
       "Application Passcode": [
         "アプリのパスコード"
@@ -3753,7 +3753,7 @@
         "ローカルパスコードを忘れた場合、このデバイスからローカルデータをクリアしてアカウントに再サインインする以外に方法はありません。"
       ],
       "Your keys are currently stored in your operating system's ${ keychainName }. Adding a passcode prevents even your operating system from reading them.": [
-        "キーは現在、オペレーティングシステムの${ keychainName }に保管されています。パスコードを追加すると、オペレーティングシステムでさえもキーを読み取ることができなくなります。"
+        "キーは現在、オペレーティングシステムの${ keychainName }に保管されています。パスコードを追加すると、オペレーティングシステムからもキーを読み取れなくなります。"
       ]
     },
     "B5.SecuritySync.Passcode.Label": {
@@ -3798,16 +3798,16 @@
     },
     "B5.SecuritySync.Protections.Label": {
       "1 Hour": [
-        "1 時間"
+        "1時間"
       ],
       "1 Minute": [
-        "1 分"
+        "1分"
       ],
       "1 Week": [
-        "1 週間"
+        "1週間"
       ],
       "5 Minutes": [
-        "5 分"
+        "5分"
       ]
     },
     "B5.SecuritySync.Sync.Action": {
@@ -3838,15 +3838,15 @@
     },
     "B5.SecuritySync.Sync.Subtitle": {
       "Option 1 — Restart Application:": [
-        "オプション1: アプリを再起動:"
+        "方法1：アプリを再起動"
       ],
       "Option 2 — Sign Out and Back In:": [
-        "オプション2：サインアウトして再度サインイン："
+        "方法2：サインアウトして再度サインイン"
       ]
     },
     "B5.SecuritySync.Sync.Title": {
       "Out of Sync": [
-        "同期していません"
+        "同期されていません"
       ]
     },
     "B5.SecuritySync.U2F.Label": {
@@ -3962,7 +3962,7 @@
         "このデバイスを除くすべてのデバイスからサインアウトしますか？"
       ],
       "You're signed in as ${ emailSpan }": [
-        "${ emailSpan } としてサインインしています。"
+        "${ emailSpan }としてサインインしています。"
       ],
       "Your email has been successfully changed.": [
         "メールアドレスを変更しました。"
@@ -3976,10 +3976,10 @@
         "ファイルストレージ使用量"
       ],
       "Learn More": [
-        "もっと詳しく"
+        "詳しく見る"
       ],
       "New Email": [
-        "新しいメール"
+        "新しいメールアドレス"
       ],
       "Upgrade": [
         "アップグレード"
@@ -4036,27 +4036,27 @@
         "プレーンテキストのメモのフォントサイズを選択"
       ],
       "Select the line height for plaintext notes": [
-        "プレーンテキストのメモの行の高さを選択"
+        "プレーンテキストのメモの行間を選択"
       ],
       "Sets the font size in plaintext and ${ SuperName } notes": [
-        "プレーンテキストと ${ SuperName } のメモのフォントサイズを設定します"
+        "プレーンテキスト形式および${ SuperName }形式のメモのフォントサイズを設定します"
       ],
       "Sets the line height (leading) in plaintext and ${ SuperName } notes": [
-        "プレーンテキストおよび${ SuperName }のメモの行の高さ（行間）を設定します"
+        "プレーンテキストと${ SuperName }のメモの行間を設定します"
       ],
       "Sets the max editor width for all notes": [
-        "すべてのメモのエディターの最大幅を設定します"
+        "すべてのメモの編集領域の最大幅を設定します。"
       ]
     },
     "B6.Preferences.Appearance.Info": {
       "Automatically change active theme based on your system settings.": [
-        "システム設定に基づいてアクティブなテーマを自動的に変更します。"
+        "システムの設定に合わせて、使用するテーマを自動的に切り替えます。"
       ],
       "Theme to be used for system dark mode:": [
-        "システムのダークモードで使用するテーマ："
+        "システムのダークモードで使用するテーマ"
       ],
       "Theme to be used for system light mode:": [
-        "システムのライトモードで使用するテーマ:"
+        "システムのライトモードで使用するテーマ"
       ],
       "Toggles the font style in plaintext and ${ SuperName } notes": [
         "プレーンテキストのメモと${ SuperName }のメモでフォントスタイルを切り替えます"
@@ -4088,7 +4088,7 @@
         "通常"
       ],
       "Relaxed": [
-        "ゆったり"
+        "やや広め"
       ],
       "Select the automatic dark theme": [
         "自動ダークテーマを選択"
@@ -4114,7 +4114,7 @@
         "自動ライトテーマ"
       ],
       "Disable translucent UI": [
-        "半透明のUIを無効化"
+        "半透明のUIを無効にする"
       ],
       "Editor width": [
         "エディターの幅"
@@ -4145,7 +4145,7 @@
         "メタデータファイルを復号化しています..."
       ],
       "Change Location": [
-        "位置を変更"
+        "保存場所を変更"
       ],
       "Choose": [
         "選択"
@@ -4179,7 +4179,7 @@
     },
     "B6.Preferences.Backups.Info": {
       "${ decryptedFileNameBold } has been successfully decrypted and saved to your chosen directory.": [
-        "${ decryptedFileNameBold } は正常に復号化され、選択したディレクトリに保存されました。"
+        "${ decryptedFileNameBold }を復号化し、選択したフォルダーに保存しました。"
       ],
       "Automatically save encrypted and decrypted backups of your note and tag data.": [
         "メモとタグのデータの暗号化済みバックアップと復号化されたバックアップを自動的に保存します。"
@@ -4200,7 +4200,7 @@
         "ファイルのバックアップが有効になっています。任意のデバイスで新しいファイルをアップロードし、このアプリを開くと、ファイルは暗号化された形式で次の場所にバックアップされます："
       ],
       "How often to receive backups.": [
-        "バックアップを受け取る頻度。"
+        "バックアップの受信頻度"
       ],
       "No email backups": [
         "メールバックアップなし"
@@ -4215,10 +4215,10 @@
         "以下のファイルとキーデータは、アカウントパスワードで暗号化されています。"
       ],
       "To decrypt a backup file, drag and drop the file's respective ${ metadataFileName } file here or select it below.": [
-        "バックアップファイルを復号化するには、対応する ${ metadataFileName } ファイルをここにドラッグ＆ドロップするか、下から選択してください。"
+        "バックアップファイルを復号化するには、対応する${ metadataFileName }ファイルをここにドラッグ＆ドロップするか、下から選択してください。"
       ],
       "To enable file backups, use the ${ AppName } desktop application.": [
-        "ファイルのバックアップを有効にするには、${ AppName } デスクトップアプリを使用してください。"
+        "ファイルのバックアップを有効にするには、${ AppName }デスクトップアプリを使用してください。"
       ],
       "To enable plaintext backups, use the ${ AppName } desktop application.": [
         "プレーンテキストバックアップを有効にするには、${ AppName }デスクトップアプリを使用してください。"
@@ -4238,7 +4238,7 @@
         "${ AppName }バックアップ - ${ formattedDate }.zip"
       ],
       "${ AppName } Backup and Import File": [
-        "${ AppName }バックアップとインポートファイル"
+        "${ AppName }のバックアップとインポートファイル"
       ],
       "${ AppName } Encrypted Backup and Import File - ${ formattedDate }": [
         "${ AppName }の暗号化バックアップおよびインポートファイル - ${ formattedDate }"
@@ -4273,7 +4273,7 @@
         "ファイルのバックアップが有効になっていません。有効にすると、ファイルのバックアップ先を選択できます。"
       ],
       "Plaintext backups are enabled and saved to:": [
-        "プレーンテキストバックアップは有効で、保存先は次のとおりです:"
+        "プレーンテキストバックアップは有効になっており、次の場所に保存されます："
       ],
       "Plaintext backups are not enabled. Enable to choose where your data is backed up.": [
         "プレーンテキストバックアップは有効になっていません。有効にすると、データのバックアップ先を選択できます。"
@@ -4293,7 +4293,7 @@
     },
     "B6.Preferences.Backups.Subtitle": {
       "1. Choose related data file": [
-        "1. 関連するデータファイルを選択"
+        "1. 対応するデータファイルを選択"
       ],
       "2. Decrypt and save file to your computer": [
         "2. ファイルを復号化してコンピューターに保存"
@@ -4311,7 +4311,7 @@
         "アップロードしたファイルの暗号化バックアップをこのコンピューターに自動保存します。"
       ],
       "Automatically save encrypted text backups of all your note and tag data to this computer.": [
-        "すべてのメモとタグのデータの暗号化テキストバックアップをこのコンピューターに自動保存します。"
+        "すべてのメモとタグのデータを暗号化したテキストバックアップとして、このコンピューターに自動保存します。"
       ],
       "Download a backup of all your text-based data": [
         "すべてのテキストベースデータのバックアップをダウンロード"
@@ -4325,7 +4325,7 @@
     },
     "B6.Preferences.Backups.Title": {
       "Automatic Encrypted Text Backups": [
-        "暗号化テキストの自動バックアップ"
+        "暗号化されたテキストの自動バックアップ"
       ],
       "Automatic file backups": [
         "自動ファイルバックアップ"
@@ -4334,7 +4334,7 @@
         "自動プレーンテキストバックアップ"
       ],
       "Backup Decryption": [
-        "バックアップの復号"
+        "バックアップの復号化"
       ],
       "Data backups": [
         "データのバックアップ"
@@ -4374,7 +4374,7 @@
         "編集"
       ],
       "Learn more": [
-        "詳細"
+        "詳しく見る"
       ],
       "Options": [
         "オプション"
@@ -4405,7 +4405,7 @@
     },
     "B6.Preferences.General.Info": {
       ". Use [] to escape formatting.": [
-        "。書式をエスケープするには[]を使用します。"
+        "書式をエスケープするには[]を使用します。"
       ],
       "Allows using gestures to navigate": [
         "ジェスチャーでのナビゲーションを可能にします"
@@ -4438,13 +4438,13 @@
         "有効にすると、メモにネストされたタグを追加したときに、関連する親タグがすべて自動的に追加されます。"
       ],
       "When enabled, the ${ SuperName } toolbar will always be shown at the top of the note. It can be temporarily toggled using Cmd/Ctrl+Shift+K. When disabled, the ${ SuperName } toolbar will only be shown as a floating toolbar when text is selected.": [
-        "有効にすると、${ SuperName } ツールバーが常にメモの上部に表示されます。Cmd/Ctrl+Shift+K で一時的に切り替えられます。無効にすると、${ SuperName } ツールバーはテキストを選択したときにフローティングツールバーとしてのみ表示されます。"
+        "有効にすると、${ SuperName }ツールバーが常にメモの上部に表示されます。Cmd/Ctrl+Shift+K で一時的に切り替えられます。無効にすると、${ SuperName }ツールバーはテキストを選択したときにフローティングツールバーとしてのみ表示されます。"
       ],
       "Whether a confirmation dialog should be shown before closing the app.": [
         "アプリを閉じる前に確認ダイアログを表示するかどうか。"
       ],
       "Your offline subscription code has been successfully activated.": [
-        "ホームサーバー用サブスクリプションコードが正常に有効化されました。"
+        "ホームサーバー用サブスクリプションコードが有効化されました。"
       ],
       "Your offline subscription code has been successfully removed.": [
         "ホームサーバー用サブスクリプションのコードを削除しました。"
@@ -4476,7 +4476,7 @@
         "ホームサーバー用サブスクリプションコード"
       ],
       "Pane switch gestures": [
-        "ペイン切り替えジェスチャー"
+        "ジェスチャーで画面を切り替える"
       ],
       "Predicate:": [
         "述語："
@@ -4533,7 +4533,7 @@
     },
     "B6.Preferences.General.Language.Spotlight.ActionDismiss": {
       "Not now": [
-        "今はしない"
+        "後で"
       ]
     },
     "B6.Preferences.General.Language.Spotlight.ActionOpen": {
@@ -4543,10 +4543,10 @@
     },
     "B6.Preferences.General.Language.Spotlight.Info": {
       "You can now use the app in your preferred language. Turn on this Labs feature in Preferences → General → Language. Your browser language is used when no preference is set.": [
-        "お好みの言語でアプリを使用できるようになりました。設定 → 一般 → 言語でこのラボ機能をオンにしてください。設定がない場合はブラウザの言語が使用されます。"
+        "お好みの言語でアプリを使用できるようになりました。「設定」→「一般」→「言語」で、このラボ機能を有効にしてください。言語が設定されていない場合は、ブラウザの言語が使用されます。"
       ],
       "You can now use the app in your preferred language. Turn on this Labs feature in Preferences → General → Language. Your OS language is used when no preference is set.": [
-        "お好みの言語でアプリを使用できるようになりました。設定 → 一般 → 言語でこのラボ機能をオンにしてください。設定がない場合はOSの言語が使用されます。"
+        "お好みの言語でアプリを使用できるようになりました。「設定」→「一般」→「言語」で、このラボ機能を有効にしてください。言語が設定されていない場合は、OSの言語が使用されます。"
       ]
     },
     "B6.Preferences.General.Language.Subtitle": {
@@ -4561,7 +4561,7 @@
     },
     "B6.Preferences.General.Placeholder": {
       "e.g. ${ NOTE_TITLE_FORMAT_PATTERN_EXAMPLE }": [
-        "例: ${ NOTE_TITLE_FORMAT_PATTERN_EXAMPLE }"
+        "例：${ NOTE_TITLE_FORMAT_PATTERN_EXAMPLE }"
       ],
       "Select tag to save Moments to...": [
         "Momentsの保存先タグを選択..."
@@ -4569,7 +4569,7 @@
     },
     "B6.Preferences.General.Subtitle": {
       "Activate": [
-        "有効化"
+        "有効にする"
       ],
       "Add all parent tags when adding a nested tag to a note": [
         "メモにネストされたタグを追加するときにすべての親タグを追加する"
@@ -4596,7 +4596,7 @@
         "${ SuperName }のメモで常に表示されるツールバーを使用する"
       ],
       "Your personal photo journal": [
-        "あなただけの写真日記"
+        "自分だけの写真日記"
       ]
     },
     "B6.Preferences.General.Title": {
@@ -4613,7 +4613,7 @@
         "ラボ"
       ],
       "Moments": [
-        "モーメント"
+        "Moments"
       ],
       "New Note Defaults": [
         "新しいメモのデフォルト設定"
@@ -4639,7 +4639,7 @@
         "適用して再起動"
       ],
       "Change Location": [
-        "位置を変更"
+        "保存場所を変更"
       ],
       "Close": [
         "閉じる"
@@ -4648,12 +4648,12 @@
         "MySQLのウェブサイト"
       ],
       "Open Location": [
-        "場所を開く"
+        "保存場所を開く"
       ]
     },
     "B6.Preferences.HomeServer.Error": {
       "${ locationError }. Restoring to initial location in a moment...": [
-        "${ locationError }。まもなく初期位置に復元します..."
+        "${ locationError }。まもなく元の保存場所に戻します..."
       ],
       "Please start your home server before activating offline features.": [
         "オフライン機能を有効にする前に、ホームサーバーを起動してください。"
@@ -4661,7 +4661,7 @@
     },
     "B6.Preferences.HomeServer.Info": {
       "Accessible on local network at": [
-        "ローカルネットワークでのアクセス先:"
+        "ローカルネットワークでのアクセス先："
       ],
       "Activate the Tailscale VPN on your mobile device.": [
         "モバイルデバイスでTailscale VPNを有効にしてください。"
@@ -4682,13 +4682,13 @@
         "自動バックアップを行うには、Dropbox、Tresorit、iCloud Driveなどの同期されたクラウドフォルダーにサーバーのデータを置くことができます。"
       ],
       "Home server is enabled. All data is stored at:": [
-        "ホームサーバーは有効です。すべてのデータは次の場所に保管されています:"
+        "ホームサーバーは有効です。すべてのデータは次の場所に保管されています："
       ],
       "In order to connect to a MySQL database, ensure that your system has MySQL installed. For detailed instructions, visit the": [
         "MySQLデータベースに接続するには、システムにMySQLがインストールされていることを確認してください。詳細な手順については、次をご覧ください"
       ],
       "Open ${ AppName } on your mobile device and sign into your home server by specifying the sync server URL during sign in. The URL will be the Tailscale-based IP address of this computer, followed by the port number of your home server. For example, if your computer Tailscale IP address is 100.112.45.106 and your home server is running on port 3127, your sync server URL will be http://100.112.45.106:3127.": [
-        "モバイルデバイスで${ AppName }を開き、サインイン時に同期サーバーのURLを指定してホームサーバーにサインインします。URLは、このコンピューターのTailscaleベースのIPアドレスに、ホームサーバーのポート番号を続けたものになります。たとえば、コンピューターのTailscale IPアドレスが100.112.45.106で、ホームサーバーがポート3127で実行されている場合、同期サーバーのURLはhttp://100.112.45.106:3127になります。"
+        "モバイルデバイスで${ AppName }を開き、サインイン時に同期サーバーのURLを指定してホームサーバーにサインインします。URLは、このコンピューターのTailscaleベースのIPアドレスに、ホームサーバーのポート番号を続けたものになります。たとえば、コンピューターのTailscale IPアドレスが 100.112.45.106 で、ホームサーバーがポート 3127 で実行されている場合、同期サーバーのURLは http://100.112.45.106:3127 になります。"
       ],
       "Restart your home server.": [
         "ホームサーバーを再起動してください。"
@@ -4697,13 +4697,13 @@
         "サーバーのデータを保存するクラウドドライブを選択してください。"
       ],
       "You are not currently signed into your home server. To use your home server, sign in or register using ${ url }": [
-        "現在、ホームサーバーにサインインしていません。ホームサーバーを使用するには、${ url } を使用してサインインまたは登録してください。"
+        "現在、ホームサーバーにサインインしていません。ホームサーバーを使用するには、${ url }からサインインまたはアカウント登録してください。"
       ],
       "You are not currently signed into your home server. To use your home server, sign out of ${ email }, then sign in or register using ${ url }.": [
-        "現在、ホームサーバーにサインインしていません。ホームサーバーを使用するには、${ email }からサインアウトし、${ url }を使用してサインインまたは登録してください。"
+        "現在、ホームサーバーにサインインしていません。ホームサーバーを使用するには、${ email }からサインアウトし、${ url }からサインインまたはアカウント登録してください。"
       ],
       "Your ${ AppName } data is always end-to-end encrypted on disk, so your cloud provider will not be able to read your notes or files.": [
-        "${ AppName } のデータは常にディスク上でエンドツーエンド暗号化されているため、クラウドプロバイダーはメモやファイルを読み取ることができません。"
+        "${ AppName }のデータは常にディスク上でエンドツーエンド暗号化されているため、クラウドプロバイダーはメモやファイルを読み取ることができません。"
       ],
       "Your home server is offline.": [
         "ホームサーバーがオフラインです。"
@@ -4732,7 +4732,7 @@
         "MySQL"
       ],
       "Register on ${ tailscaleLink } for free.": [
-        "${ tailscaleLink }で無料登録してください。"
+        "${ tailscaleLink }から無料で登録してください。"
       ],
       "SQLite": [
         "SQLite"
@@ -4851,7 +4851,7 @@
         "プレミアム機能を有効にする"
       ],
       "Advanced settings": [
-        "高度な設定"
+        "詳細設定"
       ],
       "Backing up your data": [
         "データをバックアップ中"
@@ -4888,10 +4888,10 @@
         "${ ListedName }は、メモから直接公開ジャーナルを作成できる無料のブログプラットフォームです。"
       ],
       "${ ListedName } will permanently shut down on December 31, 2026.": [
-        "${ ListedName }は2026年12月31日をもって完全にサービスを終了します。"
+        "${ ListedName }は2026年12月31日をもってサービスを終了します。"
       ],
       "Note: The ${ ListedName } platform will permanently shut down December 31, 2026. Your data published on ${ ListedName } will still be available in your personal ${ AppName } account.": [
-        "注意: ${ ListedName } プラットフォームは2026年12月31日に完全に終了します。${ ListedName } で公開したデータは、個人の ${ AppName } アカウントで引き続き利用できます。"
+        "注意：${ ListedName } プラットフォームは2026年12月31日に完全に終了します。${ ListedName } で公開したデータは、個人の${ AppName }アカウントで引き続き利用できます。"
       ],
       "To get started, sign in or register for a ${ AppName } account.": [
         "開始するには、${ AppName }のアカウントにサインインするか、登録してください。"
@@ -4910,7 +4910,7 @@
         "${ ListedName }のブログ"
       ],
       "Your blogs on ${ ListedName }": [
-        "${ ListedName } でのあなたのブログ"
+        "${ ListedName }で公開しているブログ"
       ]
     },
     "B6.Preferences.Other.Action": {
@@ -4930,7 +4930,7 @@
         "確認"
       ],
       "Create a free ${ ListedName } author account to get started.": [
-        "始めるには、無料の ${ ListedName } 作成者アカウントを作成してください。"
+        "利用を開始するには、無料の${ ListedName }投稿者アカウントを作成してください。"
       ],
       "Download URL": [
         "ダウンロードURL"
@@ -5002,7 +5002,7 @@
         "ヘルプとフィードバック"
       ],
       "Hosted URL": [
-        "ホスト URL"
+        "ホストURL"
       ],
       "Latest Version": [
         "最新バージョン"
@@ -5011,7 +5011,7 @@
         "名前"
       ],
       "New": [
-        "新着"
+        "新着情報"
       ],
       "Plugins": [
         "プラグイン"
@@ -5035,7 +5035,7 @@
         "バージョン"
       ],
       "What's New": [
-        "最新情報"
+        "新着情報"
       ],
       "Your Version": [
         "お使いのバージョン"
@@ -5063,7 +5063,7 @@
         "プラグインを閲覧"
       ],
       "Confirm Extension": [
-        "拡張機能を確認"
+        "拡張機能の確認"
       ],
       "Install Custom Plugin": [
         "カスタムプラグインをインストール"
@@ -5085,10 +5085,10 @@
     },
     "B6.Preferences.Plugins.Info": {
       "${ pluginName } has been successfully installed.": [
-        "${ pluginName } は正常にインストールされました。"
+        "${ pluginName }がインストールされました。"
       ],
       "Plugins run in a secure sandbox and can only access data you allow it. Note types allow specialized editing experiences, but in most cases, the built-in ${ SuperName } note type can encapsulate any functionality found in plugins.": [
-        "プラグインは安全なサンドボックス内で実行され、アクセスを許可したデータにのみアクセスできます。メモの種類を使用すると専門的な編集体験が可能になりますが、ほとんどの場合、組み込みの ${ SuperName } メモの種類でプラグインにあるあらゆる機能を包含できます。"
+        "プラグインは安全なサンドボックス内で実行され、許可されたデータにのみアクセスできます。メモの種類によって、それぞれに特化した編集機能を利用できますが、ほとんどの場合、組み込みの${ SuperName }メモでもプラグインと同様の機能を利用できます。"
       ]
     },
     "B6.Preferences.Plugins.Label": {
@@ -5131,13 +5131,13 @@
         "すべて削除"
       ],
       "Disable Biometrics Lock": [
-        "生体認証ロックを無効化"
+        "生体認証ロックを無効にする"
       ],
       "Disable Multitasking Privacy": [
-        "マルチタスク時のプライバシーを無効化"
+        "マルチタスク時のプライバシーを無効にする"
       ],
       "Disable Multitasking/Screenshot Privacy": [
-        "マルチタスク/スクリーンショットプライバシーを無効化"
+        "マルチタスク/スクリーンショットプライバシーを無効にする"
       ],
       "Enable Biometrics Lock": [
         "生体認証ロックを有効にする"
@@ -5149,7 +5149,7 @@
         "マルチタスク/スクリーンショットのプライバシーを有効にする"
       ],
       "End Unprotected Access": [
-        "非保護アクセスを終了"
+        "保護なしのアクセスを終了"
       ],
       "Export": [
         "エクスポート"
@@ -5161,7 +5161,7 @@
         "完了"
       ],
       "Learn more": [
-        "詳細"
+        "詳しく見る"
       ],
       "Next": [
         "次へ"
@@ -5183,10 +5183,10 @@
     },
     "B6.Preferences.Security.Error": {
       "${ erroredItems.length } items are errored and could not be decrypted.": [
-        "${ erroredItems.length } 件のアイテムがエラー状態で、復号化できませんでした。"
+        "${ erroredItems.length }件のアイテムがエラー状態で、復号化できませんでした。"
       ],
       "Could not prepare security key registration": [
-        "セキュリティキーの登録を準備できませんでした"
+        "セキュリティキーの登録準備に失敗しました"
       ],
       "Device name is required": [
         "デバイス名は必須です"
@@ -5197,7 +5197,7 @@
     },
     "B6.Preferences.Security.Info": {
       "${ contentTypeDisplay } created on ${ createdAtString }": [
-        "${ contentTypeDisplay } は ${ createdAtString } に作成されました"
+        "${ contentTypeDisplay }は${ createdAtString }に作成されました"
       ],
       "Actions like viewing or searching protected notes, exporting decrypted backups, or revoking an active session require additional authentication such as entering your account password or application passcode.": [
         "保護されたメモの表示や検索、復号化されたバックアップのエクスポート、アクティブなセッションの失効などの操作には、アカウントパスワードやアプリのパスコードの入力といった追加の認証が必要です。"
@@ -5218,10 +5218,10 @@
         "シークレットキーが正しくありません。再度お試しください。"
       ],
       "Item ID: ${ itemUuid }": [
-        "アイテムID: ${ itemUuid }"
+        "アイテムID：${ itemUuid }"
       ],
       "Item of type ${ item.content_type }": [
-        "種類が ${ item.content_type } のアイテム"
+        "種類が${ item.content_type }のアイテム"
       ],
       "Last Modified: ${ updatedAtString }": [
         "最終変更：${ updatedAtString }"
@@ -5233,13 +5233,13 @@
         "物理セキュリティキーを追加するには、ウェブアプリにアクセスしてください。"
       ],
       "Save your secret key ${ safeStorageLink }:": [
-        "シークレットキーを保存${ safeStorageLink }:"
+        "シークレットキーを${ safeStorageLink }に保存してください。"
       ],
       "Sign in or register for an account to configure 2FA.": [
-        "2要素認証を設定するには、サインインするかアカウントを登録してください。"
+        "2要素認証を設定するには、サインインするかアカウントを作成してください。"
       ],
       "Sign in or register for an account to configure hardware security keys.": [
-        "物理セキュリティキーを設定するには、サインインするかアカウントを登録してください。"
+        "物理セキュリティキーを設定するには、サインインするか、アカウントを作成してください。"
       ],
       "Some apps, like Google Authenticator, do not back up and restore your secret keys if you lose your device or get a new one.": [
         "Google Authenticatorなどの認証アプリの中には、デバイスを紛失したり新しいデバイスに買い替えたりしても、シークレットキーをバックアップ・復元しないものがあります。"
@@ -5274,7 +5274,7 @@
         "${ filesTotal }個のファイル"
       ],
       "${ notesCount } note": [
-        "${ notesCount }メモ"
+        "${ notesCount }件のメモ"
       ],
       "${ tagsCount } tag": [
         "${ tagsCount }個のタグ"
@@ -5289,7 +5289,7 @@
         "デバイス名"
       ],
       "Enter your ${ secretKeyBold }:": [
-        "${ secretKeyBold } を入力してください："
+        "${ secretKeyBold }を入力してください。"
       ],
       "Open your": [
         "お使いの"
@@ -5310,7 +5310,7 @@
         "シークレットキー"
       ],
       "Verify the ${ authenticationCodeBold } generated by your authenticator app:": [
-        "認証アプリで生成された ${ authenticationCodeBold } を確認してください："
+        "認証アプリで生成された${ authenticationCodeBold }を確認してください："
       ]
     },
     "B6.Preferences.Security.Placeholder": {
@@ -5393,7 +5393,7 @@
         "ステップ3/3 - 確認"
       ],
       "Successfully Enabled": [
-        "正常に有効化されました"
+        "有効になりました"
       ],
       "Two-factor authentication": [
         "2要素認証"
@@ -5404,7 +5404,7 @@
     },
     "B6.Preferences.Security.Warning": {
       "Adding a passcode is not supported in temporary sessions. Please sign out, then sign back in with the \"Stay signed in\" option checked.": [
-        "一時セッションではパスコードを追加できません。サインアウトしてから、\"サインインしたままにする\"オプションをオンにして再度サインインしてください。"
+        "一時セッションではパスコードを追加できません。サインアウトしてから、「サインインしたままにする」オプションをオンにして再度サインインしてください。"
       ]
     },
     "B6.Preferences.Subscription.Confirmation": {
@@ -5415,7 +5415,7 @@
         "この招待をキャンセルしてもよろしいですか？"
       ],
       "Cancel Invitation": [
-        "招待のキャンセル"
+        "招待をキャンセル"
       ]
     },
     "B6.Preferences.Subscription.Error": {
@@ -5432,7 +5432,7 @@
         "招待をキャンセルできませんでした。再度お試しいただくか、問題が続く場合はサポートにお問い合わせください。"
       ],
       "The email you entered has an invalid format. Please review your input and try again.": [
-        "入力したメールの形式が正しくありません。入力を確認して、もう一度お試しください。"
+        "入力したメールアドレスの形式が正しくありません。入力内容を確認して、もう一度お試しください。"
       ],
       "There was an error when attempting to redirect you to the subscription page.": [
         "サブスクリプションページへのリダイレクト中にエラーが発生しました。"
@@ -5464,22 +5464,22 @@
         "サブスクリプションの共有"
       ],
       "Subscription sharing is available only on the ${ ProfessionalPlanName } plan. Please upgrade in order to share your subscription.": [
-        "サブスクリプションの共有は ${ ProfessionalPlanName } プランでのみ利用できます。サブスクリプションを共有するにはアップグレードしてください。"
+        "サブスクリプションの共有は${ ProfessionalPlanName }プランでのみ利用できます。サブスクリプションを共有するにはアップグレードしてください。"
       ],
       "The invitee must have an existing account with ${ AppName }. If they do not have an account yet, instruct them to make an account first.": [
         "招待されたユーザーは、${ AppName }のアカウントをすでに持っている必要があります。まだアカウントを持っていない場合は、先にアカウントを作成するよう伝えてください。"
       ],
       "This subscription has been shared with you and can only be managed by the owner.": [
-        "このサブスクリプションはあなたと共有されており、所有者のみが管理できます。"
+        "このサブスクリプションはあなたと共有されており、管理できるのは所有者のみです。"
       ],
       "You don't have a ${ AppName } subscription yet.": [
         "まだ${ AppName }のサブスクリプションがありません。"
       ],
       "You've used ${ usedInvitationsCount } out of ${ allowedInvitationsCount } subscription invite.": [
-        "サブスクリプションの招待を ${ allowedInvitationsCount } 件中 ${ usedInvitationsCount } 件使用しました。"
+        "サブスクリプションの招待を${ allowedInvitationsCount }件中${ usedInvitationsCount }件使用しました。"
       ],
       "Your ${ appNameBold }${ subscriptionTierBold } subscription expired on ${ expirationDateBold }. You may resubscribe below if you wish.": [
-        "お使いの${ appNameBold }${ subscriptionTierBold }サブスクリプションは${ expirationDateBold }に有効期限が切れました。ご希望であれば、下から再登録できます。"
+        "お使いの${ appNameBold }${ subscriptionTierBold }ブスクリプションは${ expirationDateBold }に有効期限が切れました。ご希望であれば、下から再登録できます。"
       ],
       "Your ${ appNameBold }${ subscriptionTierBold } subscription has been canceled and expired on ${ expirationDateBold }. You may resubscribe below if you wish.": [
         "${ appNameBold }${ subscriptionTierBold }のサブスクリプションはキャンセルされ、${ expirationDateBold }に有効期限が切れました。ご希望の場合は、以下から再登録できます。"
@@ -5488,7 +5488,7 @@
         "${ appNameBold }${ subscriptionTierBold }のサブスクリプションはキャンセルされましたが、${ expirationDateBold }まで有効です。ご希望の場合は、以下から再契約できます。"
       ],
       "Your ${ appNameBold }${ subscriptionTierBold } subscription will be renewed on ${ expirationDateBold }.": [
-        "${ appNameBold }${ subscriptionTierBold } サブスクリプションは ${ expirationDateBold } に更新されます。"
+        "${ appNameBold }${ subscriptionTierBold }サブスクリプションは${ expirationDateBold }に更新されます。"
       ]
     },
     "B6.Preferences.Subscription.Label": {
@@ -5499,7 +5499,7 @@
         "招待"
       ],
       "Learn More": [
-        "もっと詳しく"
+        "詳しく見る"
       ],
       "Manage subscription": [
         "サブスクリプションの管理"
@@ -5520,7 +5520,7 @@
     },
     "B6.Preferences.Vaults.Action": {
       "Accept Invite": [
-        "招待を承認"
+        "招待を承諾"
       ],
       "Add Contact": [
         "連絡先を追加"
@@ -5574,7 +5574,7 @@
         "選択した共有相手を招待"
       ],
       "Remove From Vault": [
-        "保管庫から削除"
+        "保管庫から外す"
       ],
       "Save Contact": [
         "共有相手を保存"
@@ -5646,7 +5646,7 @@
         "保管庫はロックされています。"
       ],
       "Vaults that have no designated survivor will be deleted when the owner account is deleted. In order to ensure that no data is lost, please designate a survivor who will be transferred ownership of the vault.": [
-        "指定承継者が設定されていない保管庫は、所有者のアカウントが削除されると削除されます。データが失われないようにするため、保管庫の所有権を引き継ぐ指定承継者を設定してください。"
+        "指定承継者が設定されていない保管庫は、所有者のアカウントが削除されると、あわせて削除されます。データが失われないようにするため、保管庫の所有権を引き継ぐ指定承継者を設定してください。"
       ],
       "Your vault key will be encrypted and saved locally on this device. You will need to manually enter your vault key on your other devices.": [
         "保管庫キーは暗号化され、このデバイスにローカル保存されます。他のデバイスでは、保管庫キーを手動で入力する必要があります。"
@@ -5681,7 +5681,7 @@
         "一時的"
       ],
       "File storage used:": [
-        "ファイルストレージ使用量:"
+        "ファイルストレージ使用量："
       ],
       "Invite Contacts": [
         "共有相手を招待"
@@ -5699,22 +5699,22 @@
         "保留中の招待"
       ],
       "Permission:": [
-        "許可:"
+        "許可："
       ],
       "Randomized (Recommended)": [
-        "ランダム (推奨)"
+        "ランダム（推奨）"
       ],
       "Sender CollaborationID:": [
-        "差出人 CollaborationID:"
+        "差出人のCollaborationID："
       ],
       "Synced (Recommended)": [
-        "同期済み（推奨）"
+        "同期（推奨）"
       ],
       "Trusted": [
         "信頼済み"
       ],
       "Trusted Sender:": [
-        "信頼できる差出人:"
+        "信頼できる差出人："
       ],
       "Unnamed contact": [
         "名前のない共有相手"
@@ -5726,7 +5726,7 @@
         "保管庫の説明："
       ],
       "Vault ID:": [
-        "保管庫 ID:"
+        "保管庫ID："
       ],
       "Vault Info": [
         "保管庫情報"
@@ -5735,12 +5735,12 @@
         "保管庫のメンバー"
       ],
       "Vault Name:": [
-        "保管庫名:"
+        "保管庫名："
       ]
     },
     "B6.Preferences.Vaults.Placeholder": {
       "Choose a password": [
-        "パスワードを入力"
+        "パスワードを設定"
       ],
       "Vault description": [
         "保管庫の説明"
@@ -5800,7 +5800,7 @@
         "受信した招待"
       ],
       "Vault Key Storage Mode": [
-        "保管庫キーのストレージモード"
+        "保管庫キーの保存方法"
       ],
       "Vault Key Type": [
         "保管庫キーの種類"
@@ -5932,7 +5932,7 @@
         "有効なサブスクリプションがないため、このファイルをダウンロードできません。暗号化済みファイルにアクセスするには、プランをアップグレードしてください。"
       ],
       "This file exceeds the limits supported in this browser. To upload files greater than ${ maxFileSizeInMegabytes }MB, please use the desktop application or the Chrome browser.": [
-        "このファイルはこのブラウザでサポートされている上限を超えています。${ maxFileSizeInMegabytes }MB を超えるファイルをアップロードするには、デスクトップアプリまたは Chrome ブラウザを使用してください。"
+        "このファイルはこのブラウザでサポートされている上限を超えています。${ maxFileSizeInMegabytes } MBを超えるファイルをアップロードするには、デスクトップアプリまたはChromeブラウザを使用してください。"
       ]
     },
     "B7.FilesSubscriptionHelp.Files.Info": {
@@ -5955,7 +5955,7 @@
         "このファイルを表示するには認証が必要です。"
       ],
       "Backed up on ${ backedUpOn }": [
-        "${ backedUpOn } にバックアップ済み"
+        "${ backedUpOn }にバックアップ済み"
       ],
       "Created:": [
         "作成日時："
@@ -5964,7 +5964,7 @@
         "サイズを縮小"
       ],
       "Decrypted Size:": [
-        "復号化されたサイズ:"
+        "復号化後のサイズ："
       ],
       "Deleted file \"${ fileName }\"": [
         "ファイル\"${ fileName }\"を削除しました"
@@ -5979,7 +5979,7 @@
         "ダウンロード中 \"${ truncatedFileName }\""
       ],
       "Downloading ${ fileCount } files as archive": [
-        "${ fileCount } 個のファイルをアーカイブとしてダウンロード中"
+        "${ fileCount }個のファイルをアーカイブとしてダウンロード中"
       ],
       "Downloading file \"${ fileName }\"": [
         "ファイル\"${ fileName }\"をダウンロード中"
@@ -5994,7 +5994,7 @@
         "ファイルをドロップしてアップロード"
       ],
       "Encrypted Size:": [
-        "暗号化サイズ："
+        "暗号化後のサイズ："
       ],
       "File context menu": [
         "ファイルのコンテキストメニュー"
@@ -6048,7 +6048,7 @@
         "ファイルのダウンロードに成功しました。"
       ],
       "Successfully downloaded file \"${ fileName }\"": [
-        "ファイル \"${ fileName }\" のダウンロードに成功しました。"
+        "ファイル「${ fileName }」のダウンロードに成功しました。"
       ],
       "Successfully downloaded file from local backup": [
         "ローカルバックアップからファイルを正常にダウンロードしました"
@@ -6072,16 +6072,16 @@
         "このファイルを表示するには、ダウンロードして別のアプリで開いてください。"
       ],
       "Total Size:": [
-        "合計サイズ:"
+        "合計サイズ："
       ],
       "Try again": [
         "やり直す"
       ],
       "Type:": [
-        "種類:"
+        "種類："
       ],
       "Uploaded file \"${ uploadedFileName }\"": [
-        "ファイル\"${ uploadedFileName }\"をアップロードしました"
+        "ファイル「${ uploadedFileName }」をアップロードしました"
       ],
       "Uploading file \"${ fileName }\"": [
         "ファイル「${ fileName }」をアップロード中"
@@ -6177,7 +6177,7 @@
     },
     "B7.FilesSubscriptionHelp.Help.Action": {
       "Capture visible": [
-        "表示部分をキャプチャ"
+        "表示中の部分をキャプチャ"
       ],
       "Clip article": [
         "記事をクリップ"
@@ -6209,7 +6209,7 @@
         "${ AppName } は完全にオフラインで使用できますか?"
       ],
       "Can’t find your question here?": [
-        "ご質問が見つかりませんか?"
+        "お探しの質問が見つかりませんか？"
       ],
       "Who can read my private notes?": [
         "自分のプライベートメモを読めるのは誰ですか？"
@@ -6222,10 +6222,10 @@
     },
     "B7.FilesSubscriptionHelp.Help.Info": {
       "${ AppName } can be used totally offline without an account, and without an internet connection. You can find ${ offlineHelpLink }": [
-        "${ AppName } は、アカウントやインターネット接続なしで、完全にオフラインで使用できます。詳細については、${ offlineHelpLink }をご覧ください。"
+        "${ AppName }は、アカウントやインターネット接続なしで、完全にオフラインで使用できます。詳細については、${ offlineHelpLink }をご覧ください。"
       ],
       "Because of our encrypted architecture, ${ AppName } does not currently provide a real-time collaboration solution. Multiple users can share the same account however, but editing at the same time may result in sync conflicts, which may result in the duplication of notes.": [
-        "暗号化されたアーキテクチャのため、${ AppName } は現在リアルタイムの共同編集機能を提供していません。ただし、複数のユーザーが同じアカウントを共有することはできますが、同時に編集すると同期の競合が発生し、メモが重複する可能性があります。"
+        "暗号化されたアーキテクチャのため、${ AppName }は現在リアルタイムの共同編集機能を提供していません。ただし、複数のユーザーが同じアカウントを共有することはできますが、同時に編集すると同期の競合が発生し、メモが重複する可能性があります。"
       ],
       "Community forum": [
         "コミュニティフォーラム"
@@ -6243,13 +6243,13 @@
         "詳細はこちら。"
       ],
       "Note clipped successfully": [
-        "メモのクリップに成功"
+        "メモをクリップしました。"
       ],
       "Privacy Manifesto.": [
         "プライバシーマニフェスト"
       ],
       "Quite simply: no one but you. Not us, not your ISP, not a hacker, and not a government agency. As long as you keep your password safe, and your password is reasonably strong, then you are the only person in the world with the ability to decrypt your notes. For more on how we handle your privacy and security, check out our easy to read ${ privacyPolicyLink }": [
-        "ごく簡単に言えば、あなた以外には誰も読めません。当社も、あなたのISPも、ハッカーも、政府機関もです。パスワードを安全に保管し、そのパスワードが十分に強力であれば、あなたのメモを復号化できるのは世界であなただけです。プライバシーとセキュリティへの対応について詳しくは、わかりやすい${ privacyPolicyLink }をご覧ください。"
+        "簡単に言えば、ご本人以外は誰も読むことができません。当社も、インターネットサービスプロバイダーも、ハッカーも、政府機関も例外ではありません。パスワードを安全に管理し、十分に強力なパスワードを設定していれば、世界で唯一メモを復号化できるのはご本人だけです。プライバシーとセキュリティへの取り組みについて詳しくは、読みやすくまとめられた${ privacyPolicyLink }をご覧ください。"
       ],
       "Send an email to ${ SupportEmail } and we’ll sort it out.": [
         "${ SupportEmail } までメールをお送りください。こちらで解決いたします。"
@@ -6260,7 +6260,7 @@
     },
     "B7.FilesSubscriptionHelp.Help.Label": {
       "Email us": [
-        "メールで問い合わせ"
+        "メールで問い合わせる"
       ],
       "Extension menu": [
         "拡張機能メニュー"
@@ -6355,7 +6355,7 @@
         "${ featureNameLabel }は有効です。本来このメッセージは表示されません"
       ],
       "${ ListedName } Custom Domain": [
-        "${ ListedName } 個のカスタムドメイン"
+        "${ ListedName }のカスタムドメイン"
       ],
       "${ MarkdownEditorName } Alternative": [
         "${ MarkdownEditorName }の代替"
@@ -6364,7 +6364,7 @@
         "${ MarkdownEditorName }（数式対応）"
       ],
       "100GB encrypted file storage": [
-        "100 GBの暗号化ファイルストレージ"
+        "100 GBの暗号化ファイルストレージ"
       ],
       "365 days note history": [
         "365日分のメモのバージョン履歴"
@@ -6382,13 +6382,13 @@
         "動的な分割ペインでプレビューできるMarkdownエディター。"
       ],
       "A minimal Markdown editor with live rendering and in-text search via Ctrl/Cmd + F": [
-        "リアルタイムレンダリングとCtrl/Cmd + Fによるテキスト内検索を備えた、ミニマルなMarkdownエディター"
+        "リアルタイムレンダリングと Ctrl/Cmd + F によるテキスト内検索を備えた、ミニマルなMarkdownエディター"
       ],
       "A powerful spreadsheet editor with formatting and formula support. Not recommended for large data sets, as encryption of such data may decrease editor performance.": [
-        "書式設定と数式のサポートを備えた強力なスプレッドシートエディターです。大規模なデータセットの暗号化はエディターのパフォーマンスを低下させる可能性があるため、推奨されません。"
+        "書式設定や数式に対応した高機能なスプレッドシートエディターです。大規模なデータセットを暗号化するとエディターのパフォーマンスが低下する可能性があるため、大規模なデータセットでの使用は推奨されません。"
       ],
       "A simple and peaceful rich editor that helps you write and think clearly.": [
-        "シンプルで穏やかなリッチエディターは、明確に書いて考えるのに役立ちます。"
+        "シンプルで落ち着いた使い心地のリッチテキストエディターで、文章を書いたり考えを整理したりできます。"
       ],
       "A WYSIWYG-style Markdown editor that renders Markdown in preview-mode while you type without displaying any syntax.": [
         "入力中に構文を一切表示せず、プレビューモードでMarkdownをレンダリングするWYSIWYG形式のMarkdownエディターです。"
@@ -6397,13 +6397,13 @@
         "${ SuperName }、${ MarkdownEditorName }、${ RichTextEditorName }、${ AuthenticatorName }、${ ChecklistEditorName }、${ SpreadsheetName } を含む、すべてのメモの種類にアクセスできます。"
       ],
       "Access to Daily Notebooks and Moments journals": [
-        "デイリーノートとMomentsジャーナルへのアクセス"
+        "デイリーノートとMomentsの日記を利用可能"
       ],
       "Basic ${ MarkdownEditorName }": [
         "基本の${ MarkdownEditorName }"
       ],
       "Create smart filters for viewing notes matching specific criteria.": [
-        "特定の条件に一致するメモを表示するためのSmartフィルターを作成します。"
+        "特定の条件に一致するメモを表示するためのスマートビューを作成します。"
       ],
       "Email backups": [
         "メールバックアップ"
@@ -6415,19 +6415,19 @@
         "メモの暗号化された添付ファイルを、Dropbox、Google Drive、WebDAVサーバーで利用できます。ファイルごとに50MBまでです。"
       ],
       "Encrypted files": [
-        "暗号化されたファイル"
+        "暗号化ファイル"
       ],
       "Enjoy your new powered up experience.": [
         "パワーアップした新しい体験をお楽しみください。"
       ],
       "Files low storage tier": [
-        "ファイルの低容量ストレージ"
+        "ファイルストレージ（低容量）"
       ],
       "Files maximum storage tier": [
-        "ファイルの最大ストレージ階層"
+        "ファイルストレージ（最大容量）"
       ],
       "Files medium storage tier": [
-        "ファイル中容量ストレージ階層"
+        "ファイルストレージ（中容量）"
       ],
       "From highlighting to custom font sizes and colors, to tables and lists, this editor is perfect for crafting any document.": [
         "ハイライトからカスタムのフォントサイズや色、表やリストまで、このエディターはあらゆるドキュメントの作成に最適です。"
@@ -6436,10 +6436,10 @@
         "ミニマル ${ MarkdownEditorName }"
       ],
       "Nested folders for your tags": [
-        "タグ用のネストされたフォルダー"
+        "タグを階層的に整理できるフォルダー"
       ],
       "Note history going back indefinitely": [
-        "メモのバージョン履歴を無期限に遡る"
+        "無期限のメモのバージョン履歴"
       ],
       "Organize your tags into folders.": [
         "タグをフォルダーに整理しましょう。"
@@ -6475,7 +6475,7 @@
         "サインインのメールアラート"
       ],
       "Smart Filters": [
-        "スマートフィルター"
+        "スマートビュー"
       ],
       "Smart Tags": [
         "Smart タグ"
@@ -6490,7 +6490,7 @@
         "タグのネスト"
       ],
       "The ${ ProfessionalPlanName } Plan costs $119.99/year and includes benefits like": [
-        "${ ProfessionalPlanName } プランは年間 $ 119.99 で、次のような特典が含まれます"
+        "${ ProfessionalPlanName }プランは年間$ 119.99で、次のような特典が含まれます"
       ],
       "The best way to edit notes. Type / to bring up the block selection menu, or @ to embed images or link other tags and notes. Type - then space to start a list, or [] then space to start a checklist. Drag and drop an image or file to embed it in your note. Cmd/Ctrl + F to bring up search and replace.": [
         "メモを編集する最良の方法です。ブロック選択メニューを表示するには / を入力し、画像を埋め込んだり他のタグやメモをリンクしたりするには @ を入力します。リストを開始するには - を入力してからスペースを押し、チェックリストを開始するには [] を入力してからスペースを押します。画像やファイルをドラッグ＆ドロップすると、メモに埋め込まれます。検索と置換を表示するには Cmd/Ctrl + F を押します。"
@@ -6511,16 +6511,16 @@
         "無制限のメモのバージョン履歴"
       ],
       "Unlock features": [
-        "機能のロックを解除"
+        "機能を利用可能にする"
       ],
       "You do not have an active subscription": [
         "有効なサブスクリプションがありません"
       ],
       "Your purchase was successful!": [
-        "購入が成功しました!"
+        "購入が完了しました！"
       ],
       "Your subscription expired on ${ expiredDateString }": [
-        "サブスクリプションは ${ expiredDateString } に期限切れになりました。"
+        "サブスクリプションは${ expiredDateString }に期限切れになりました。"
       ],
       "Your subscription expired.": [
         "サブスクリプションの有効期限が切れました。"
@@ -6560,15 +6560,15 @@
     },
     "B8.MobileDesktopShared.Mobile.Error": {
       "Could not download ${ filename }": [
-        "${ filename }をダウンロードできませんでした。"
+        "${ filename }をダウンロードできませんでした"
       ]
     },
     "B8.MobileDesktopShared.Mobile.Info": {
       "Downloaded ${ filename }": [
-        "${ filename } をダウンロードしました"
+        "「${ filename }」をダウンロードしました"
       ],
       "Downloading ${ filename }..": [
-        "ダウンロード中 ${ filename }.."
+        "「${ filename }」をダウンロード中.."
       ],
       "Fetching image from link...": [
         "リンクから画像をフェッチ中..."

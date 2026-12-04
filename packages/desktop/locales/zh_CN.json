@@ -19,7 +19,7 @@
         "将此文件放入主服务器数据位置以恢复您的主服务器配置。"
       ],
       "The values below are encrypted with a key created by the desktop application after installation. The key is stored in your secure device keychain.": [
-        "以下值使用安装后桌面应用生成的密钥进行加密，该密钥存储在您设备的安全密钥串中。"
+        "以下值使用安装后的桌面应用程序所生成的密钥进行加密。该密钥存储在您设备的安全密钥串中。"
       ]
     },
     "B8.MobileDesktopShared.Desktop.ContextMenu.Label": {
@@ -37,10 +37,10 @@
     },
     "B8.MobileDesktopShared.Desktop.Extensions.Error": {
       "The extension was not found on your system, possibly because it is still downloading. If the extension doesn't load, try uninstalling then reinstalling the extension.": [
-        "在您的系统上未找到该插件，可能仍在下载中。如果插件无法加载，请尝试卸载后重新安装。"
+        "在您的系统上未找到该扩展程序，可能仍在下载中。如果扩张程序无法加载，请尝试卸载后重新安装。"
       ],
       "Unable to load extension. Please restart the application and try again. If the issue persists, try uninstalling then reinstalling the extension.": [
-        "无法加载插件，请重启应用后重试。如果问题仍然存在，请尝试卸载后重新安装插件。"
+        "无法加载扩展程序。请重启应用程序后重试。如果问题仍然存在，请尝试卸载后重新安装扩展程序。"
       ]
     },
     "B8.MobileDesktopShared.Desktop.Info": {
@@ -65,7 +65,7 @@
         "版本：${ number }"
       ],
       "Your menu bar preference has been saved. Please restart the application for the change to take effect.": [
-        "您的菜单栏偏好设置已保存，请重启应用以使更改生效。"
+        "您的菜单栏偏好设置已保存。请重启应用程序以使更改生效。"
       ],
       "Your Version: ${ number }": [
         "您的版本：${ number }"
@@ -82,13 +82,13 @@
         "实际大小"
       ],
       "Automatic Updates Disabled": [
-        "自动更新已停用"
+        "自动更新已禁用"
       ],
       "Backups": [
         "备份"
       ],
       "Bring All to Front": [
-        "将所有窗口置于前台"
+        "将所有窗口置于前端"
       ],
       "Check for Update": [
         "检查更新"
@@ -112,7 +112,7 @@
         "剪切"
       ],
       "Disable Automatic Backups": [
-        "停用自动备份"
+        "禁用自动备份"
       ],
       "Discord": [
         "Discord"
@@ -148,7 +148,7 @@
         "隐藏其他"
       ],
       "Install Pending Update (${ versionNumber })": [
-        "安装待处理的更新 (${ versionNumber })"
+        "安装待处理的更新（${ versionNumber }）"
       ],
       "Manually Download Update": [
         "手动下载更新"
@@ -211,7 +211,7 @@
         "切换错误控制台"
       ],
       "Toggle Full Screen": [
-        "切换至全屏"
+        "切换全屏"
       ],
       "Twitter": [
         "Twitter"
@@ -294,18 +294,18 @@
     },
     "B8.MobileDesktopShared.Desktop.Updates.Error": {
       "An error occurred while trying to download your update file. Please try again.": [
-        "下载更新文件时出错，请重试。"
+        "下载更新文件时出错。请重试。"
       ],
       "An issue occurred while checking for updates. Please try again.\nIf this issue persists please contact support with the following information: ${ description }": [
-        "检查更新时出现问题，请重试。\n如果问题仍然存在，请联系支持团队并提供以下信息：${ description }"
+        "检查更新时出现问题。请重试。\n如果问题仍然存在，请联系支持团队并提供以下信息：${ description }"
       ]
     },
     "B8.MobileDesktopShared.Desktop.Updates.Info": {
       "A new update (version ${ version }) is ready to install.": [
-        "新更新 (版本 ${ version }) 已准备就绪可以安装。"
+        "新更新（版本 ${ version }）已准备就绪可以安装。"
       ],
       "A new update is available (version ${ newVersion }). You can wait for the app to update itself, or manually download and install this update.": [
-        "有新更新可用 (版本 ${ newVersion })。您可以等待应用自行更新，或手动下载安装此更新。"
+        "有新更新可用（版本 ${ newVersion }）。您可以等待应用自行更新，或手动下载并安装此更新。"
       ],
       "An update is ready to install, but your backups folder does not appear to contain a recent enough backup. Please download a backup manually before proceeding with the installation.": [
         "有更新已准备就绪可以安装，但您的备份文件夹似乎不包含足够近期的备份。请在进行安装之前手动下载备份。"
@@ -320,7 +320,7 @@
         "您可以从应用左下角的“账户”菜单中下载备份。"
       ],
       "Your backups folder is empty.": [
-        "您的备份文件夹为空！"
+        "您的备份文件夹为空。"
       ],
       "Your latest automatic backup is from ${ backupDateString }.": [
         "您最近的自动备份来自 ${ backupDateString }。"
