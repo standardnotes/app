@@ -37,6 +37,20 @@ packages/web/src/javascripts/Components/Preferences/Panes/General/Defaults.tsx
       "human_author": "Antonella Sgarlatta <anto@standardnotes.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 129,
+    "ai_accepted": 129,
+    "git_diff_deleted_lines": 20,
+    "git_diff_added_lines": 129,
+    "tool_model_breakdown": {
+      "cursor::gpt-6.2-sol": {
+        "ai_additions": 129,
+        "ai_accepted": 129
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -71,6 +85,12 @@ packages/web/src/javascripts/Components/Preferences/Panes/General/Defaults.tsx
         "cache_read_input_tokens": 62926065
       }
     }
+  },
+  "activity": {
+    "added_sloc": 476,
+    "deleted_sloc": 450,
+    "checkpoints": 65,
+    "span_seconds": 214238
   },
   "proton_build": "1.7.6-proton.8"
 }
