@@ -1,7 +1,7 @@
 import { Environment, Platform, UuidGenerator } from '@standardnotes/snjs'
 import { ComponentKeyboardEventInit } from './ComponentKeyboardEventInit'
 import { eventMatchesKeyAndModifiers } from './eventMatchesKeyAndModifiers'
-import { KeyboardCommand } from './KeyboardCommands'
+import { KeyboardCommand, SCROLL_NOTE_TO_BOTTOM_KEYBOARD_COMMAND } from './KeyboardCommands'
 import { KeyboardKeyEvent } from './KeyboardKeyEvent'
 import { KeyboardModifier } from './KeyboardModifier'
 import { KeyboardCommandHandler } from './KeyboardCommandHandler'
@@ -105,6 +105,17 @@ export class KeyboardService {
   public handleComponentKeyboardEvent = (eventInit: ComponentKeyboardEventInit, keyEvent: KeyboardKeyEvent): void => {
     const event = new KeyboardEvent(keyEvent === KeyboardKeyEvent.Down ? 'keydown' : 'keyup', eventInit)
     this.updateAllModifiersFromEvent(event)
+
+    const shortcut = this.commandMap.get(SCROLL_NOTE_TO_BOTTOM_KEYBOARD_COMMAND)
+
+    if (
+      !this.isDisabled &&
+      keyEvent === KeyboardKeyEvent.Down &&
+      shortcut &&
+      eventMatchesKeyAndModifiers(event, shortcut)
+    ) {
+      this.handleCommand(SCROLL_NOTE_TO_BOTTOM_KEYBOARD_COMMAND, event, keyEvent)
+    }
   }
 
   private handleKeyDown = (event: KeyboardEvent): void => {
