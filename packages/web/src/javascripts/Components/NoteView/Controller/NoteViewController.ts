@@ -28,7 +28,7 @@ import { log, LoggingDomain } from '@/Logging'
 import { NoteSaveFunctionParams, NoteSyncController } from '../../../Controllers/NoteSyncController'
 import { IsNativeMobileWeb } from '@standardnotes/ui-services'
 import { NoteStatus } from '../NoteStatusIndicator'
-import { isRestoreEditorPositionEnabled } from '../EditorPosition/shouldRestoreCaret'
+import { hasCurrentCaretTimestamp, isRestoreEditorPositionEnabled } from '../EditorPosition/shouldRestoreCaret'
 
 export type EditorValues = {
   title: string
@@ -124,7 +124,7 @@ export class NoteViewController implements ItemViewControllerInterface {
   }
 
   private async saveCaretOnly(offset: number): Promise<void> {
-    if (this.item.lastCaretOffset === offset) {
+    if (this.item.lastCaretOffset === offset && hasCurrentCaretTimestamp(this.item, this.preferences)) {
       return
     }
 

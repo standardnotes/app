@@ -190,15 +190,16 @@ describe('note view controller', () => {
     let emitNoteChange: (note: SNNote) => void
 
     const setRestoreEditorPositionPreference = (enabled: boolean) => {
-      application.preferences.getValue = jest.fn((key: PrefKey) =>
-        key === PrefKey.RestoreEditorPosition ? enabled : true,
-      )
+      application.preferences.getValue = jest.fn((key: PrefKey) => {
+        return key === PrefKey.RestoreEditorPositionEnabledAt ? 1_000 : enabled
+      })
     }
 
     beforeEach(async () => {
       mutated = createFakeMutator()
       changeItem = jest.fn(async (_note, callback) => callback(mutated))
-      note = { uuid: 'uuid', text: '' } as SNNote
+      note = { uuid: 'uuid', text: '', userModifiedDate: new Date(500) } as SNNote
+      setRestoreEditorPositionPreference(true)
 
       application.items.streamItems = jest.fn().mockImplementation((_contentType, callback) => {
         emitNoteChange = (changed) =>
@@ -252,7 +253,7 @@ describe('note view controller', () => {
       changeItem.mockImplementation(async (_note, callback) => {
         const changes = createFakeMutator()
         callback(changes)
-        note = { ...note, lastCaretOffset: changes.lastCaretOffset } as SNNote
+        note = { ...note, lastCaretOffset: changes.lastCaretOffset, lastCaretAt: 1_500 } as SNNote
         emitNoteChange(note)
       })
 
@@ -266,11 +267,20 @@ describe('note view controller', () => {
     })
 
     it('skips the caret-only save when the stored caret is unchanged', async () => {
-      controller.item = { ...note, lastCaretOffset: 7 } as SNNote
+      controller.item = { ...note, lastCaretOffset: 7, lastCaretAt: 1_500 } as SNNote
 
       await controller.persistCaret()
 
       expect(changeItem).not.toHaveBeenCalled()
+    })
+
+    it('saves an unchanged offset when the stored caret predates re-enabling the preference', async () => {
+      controller.item = { ...note, lastCaretOffset: 7, lastCaretAt: 999 } as SNNote
+
+      await controller.persistCaret()
+
+      expect(changeItem).toHaveBeenCalledTimes(1)
+      expect(mutated.lastCaretOffset).toBe(7)
     })
 
     it('deinits synchronously when there is no caret and no pending save', () => {
