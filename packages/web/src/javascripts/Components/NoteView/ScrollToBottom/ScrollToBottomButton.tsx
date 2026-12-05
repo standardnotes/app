@@ -17,7 +17,7 @@ export function ScrollToBottomButton({ bottomInset, onClick }: Props) {
     <button
       type="button"
       className={classNames(
-        'absolute right-4 z-10 flex h-9 w-9 items-center justify-center rounded-full border border-border bg-contrast shadow-md hover:bg-passive-4',
+        'absolute right-4 z-10 flex h-9 w-9 items-center justify-center rounded-full border border-passive-0 bg-contrast text-passive-0 shadow-main hover:bg-passive-4 hover:text-text',
         // Absolute children ignore the container's safe area padding
         hasBottomInset ? 'bottom-[calc(var(--safe-area-inset-bottom)+1rem)]' : 'bottom-4',
       )}

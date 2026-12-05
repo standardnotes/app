@@ -170,6 +170,7 @@ class NoteView extends AbstractComponent<NoteViewProps, State> {
 
   override deinit() {
     if (
+      this.application.featuresController.hasRestoreEditorPosition &&
       isRestoreEditorPositionEnabled(this.application.preferences) &&
       this.application.itemControllerGroup.activeItemViewController === this.controller
     ) {
@@ -319,7 +320,7 @@ class NoteView extends AbstractComponent<NoteViewProps, State> {
     this.setCaretReader('super', editor ? () => getSuperEditorCaretOffset(editor) : undefined)
     this.setScrollableEditor(editor ? createSuperScrollableEditor(editor) : null)
 
-    if (editor && !this.controller.isTemplateNote) {
+    if (editor && !this.controller.isTemplateNote && this.application.featuresController.hasRestoreEditorPosition) {
       restoreSuperEditorCaret(editor, this.controller.item, this.application.preferences)
     }
   }
@@ -329,8 +330,12 @@ class NoteView extends AbstractComponent<NoteViewProps, State> {
     delete this.caretReaderDisposers[owner]
 
     if (reader) {
-      const { vaults, vaultUsers } = this.application
+      const { featuresController, vaults, vaultUsers } = this.application
       this.caretReaderDisposers[owner] = this.controller.registerCaretReader(reader, (note) => {
+        if (!featuresController.hasRestoreEditorPosition) {
+          return false
+        }
+
         const vault = vaults.getItemVault(note)
         return !vault || !vaultUsers.isCurrentUserReadonlyVaultMember(vault)
       })
@@ -556,10 +561,14 @@ class NoteView extends AbstractComponent<NoteViewProps, State> {
   }
 
   private getCaretRestoration(): CaretRestoration | undefined {
-    const { preferences } = this.application
+    const { featuresController, preferences } = this.application
     const note = this.note
 
-    if (this.controller.isTemplateNote || !isRestoreEditorPositionEnabled(preferences)) {
+    if (
+      this.controller.isTemplateNote ||
+      !featuresController.hasRestoreEditorPosition ||
+      !isRestoreEditorPositionEnabled(preferences)
+    ) {
       return undefined
     }
 

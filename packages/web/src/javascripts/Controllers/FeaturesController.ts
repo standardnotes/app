@@ -13,13 +13,18 @@ import {
 import { action, makeObservable, observable, runInAction, when } from 'mobx'
 import { AbstractViewController } from './Abstract/AbstractViewController'
 import { CrossControllerEvent } from './CrossControllerEvent'
-import { featureTrunkScrollToBottomEnabled, featureTrunkVaultsEnabled } from '@/FeatureTrunk'
+import {
+  featureTrunkRestoreEditorPositionEnabled,
+  featureTrunkScrollToBottomEnabled,
+  featureTrunkVaultsEnabled,
+} from '@/FeatureTrunk'
 
 export class FeaturesController extends AbstractViewController implements InternalEventHandlerInterface {
   hasFolders: boolean
   hasSmartViews: boolean
   entitledToFiles: boolean
   hasScrollToBottom: boolean
+  hasRestoreEditorPosition: boolean
   premiumAlertFeatureName: string | undefined
   premiumAlertType: PremiumFeatureModalType | undefined = undefined
 
@@ -31,6 +36,7 @@ export class FeaturesController extends AbstractViewController implements Intern
     ;(this.hasSmartViews as unknown) = undefined
     ;(this.entitledToFiles as unknown) = undefined
     ;(this.hasScrollToBottom as unknown) = undefined
+    ;(this.hasRestoreEditorPosition as unknown) = undefined
     ;(this.premiumAlertFeatureName as unknown) = undefined
     ;(this.premiumAlertType as unknown) = undefined
 
@@ -47,6 +53,7 @@ export class FeaturesController extends AbstractViewController implements Intern
     this.hasSmartViews = this.isEntitledToSmartViews()
     this.entitledToFiles = this.isEntitledToFiles()
     this.hasScrollToBottom = this.isEntitledToScrollToBottom()
+    this.hasRestoreEditorPosition = this.isEntitledToRestoreEditorPosition()
     this.premiumAlertFeatureName = undefined
 
     makeObservable(this, {
@@ -54,6 +61,7 @@ export class FeaturesController extends AbstractViewController implements Intern
       hasSmartViews: observable,
       entitledToFiles: observable,
       hasScrollToBottom: observable,
+      hasRestoreEditorPosition: observable,
       premiumAlertType: observable,
       premiumAlertFeatureName: observable,
       showPremiumAlert: action,
@@ -86,6 +94,7 @@ export class FeaturesController extends AbstractViewController implements Intern
           this.hasSmartViews = this.isEntitledToSmartViews()
           this.entitledToFiles = this.isEntitledToFiles()
           this.hasScrollToBottom = this.isEntitledToScrollToBottom()
+          this.hasRestoreEditorPosition = this.isEntitledToRestoreEditorPosition()
         })
         break
       case CrossControllerEvent.DisplayPremiumModal:
@@ -156,6 +165,13 @@ export class FeaturesController extends AbstractViewController implements Intern
   private isEntitledToScrollToBottom(): boolean {
     return (
       featureTrunkScrollToBottomEnabled() ||
+      this.features.hasRole(RoleName.create(RoleName.NAMES.InternalTeamUser).getValue())
+    )
+  }
+
+  private isEntitledToRestoreEditorPosition(): boolean {
+    return (
+      featureTrunkRestoreEditorPositionEnabled() ||
       this.features.hasRole(RoleName.create(RoleName.NAMES.InternalTeamUser).getValue())
     )
   }

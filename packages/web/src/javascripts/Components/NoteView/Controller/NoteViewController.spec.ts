@@ -10,8 +10,6 @@ import {
   ItemManagerInterface,
   MutatorClientInterface,
   PreferenceServiceInterface,
-  InternalFeature,
-  InternalFeatureService,
   MutationType,
   NoteMutator,
   PayloadEmitSource,
@@ -31,10 +29,6 @@ const createFakeMutator = (): FakeMutator => ({
 describe('note view controller', () => {
   let application: WebApplication
   let componentManager: ComponentManager
-
-  beforeAll(() => {
-    InternalFeatureService.get().enableFeature(InternalFeature.RestoreEditorPosition)
-  })
 
   beforeEach(() => {
     application = {

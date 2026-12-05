@@ -323,10 +323,10 @@ export const PlainEditor = forwardRef<PlainEditorInterface, Props>(
 
       didRestoreCaret.current = true
 
-      if (!controller.isTemplateNote) {
+      if (!controller.isTemplateNote && application.featuresController.hasRestoreEditorPosition) {
         restorePlainEditorCaret(textarea, controller.item, application.preferences)
       }
-    }, [application.preferences, controller, editorText])
+    }, [application.featuresController, application.preferences, controller, editorText])
 
     const reloadPreferences = useCallback(() => {
       const lineHeight = application.preferences.getLocalValue(

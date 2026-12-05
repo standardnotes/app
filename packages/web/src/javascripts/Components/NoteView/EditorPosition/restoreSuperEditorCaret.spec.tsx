@@ -9,20 +9,8 @@ import { $createParagraphNode, $createTextNode, $getRoot, createEditor, LexicalE
 import { PrefKey, SNNote } from '@standardnotes/models'
 import { PreferenceServiceInterface } from '@standardnotes/snjs'
 import EditorRefPlugin from '@/Components/SuperEditor/Plugins/EditorRefPlugin/EditorRefPlugin'
-import { featureTrunkRestoreEditorPositionEnabled } from '@/FeatureTrunk'
 import { restoreSuperEditorCaret } from './restoreSuperEditorCaret'
 import { getSuperEditorCaretOffset } from './superCaretOffset'
-
-jest.mock('@/FeatureTrunk', () => ({ featureTrunkRestoreEditorPositionEnabled: jest.fn() }))
-
-const preferences = {
-  getValue: (key: PrefKey, defaultValue: unknown) => {
-    if (key === PrefKey.RestoreEditorPosition) {
-      return true
-    }
-    return key === PrefKey.RestoreEditorPositionEnabledAt ? 1_000 : defaultValue
-  },
-} as unknown as PreferenceServiceInterface
 
 const serializedNote = () => {
   const editor = createEditor({ nodes: [HeadingNode, QuoteNode] })
@@ -73,7 +61,15 @@ describe('restoreSuperEditorCaret', () => {
     })
   }
 
-  const restore = (note: object) => {
+  const restore = (note: object, enabled = true) => {
+    const preferences = {
+      getValue: (key: PrefKey, defaultValue: unknown) => {
+        if (key === PrefKey.RestoreEditorPosition) {
+          return enabled
+        }
+        return key === PrefKey.RestoreEditorPositionEnabledAt ? 1_000 : defaultValue
+      },
+    } as unknown as PreferenceServiceInterface
     act(() => restoreSuperEditorCaret(editor as LexicalEditor, note as SNNote, preferences))
   }
 
@@ -85,7 +81,6 @@ describe('restoreSuperEditorCaret', () => {
   })
 
   beforeEach(async () => {
-    ;(featureTrunkRestoreEditorPositionEnabled as jest.Mock).mockReturnValue(true)
     ;(globalThis as { IS_REACT_ACT_ENVIRONMENT?: boolean }).IS_REACT_ACT_ENVIRONMENT = true
     container = document.createElement('div')
     document.body.appendChild(container)
@@ -141,9 +136,7 @@ describe('restoreSuperEditorCaret', () => {
   })
 
   it('does nothing when the setting is disabled', () => {
-    ;(featureTrunkRestoreEditorPositionEnabled as jest.Mock).mockReturnValue(false)
-
-    restore({ lastCaretOffset: 5, lastCaretAt: 2_000, userModifiedDate: new Date(2_000) })
+    restore({ lastCaretOffset: 5, lastCaretAt: 2_000, userModifiedDate: new Date(2_000) }, false)
 
     expect(document.activeElement).not.toBe(contentEditable())
   })
