@@ -1,0 +1,65 @@
+packages/web/src/javascripts/Controllers/FeaturesController.spec.ts
+  s_225ceb9ac94499::t_9645f5d3e151fd 2-8,49-51
+  s_225ceb9ac94499::t_b2a0a791ce3fac 37
+  s_225ceb9ac94499::t_c5ebcaa03f9861 12-36,38-48,52-55
+packages/web/src/javascripts/Components/NoteView/EditorPosition/shouldRestoreCaret.ts
+  s_225ceb9ac94499::t_e029511adeef1a 5
+packages/web/src/javascripts/Components/NoteView/NoteView.tsx
+  s_225ceb9ac94499::t_676d9285510858 173,323,333,335-338,564,567-571
+packages/web/src/javascripts/Components/NoteView/EditorPosition/shouldRestoreCaret.spec.ts
+  s_225ceb9ac94499::t_b00d1ce16ad734 9,33
+packages/web/src/javascripts/Controllers/FeaturesController.ts
+  s_225ceb9ac94499::t_e53e04980869bd 97
+  s_225ceb9ac94499::t_2eb2c325815f69 16-20
+  s_225ceb9ac94499::t_b8bad628d75b4f 56,64
+  s_225ceb9ac94499::t_2fda98c545517d 172-174
+  s_225ceb9ac94499::t_82b335410bb464 39
+  s_225ceb9ac94499::t_835684862bb68d 27
+  s_225ceb9ac94499::t_a88ffa458fccec 175-177
+  s_97ac69a80def13::t_a448a5b242365d 178
+packages/web/src/javascripts/Components/NoteView/EditorPosition/restoreSuperEditorCaret.spec.tsx
+  s_225ceb9ac94499::t_b894eba8f43210 64-72,139
+packages/web/src/javascripts/Components/Preferences/Panes/General/Defaults.tsx
+  s_225ceb9ac94499::t_29b570a785fc91 127
+packages/web/src/javascripts/Components/NoteView/PlainEditor/PlainEditor.tsx
+  s_225ceb9ac94499::t_1d127065ffa399 326,329
+packages/web/src/javascripts/Components/NoteView/NoteView.test.ts
+  s_225ceb9ac94499::t_9645f5d3e151fd 181-184
+  s_225ceb9ac94499::t_9fd237a29eab22 20,52,180,185-200,203,224-225
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "dcfd38f0b598147636f863d40d6433363de42cb6",
+  "prompts": {},
+  "sessions": {
+    "s_225ceb9ac94499": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "d7e2c929-8b62-46ec-a3b3-6497947d217b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Antonella Sgarlatta <anto@standardnotes.com>"
+    },
+    "s_97ac69a80def13": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "4e4252b5-a712-4b93-aa52-f2714566bbe8",
+        "model": "unknown"
+      },
+      "human_author": "Antonella Sgarlatta <anto@standardnotes.com>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "tool_uses": {
+        "grep": 38,
+        "read": 61,
+        "readlints": 2,
+        "shell": 29,
+        "write": 56
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
