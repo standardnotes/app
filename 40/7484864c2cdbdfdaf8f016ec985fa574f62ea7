@@ -16,6 +16,20 @@ packages/web/src/javascripts/Components/NoteView/ScrollToBottom/ScrollToBottomBu
       "human_author": "Antonella Sgarlatta <anto@standardnotes.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 1,
+    "ai_accepted": 1,
+    "git_diff_deleted_lines": 1,
+    "git_diff_added_lines": 1,
+    "tool_model_breakdown": {
+      "cursor::claude-opus-5-5": {
+        "ai_additions": 1,
+        "ai_accepted": 1
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -64,6 +78,12 @@ packages/web/src/javascripts/Components/NoteView/ScrollToBottom/ScrollToBottomBu
         "cache_read_input_tokens": 2098021
       }
     }
+  },
+  "activity": {
+    "added_sloc": 3,
+    "deleted_sloc": 3,
+    "checkpoints": 3,
+    "span_seconds": 752
   },
   "proton_build": "1.7.6-proton.8"
 }
