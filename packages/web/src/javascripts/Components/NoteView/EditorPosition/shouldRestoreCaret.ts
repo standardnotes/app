@@ -1,9 +1,8 @@
 import { PrefKey, SNNote } from '@standardnotes/models'
 import { PreferenceServiceInterface } from '@standardnotes/snjs'
-import { featureTrunkRestoreEditorPositionEnabled } from '@/FeatureTrunk'
 
 export function isRestoreEditorPositionEnabled(preferences: PreferenceServiceInterface): boolean {
-  return featureTrunkRestoreEditorPositionEnabled() && preferences.getValue(PrefKey.RestoreEditorPosition, false)
+  return preferences.getValue(PrefKey.RestoreEditorPosition, false)
 }
 
 export function hasCurrentCaretTimestamp(note: SNNote, preferences: PreferenceServiceInterface): boolean {

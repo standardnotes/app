@@ -13,7 +13,6 @@ import { DropdownItem } from '@/Components/Dropdown/DropdownItem'
 import { MutuallyExclusiveMediaQueryBreakpoints, useMediaQuery } from '@/Hooks/useMediaQuery'
 import { SuperName, jtString } from '@standardnotes/features'
 import { c } from 'ttag'
-import { featureTrunkRestoreEditorPositionEnabled } from '@/FeatureTrunk'
 
 type Props = {
   application: WebApplication
@@ -30,7 +29,6 @@ const Defaults: FunctionComponent<Props> = ({ application }) => {
 
   const spellcheck = usePreference(PrefKey.EditorSpellcheck)
 
-  const restoreEditorPositionEnabled = featureTrunkRestoreEditorPositionEnabled()
   const restoreEditorPosition = usePreference(PrefKey.RestoreEditorPosition)
 
   const addNoteToParentFolders = usePreference(PrefKey.NoteAddToParentFolders)
@@ -126,7 +124,7 @@ const Defaults: FunctionComponent<Props> = ({ application }) => {
           />
         </div>
         <HorizontalSeparator classes="my-4" />
-        {restoreEditorPositionEnabled && (
+        {application.featuresController.hasRestoreEditorPosition && (
           <>
             <div className="flex justify-between gap-2 md:items-center">
               <div className="flex flex-col">

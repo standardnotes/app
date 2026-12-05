@@ -1,22 +1,12 @@
 import { PrefKey, SNNote } from '@standardnotes/models'
 import { PreferenceServiceInterface } from '@standardnotes/snjs'
-import { featureTrunkRestoreEditorPositionEnabled } from '@/FeatureTrunk'
 import { shouldRestoreCaret } from './shouldRestoreCaret'
-
-jest.mock('@/FeatureTrunk', () => ({ featureTrunkRestoreEditorPositionEnabled: jest.fn() }))
 
 describe('shouldRestoreCaret', () => {
   const enabledAt = 1_000
   const capturedAt = 2_000
 
-  const check = ({
-    internalFeature = true,
-    preference = true,
-    enabled = enabledAt as number | null,
-    note = {},
-  } = {}) => {
-    ;(featureTrunkRestoreEditorPositionEnabled as jest.Mock).mockReturnValue(internalFeature)
-
+  const check = ({ preference = true, enabled = enabledAt as number | null, note = {} } = {}) => {
     const preferences = {
       getValue: (key: PrefKey, defaultValue: unknown) => {
         if (key === PrefKey.RestoreEditorPosition) {
@@ -40,8 +30,7 @@ describe('shouldRestoreCaret', () => {
     expect(check()).toBe(true)
   })
 
-  it('does not restore when the internal feature or the preference is off', () => {
-    expect(check({ internalFeature: false })).toBe(false)
+  it('does not restore when the preference is off', () => {
     expect(check({ preference: false })).toBe(false)
   })
 

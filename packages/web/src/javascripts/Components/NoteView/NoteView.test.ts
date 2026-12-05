@@ -9,7 +9,6 @@ import { WebApplication } from '@/Application/WebApplication'
 import { NotesController } from '@/Controllers/NotesController/NotesController'
 import {
   ApplicationEvent,
-  InternalFeatureService,
   ProposedSecondsToDeferUILevelSessionExpirationDuringActiveInteraction,
   SNNote,
   NoteType,
@@ -18,6 +17,7 @@ import {
 } from '@standardnotes/snjs'
 import NoteView from './NoteView'
 import { NoteViewController } from './Controller/NoteViewController'
+import { PlainEditorInterface } from './PlainEditor/PlainEditor'
 
 describe('NoteView', () => {
   let noteViewController: NoteViewController
@@ -49,7 +49,7 @@ describe('NoteView', () => {
       notesController,
       noteViewController,
       vaults,
-      featuresController: { hasScrollToBottom: false },
+      featuresController: { hasScrollToBottom: false, hasRestoreEditorPosition: false },
       itemControllerGroup: { activeItemViewController: noteViewController },
       preferences: {
         getValue: jest.fn().mockReturnValue(true),
@@ -177,16 +177,35 @@ describe('NoteView', () => {
     })
   })
 
+  it('checks caret write entitlement each time the editor reader is used', () => {
+    const registerCaretReader = jest.fn<
+      ReturnType<NoteViewController['registerCaretReader']>,
+      Parameters<NoteViewController['registerCaretReader']>
+    >()
+    noteViewController.registerCaretReader = registerCaretReader
+    const note = { locked: false } as SNNote
+    noteViewController.item = note
+    const view = createNoteView()
+    view.setState = jest.fn()
+
+    view.setPlainEditorRef({ getCaretOffset: () => 3 } as PlainEditorInterface)
+    const [, canWrite] = registerCaretReader.mock.calls[0]
+
+    expect(canWrite(note)).toBe(false)
+    application.featuresController.hasRestoreEditorPosition = true
+    expect(canWrite(note)).toBe(true)
+    application.featuresController.hasRestoreEditorPosition = false
+    expect(canWrite(note)).toBe(false)
+  })
+
   describe('deinit', () => {
     beforeEach(() => {
-      jest.spyOn(InternalFeatureService.get(), 'isFeatureEnabled').mockReturnValue(true)
+      application.featuresController.hasRestoreEditorPosition = true
       noteViewController.item = {
         locked: false,
       } as jest.Mocked<SNNote>
       noteViewController.persistCaret = jest.fn().mockResolvedValue(undefined)
     })
-
-    afterEach(() => jest.restoreAllMocks())
 
     it('persists the caret when only the view is closing', () => {
       createNoteView().deinit()
@@ -202,8 +221,8 @@ describe('NoteView', () => {
       expect(noteViewController.persistCaret).not.toHaveBeenCalled()
     })
 
-    it('does not run caret persistence when the internal flag is off', () => {
-      jest.mocked(InternalFeatureService.get().isFeatureEnabled).mockReturnValue(false)
+    it('does not run caret persistence when not entitled even with the preference on', () => {
+      application.featuresController.hasRestoreEditorPosition = false
 
       createNoteView().deinit()
 
