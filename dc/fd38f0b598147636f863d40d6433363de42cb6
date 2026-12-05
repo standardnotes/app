@@ -50,6 +50,24 @@ packages/web/src/javascripts/Components/NoteView/NoteView.test.ts
       "human_author": "Antonella Sgarlatta <anto@standardnotes.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 123,
+    "ai_accepted": 123,
+    "git_diff_deleted_lines": 82,
+    "git_diff_added_lines": 123,
+    "tool_model_breakdown": {
+      "cursor::gpt-6.2-sol": {
+        "ai_additions": 122,
+        "ai_accepted": 122
+      },
+      "cursor::unknown": {
+        "ai_additions": 1,
+        "ai_accepted": 1
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "tool_uses": {
