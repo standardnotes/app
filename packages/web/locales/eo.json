@@ -1,0 +1,6599 @@
+{
+  "headers": {
+    "plural-forms": "nplurals=2; plural=(n != 1);",
+    "language": "eo"
+  },
+  "contexts": {
+    "B1.Account.ImportExport.Action": {
+      "Add files": [
+        "Aldoni dosierojn"
+      ],
+      "Cancel": [
+        "Nuligi"
+      ],
+      "Close": [
+        "Fermi"
+      ],
+      "Import": [
+        "Importi"
+      ]
+    },
+    "B1.Account.ImportExport.AriaLabel": {
+      "Cancel": [
+        "Nuligi"
+      ],
+      "Change service": [
+        "Ŝanĝi servon"
+      ],
+      "Choose service": [
+        "Elekti servon"
+      ],
+      "Remove": [
+        "Forigi"
+      ]
+    },
+    "B1.Account.ImportExport.Error": {
+      "Could not import ${ count } item (click for details)": [
+        "Ne povis importi ${ count } eron (alklaku por detaloj)",
+        "Ne povis importi ${ count } erojn (alklaku por detaloj)"
+      ],
+      "Could not import file": [
+        "Ne povis importi dosieron"
+      ],
+      "Could not parse content": [
+        "Ne povis analizi enhavon"
+      ],
+      "Could not parse content. Content element not found.": [
+        "Ne povis analizi enhavon. Ero kun enhavo ne trovita"
+      ],
+      "Could not parse entries": [
+        "Ne povis analizi erojn"
+      ],
+      "Could not parse Google Keep backup file": [
+        "Ne povis analizi savkopian dosieron de Google Keep"
+      ],
+      "Could not parse notes": [
+        "Ne povis analizi notojn"
+      ],
+      "The file you selected is not a valid backup file. Please extract the contents of the zip file, then upload the contained .txt file.": [
+        "La elektita dosiero ne estas valida savkopia dosiero. Bonvolu elpreni la enhavon de la zip-dosiero, poste alŝutu la enhavitan .txt dosieron"
+      ],
+      "This backup file was created using a newer encryption version than your account's. Please run the available encryption upgrade and try again.": [
+        "Tiu ĉi savkopia dosiero estis kreita per pli nova ĉifro ol tiu de via konto. Bonvolu ruli la novan ĉifran ĝisdatigon kaj provu denove."
+      ],
+      "This backup file was created using a newer version of the application and cannot be imported here. Please update your application and try again.": [
+        "Tiu ĉi savkopia dosiero estis kreita per pli nova versio de la aplikaĵo, kaj ne eblas importi ĝin ĉi tie. Bonvolu ĝisdatigu vian aplikaĵon kaj provu denove."
+      ],
+      "This backup file was created using an unsupported version of the application and cannot be imported here. Please update your application and try again.": [
+        "Tiu ĉi savkopia dosiero estis kreita per nesubtenata versio de la aplikaĵo, kaj ne eblas importi ĝin ĉi tie. Bonvolu ĝisdatigu vian aplikaĵon kaj provu denove."
+      ],
+      "Unable to open file. Ensure it is a proper JSON file and try again.": [
+        "Ne povis malfermi dosieron. Certigu ke ĝi estas valida JSON-dosiero kaj provu denove."
+      ]
+    },
+    "B1.Account.ImportExport.ImportSource": {
+      "Plaintext": [
+        "Plata teksto"
+      ],
+      "Plaintext / Markdown": [
+        "Plata teksto / Markdown"
+      ]
+    },
+    "B1.Account.ImportExport.Info": {
+      "${ files } file": [
+        "${ files } dosiero",
+        "${ files } dosieroj"
+      ],
+      "${ notes } note": [
+        "${ notes } noto",
+        "${ notes } notoj"
+      ],
+      "${ tags } tag": [
+        "${ tags } etikedo",
+        "${ tags } etikedoj"
+      ],
+      "Drag and drop files to auto-detect and import": [
+        "Ŝovu kaj demetu dosierojn por aŭtomate detekti kaj importi"
+      ],
+      "Import complete. ${ errorCount } item was not imported because there was an error decrypting it. Make sure the password is correct and try again.": [
+        "Importado plenumiĝis. ${ errorCount } ero ne importiĝis ĉar eraro okazis dum malĉifrado de ĝi. Certigu ke la pasvorto estas ĝusta kaj provu denove.",
+        "Importado plenumiĝis. ${ errorCount } eroj ne importiĝis ĉar eraro okazis dum malĉifrado de ĝi. Certigu ke la pasvorto estas ĝusta kaj provu denove."
+      ],
+      "Imported ${ list }": [
+        "${ list } importita",
+        "${ list } importitaj"
+      ],
+      "Or click to open file picker": [
+        "Aŭ klaku por malfermi dosieran elektilon"
+      ],
+      "or import from:": [
+        "aŭ importi el:"
+      ],
+      "Your data has been successfully imported.": [
+        "Importado de viaj datumoj sukcesis."
+      ]
+    },
+    "B1.Account.ImportExport.Label": {
+      "Add all imported notes to tag": [
+        "Aldoni ĉiujn importitajn notojn al etikedo"
+      ],
+      "Add to existing tag": [
+        "Aldoni al jama etikedo"
+      ],
+      "Create new tag": [
+        "Krei novan etikedon"
+      ],
+      "File account password": [
+        "Pasvorto de dosierkonto"
+      ],
+      "Imported on ${ importedOnDate }": [
+        ""
+      ]
+    },
+    "B1.Account.ImportExport.Placeholder": {
+      "Select tag to add imported notes to...": [
+        ""
+      ]
+    },
+    "B1.Account.ImportExport.Status": {
+      "Could not auto-detect service. Please select manually.": [
+        ""
+      ],
+      "Detecting service...": [
+        ""
+      ],
+      "Importing...": [
+        ""
+      ],
+      "Parsing...": [
+        ""
+      ],
+      "Ready to import": [
+        ""
+      ],
+      "Uploading and embedding files...": [
+        ""
+      ]
+    },
+    "B1.Account.ImportExport.Title": {
+      "Import": [
+        ""
+      ]
+    },
+    "B1.Account.Password.Action": {
+      "Cancel": [
+        ""
+      ],
+      "Continue": [
+        ""
+      ],
+      "Finish": [
+        ""
+      ],
+      "Generating Keys...": [
+        ""
+      ],
+      "Upgrade": [
+        ""
+      ]
+    },
+    "B1.Account.Password.Error": {
+      "Cannot close window until pending tasks are complete.": [
+        ""
+      ],
+      "Please enter a new password.": [
+        ""
+      ],
+      "Please enter your current password.": [
+        ""
+      ],
+      "The current password you entered is not correct. Please try again.": [
+        ""
+      ],
+      "Unable to upgrade encryption version. Please try again.": [
+        ""
+      ],
+      "We don't have your email stored. Please sign out then log back in to fix this issue.": [
+        ""
+      ],
+      "Your new password does not match its confirmation.": [
+        ""
+      ]
+    },
+    "B1.Account.Password.Info": {
+      "Encryption version 004 is available. This version strengthens the encryption algorithms your account and local storage use. To learn more about this upgrade, visit our <a href=\"${ HelpSecurityUrl }\" target=\"_blank\">Security Upgrade page.</a>": [
+        ""
+      ],
+      "Ensure you are running the latest version of ${ AppName } on all platforms for maximum compatibility.": [
+        ""
+      ],
+      "The encryption upgrade is in progress. You may lose data if you quit the app. Are you sure you want to quit?": [
+        ""
+      ],
+      "You have pending vault invites. Changing your password will delete these invites. It is recommended you accept or decline these invites before changing your password. If you choose to continue, these invites will be deleted.": [
+        ""
+      ],
+      "Your encryption version has been successfully upgraded.": [
+        ""
+      ],
+      "Your encryption version has been successfully upgraded. You may be asked to enter your credentials again on other devices you're signed into.": [
+        ""
+      ],
+      "Your password has been successfully changed.": [
+        ""
+      ]
+    },
+    "B1.Account.Password.Label": {
+      "Confirm New Password": [
+        ""
+      ],
+      "Current Password": [
+        ""
+      ],
+      "New Password": [
+        ""
+      ]
+    },
+    "B1.Account.Password.Status": {
+      "Checking for data conflicts...": [
+        ""
+      ],
+      "Processing encryption keys…": [
+        ""
+      ],
+      "Successfully changed password.": [
+        ""
+      ],
+      "Unable to process your password. Please try again.": [
+        ""
+      ],
+      "Upgrading local encryption...": [
+        ""
+      ],
+      "Upgrading your account's encryption version…": [
+        ""
+      ]
+    },
+    "B1.Account.Password.Title": {
+      "Change Password": [
+        ""
+      ],
+      "Encryption upgrade available": [
+        ""
+      ]
+    },
+    "B1.Account.Session.Action": {
+      "Account settings": [
+        ""
+      ],
+      "Add another workspace": [
+        ""
+      ],
+      "Cancel": [
+        ""
+      ],
+      "Close": [
+        ""
+      ],
+      "Command palette": [
+        ""
+      ],
+      "Create free account": [
+        ""
+      ],
+      "Delete my account for good": [
+        ""
+      ],
+      "Delete Workspace": [
+        ""
+      ],
+      "Email us": [
+        ""
+      ],
+      "End Sessions": [
+        ""
+      ],
+      "Finish": [
+        ""
+      ],
+      "Help & feedback": [
+        ""
+      ],
+      "Import": [
+        ""
+      ],
+      "Keyboard shortcuts": [
+        ""
+      ],
+      "Need help?": [
+        ""
+      ],
+      "Open Account menu": [
+        ""
+      ],
+      "Refresh": [
+        ""
+      ],
+      "Revoke": [
+        ""
+      ],
+      "Show Recovery Code": [
+        ""
+      ],
+      "Sign in": [
+        ""
+      ],
+      "Sign Out": [
+        ""
+      ],
+      "Sign out": [
+        ""
+      ],
+      "Sign out all": [
+        ""
+      ],
+      "Sign out all workspaces": [
+        ""
+      ],
+      "Sign out workspace": [
+        ""
+      ],
+      "Switch workspace": [
+        ""
+      ],
+      "View backup files": [
+        ""
+      ]
+    },
+    "B1.Account.Session.Confirmation": {
+      "There is ${ dirtyItemCount } item with unsynced changes. If you sign out, these changes will be lost forever. Are you sure you want to sign out?": [
+        "",
+        ""
+      ]
+    },
+    "B1.Account.Session.Error": {
+      "A server error occurred while trying to refresh your session. Please try again.": [
+        ""
+      ],
+      "An unknown error occured while loading sessions.": [
+        ""
+      ],
+      "An unknown error occured while revoking the session.": [
+        ""
+      ],
+      "Hmm...we can't seem to sync your account. The reason: ${ application.syncStatusController.errorMessage }": [
+        ""
+      ],
+      "Missing Session": [
+        ""
+      ],
+      "Please sign in to an account in order to continue with your request.": [
+        ""
+      ],
+      "There was an error syncing. Please try again. If all else fails, try signing out and signing back in.": [
+        ""
+      ],
+      "There was an error while trying to update your settings. Please try again.": [
+        ""
+      ],
+      "We were unable to load your server session. This represents an inconsistency with your application state. Please take an opportunity to backup your data, then sign out and sign back in to resolve this issue.": [
+        ""
+      ],
+      "Your account was unable to be deleted due to an error. Please try your request again.": [
+        ""
+      ]
+    },
+    "B1.Account.Session.Info": {
+      "Are you sure you want to permanently delete your account? You will be asked to confirm your account password in the next step. If you have an active paid subscription, cancel the subscription first. Otherwise, if you'd like to keep the subscription, you can re-register with the same email after deletion, and your subscription will be linked back up with your account.": [
+        ""
+      ],
+      "Are you sure you want to sign out of all workspaces on this device?": [
+        ""
+      ],
+      "Are you sure you want to sign out?": [
+        ""
+      ],
+      "Because you have other workspaces signed in, this sign out may leave logs and other metadata of your session on this device. For a more robust sign out that performs a hard clear of all app-related data, use the \"Sign out all workspaces\" option under \"Switch workspace\".": [
+        ""
+      ],
+      "Encryption is enabled. Your data is encrypted using your passcode before it is saved to your device storage.": [
+        ""
+      ],
+      "Encryption is not enabled. Sign in, register, or add a passcode lock to enable encryption.": [
+        ""
+      ],
+      "End-to-end encryption is enabled. Your data is encrypted on your device first, then synced to your private cloud.": [
+        ""
+      ],
+      "Local backups are enabled for this workspace. Review your backup files manually to decide what to keep.": [
+        ""
+      ],
+      "Please authenticate with your hardware security key.": [
+        ""
+      ],
+      "Please enter your account email and password.": [
+        ""
+      ],
+      "Please enter your two-factor authentication code.": [
+        ""
+      ],
+      "Sign in or register to sync your notes to your other devices with end-to-end encryption.": [
+        ""
+      ],
+      "Signed in on ${ signedInDate }": [
+        ""
+      ],
+      "Successfully joined a shared subscription.": [
+        ""
+      ],
+      "The associated app will be signed out and all data removed from the device when it is next launched. You can sign back in on that device at any time.": [
+        ""
+      ],
+      "This action will remove this workspace and its related data from this device. Your synced data will not be affected.": [
+        ""
+      ],
+      "This action will sign out all other devices signed into your account, and remove your data from those devices when they next regain connection to the internet. You may sign back in on those devices at any time.": [
+        ""
+      ],
+      "You have successfully revoked your sessions from other devices.": [
+        ""
+      ],
+      "You're signed in as:": [
+        ""
+      ],
+      "Your account has been successfully deleted.": [
+        ""
+      ],
+      "Your account session is being renewed with the server. Please try your request again.": [
+        ""
+      ],
+      "Your credentials are needed for ${ email } to refresh your session with the server.": [
+        ""
+      ],
+      "Your credentials are needed to refresh your session with the server.": [
+        ""
+      ],
+      "Your recovery code allows you access to your account in the event you lose your 2FA authenticating device or app. Save your recovery code in a safe place outside your account.": [
+        ""
+      ],
+      "Your session has been revoked and all local data has been removed from this device.": [
+        ""
+      ],
+      "Your session has been successfully restored.": [
+        ""
+      ],
+      "You’re offline. Sign in to sync your notes and preferences across all your devices and enable end-to-end encryption.": [
+        ""
+      ]
+    },
+    "B1.Account.Session.Label": {
+      "Copy to clipboard": [
+        ""
+      ],
+      "Current session": [
+        ""
+      ],
+      "Email": [
+        ""
+      ],
+      "General account menu": [
+        ""
+      ],
+      "Ignore warning": [
+        ""
+      ],
+      "Last synced:": [
+        ""
+      ],
+      "Main Workspace": [
+        ""
+      ],
+      "Note:": [
+        ""
+      ],
+      "Password": [
+        ""
+      ],
+      "User account menu": [
+        ""
+      ],
+      "Workspace switcher menu": [
+        ""
+      ]
+    },
+    "B1.Account.Session.MailtoBody": {
+      "App Version: ${ application.version }": [
+        ""
+      ]
+    },
+    "B1.Account.Session.MailtoSubject": {
+      "${ AppName } Feedback": [
+        ""
+      ]
+    },
+    "B1.Account.Session.Status": {
+      "Accepting invitation...": [
+        ""
+      ],
+      "Loading sessions": [
+        ""
+      ],
+      "Locking workspace...": [
+        ""
+      ],
+      "Offline": [
+        ""
+      ],
+      "Switching workspace...": [
+        ""
+      ],
+      "Syncing...": [
+        ""
+      ]
+    },
+    "B1.Account.Session.Title": {
+      "Account": [
+        ""
+      ],
+      "Active Sessions": [
+        ""
+      ],
+      "Data not backed up": [
+        ""
+      ],
+      "Delete account?": [
+        ""
+      ],
+      "End all other sessions?": [
+        ""
+      ],
+      "Revoke this session?": [
+        ""
+      ],
+      "Save your recovery code": [
+        ""
+      ],
+      "Sign Out": [
+        ""
+      ],
+      "Sign out workspace?": [
+        ""
+      ],
+      "Sync Unreachable": [
+        ""
+      ]
+    },
+    "B1.Account.SignIn.Action": {
+      "Advanced options": [
+        ""
+      ],
+      "Authenticate": [
+        ""
+      ],
+      "Cancel": [
+        ""
+      ],
+      "Create account": [
+        ""
+      ],
+      "Create account & sign in": [
+        ""
+      ],
+      "Creating account...": [
+        ""
+      ],
+      "Delete Local Data and Continue": [
+        ""
+      ],
+      "Go back": [
+        ""
+      ],
+      "Learn more": [
+        ""
+      ],
+      "Next": [
+        ""
+      ],
+      "Sign In": [
+        ""
+      ],
+      "Sign in": [
+        ""
+      ],
+      "Sign in instead": [
+        ""
+      ],
+      "Signing in...": [
+        ""
+      ],
+      "Subscribe without account": [
+        ""
+      ]
+    },
+    "B1.Account.SignIn.Error": {
+      "A server error occurred while trying to register. Please try again.": [
+        ""
+      ],
+      "A server error occurred while trying to sign in. Please try again.": [
+        ""
+      ],
+      "Home server is not running. Please open the prefences and home server tab to start it.": [
+        ""
+      ],
+      "Invalid email or password.": [
+        ""
+      ],
+      "Invalid password.": [
+        ""
+      ],
+      "No options returned from server": [
+        ""
+      ],
+      "No username provided": [
+        ""
+      ],
+      "Passwords don't match. Please try again.": [
+        ""
+      ],
+      "Please provide a valid email.": [
+        ""
+      ],
+      "Something went wrong while changing your credentials. Your credentials were not changed. Please try again.": [
+        ""
+      ],
+      "Strict Sign In has refused the server's sign-in parameters. The latest account version is ${ latest }, but the server is reporting a version of ${ current } for your account. If you'd like to proceed with sign in anyway, please disable Strict Sign In and try again.": [
+        ""
+      ],
+      "The protocol version associated with your account is outdated and no longer supported by this application. Please visit ${ HelpSecurityUrl } for more information.": [
+        ""
+      ],
+      "The two passwords you entered do not match. Please try again.": [
+        ""
+      ],
+      "This version of the application does not support your newer account type. Please upgrade to the latest version of ${ AppName } to sign in.": [
+        ""
+      ],
+      "Unable to compute private username.": [
+        ""
+      ],
+      "Unable to sign in due to insecure password parameters. Please visit ${ HelpSecurityUrl } for more information.": [
+        ""
+      ],
+      "Your account was created on a platform with higher security capabilities than this browser supports. If we attempted to generate your login keys here, it would take hours. Please use a browser with more up to date security capabilities, like Google Chrome or Firefox, to log in.": [
+        ""
+      ],
+      "Your passcode is required in order to register for an account.": [
+        ""
+      ],
+      "Your password must be at least ${ minimum } characters in length. For your security, please choose a longer password or, ideally, a passphrase, and try again.": [
+        ""
+      ],
+      "Your password must be at least %LENGTH% characters in length. For your security, please choose a longer password or, ideally, a passphrase, and try again.": [
+        ""
+      ]
+    },
+    "B1.Account.SignIn.Info": {
+      "${ AppName } does not have a password reset option": [
+        ""
+      ],
+      "Are you sure you want to continue without merging?": [
+        ""
+      ],
+      "Authentication successful!": [
+        ""
+      ],
+      "Because your notes are encrypted using your password, ${ noPasswordResetOption }. If you forget your password, you will permanently lose access to your data.": [
+        ""
+      ],
+      "Don’t have an account yet?": [
+        ""
+      ],
+      "If unchecked, your local notes and tags will be permanently deleted and replaced with data from your account.": [
+        ""
+      ],
+      "Insert your hardware security key, then press the button below to authenticate.": [
+        ""
+      ],
+      "The encryption version for your account is outdated and requires upgrade. You may proceed with login, but are advised to perform a security update using the web or desktop application.\n\nIf your account was created after ${ expirationDate }, it may not be safe to continue signing in. In that case, please discontinue your sign in request and contact support.\n\nFor more information, visit ${ HelpSecurityUrl }.": [
+        ""
+      ],
+      "to continue to ${ AppName }.": [
+        ""
+      ],
+      "You have chosen not to merge your local data. If you proceed, your local notes and tags will be permanently deleted and replaced with data from your account. This action cannot be undone.": [
+        ""
+      ]
+    },
+    "B1.Account.SignIn.Label": {
+      "Confirm password": [
+        ""
+      ],
+      "Email": [
+        ""
+      ],
+      "Password": [
+        ""
+      ],
+      "Recovery code": [
+        ""
+      ],
+      "Repeat password": [
+        ""
+      ],
+      "Sync Server": [
+        ""
+      ],
+      "Username": [
+        ""
+      ]
+    },
+    "B1.Account.SignIn.Option": {
+      "Custom": [
+        ""
+      ],
+      "Default": [
+        ""
+      ],
+      "Home Server": [
+        ""
+      ],
+      "Merge local data (${ notesAndTagsCount } item)": [
+        "",
+        ""
+      ],
+      "Private username mode": [
+        ""
+      ],
+      "Stay signed in": [
+        ""
+      ],
+      "Use recovery code": [
+        ""
+      ],
+      "Use strict sign-in": [
+        ""
+      ]
+    },
+    "B1.Account.SignIn.Status": {
+      "An existing change credentials request is already in progress.": [
+        ""
+      ],
+      "An existing registration request is already in progress.": [
+        ""
+      ],
+      "An existing sign in request is already in progress.": [
+        ""
+      ],
+      "Waiting for security key...": [
+        ""
+      ]
+    },
+    "B1.Account.SignIn.Title": {
+      "Confirm password": [
+        ""
+      ],
+      "Create account": [
+        ""
+      ],
+      "Create your free account": [
+        ""
+      ],
+      "Delete local data?": [
+        ""
+      ],
+      "Human verification": [
+        ""
+      ],
+      "Sign in": [
+        ""
+      ],
+      "Update Recommended": [
+        ""
+      ]
+    },
+    "B2.NavSharedUI.Action": {
+      "Authenticate": [
+        ""
+      ],
+      "Cancel": [
+        ""
+      ],
+      "Capture": [
+        ""
+      ],
+      "Close": [
+        ""
+      ],
+      "Confirm": [
+        ""
+      ],
+      "Continue": [
+        ""
+      ],
+      "Copy example to clipboard": [
+        ""
+      ],
+      "Dismiss": [
+        ""
+      ],
+      "Done": [
+        ""
+      ],
+      "Edit vault": [
+        ""
+      ],
+      "Lock vault": [
+        ""
+      ],
+      "Move out of ${ singleItemVault.name }": [
+        ""
+      ],
+      "Move out of vaults": [
+        ""
+      ],
+      "Move to vault": [
+        ""
+      ],
+      "OK": [
+        ""
+      ],
+      "Open account menu": [
+        ""
+      ],
+      "Open quick settings menu": [
+        ""
+      ],
+      "Open vault settings": [
+        ""
+      ],
+      "Record": [
+        ""
+      ],
+      "Reload": [
+        ""
+      ],
+      "Retry": [
+        ""
+      ],
+      "Stop": [
+        ""
+      ],
+      "Toggle command palette": [
+        ""
+      ],
+      "Toggle dark mode": [
+        ""
+      ],
+      "Toggle focus mode": [
+        ""
+      ],
+      "Toggle keyboard shortcuts help": [
+        ""
+      ],
+      "Toggle notes panel": [
+        ""
+      ],
+      "Toggle tags panel": [
+        ""
+      ],
+      "Unlock vault": [
+        ""
+      ],
+      "Upload": [
+        ""
+      ],
+      "View ${ itemTypeLabel }": [
+        ""
+      ]
+    },
+    "B2.NavSharedUI.AriaLabel": {
+      "Close modal": [
+        ""
+      ],
+      "Go to preferences": [
+        ""
+      ],
+      "Go to quick settings menu": [
+        ""
+      ],
+      "Lock application": [
+        ""
+      ],
+      "Locks application and wipes unencrypted data from memory.": [
+        ""
+      ],
+      "Open navigation menu": [
+        ""
+      ],
+      "Open preferences (${ shortcut })": [
+        ""
+      ],
+      "Open quick settings menu": [
+        ""
+      ],
+      "Quick settings menu": [
+        ""
+      ],
+      "Select an item": [
+        ""
+      ],
+      "Show/hide password": [
+        ""
+      ]
+    },
+    "B2.NavSharedUI.Error": {
+      "A server error occurred. Please try again.": [
+        ""
+      ],
+      "An existing request is already in progress.": [
+        ""
+      ],
+      "An issue occurred while processing this action. Please try again.": [
+        ""
+      ],
+      "Could not check your data integrity with the server.": [
+        ""
+      ],
+      "Could not connect to server.": [
+        ""
+      ],
+      "Could not retrieve item.": [
+        ""
+      ],
+      "Error downloading package details. Please check the extension link and try again.": [
+        ""
+      ],
+      "Failed to copy to clipboard": [
+        ""
+      ],
+      "Invalid extension URL.": [
+        ""
+      ],
+      "Offline database issue: ${ target.errorCode }": [
+        ""
+      ],
+      "Something went wrong rendering this component:": [
+        ""
+      ],
+      "Storage Error": [
+        ""
+      ],
+      "Sync error. Please try again later.": [
+        ""
+      ],
+      "Sync error: ${ this.state.failedSyncError }": [
+        ""
+      ],
+      "The note you are attempting to save can not be found or has been deleted. Changes you make will not be synced. Please copy this note's text and start a new note.": [
+        ""
+      ],
+      "There was an issue loading ${ componentName }.": [
+        ""
+      ],
+      "There was an issue loading your offline database. This could happen for two reasons:\n\n1. You're in a private window in your browser. We can't save your data without access to the local database. Please use a non-private window.\n\n2. You have two windows of the app open at the same time. Please close any other app instances and reload the page.": [
+        ""
+      ],
+      "This extension is missing its URL property.": [
+        ""
+      ],
+      "Too many requests. Please try again later.": [
+        ""
+      ],
+      "Too many successive server requests. Please wait a few minutes and try again.": [
+        ""
+      ],
+      "Unable to change your credentials due to a sync error. Please try again.": [
+        ""
+      ],
+      "Unable to install external plugin due to a conflict with a native feature.": [
+        ""
+      ],
+      "Unable to install plugin due to a conflict with a native feature.": [
+        ""
+      ],
+      "Unable to load local database. Please restart the app and try again.": [
+        ""
+      ],
+      "Unable to save changes locally because your device is out of space. Please free up some disk space and try again, otherwise, your data may end up in an inconsistent state.": [
+        ""
+      ],
+      "Unable to save changes locally due to an unknown system issue. Issue Code: ${ error.code } Issue Name: ${ error.name }.": [
+        ""
+      ],
+      "Unable to sync": [
+        ""
+      ],
+      "Unable to Sync": [
+        ""
+      ],
+      "Unable to write to local database. Please restart the app and try again.": [
+        ""
+      ],
+      "Unknown error": [
+        ""
+      ],
+      "Unknown error.": [
+        ""
+      ],
+      "We could not process your request. Please try again or contact support if the issue persists.": [
+        ""
+      ],
+      "We were unable to decrypt your local storage. Please restart the app and try again. If you're unable to resolve this issue, and you have an account, you may try uninstalling the app then reinstalling, then signing back into your account. Otherwise, please contact ${ SupportEmail } for support.": [
+        ""
+      ],
+      "Your browser is blocking ${ AppName } from deleting the local database. Make sure there are no other open windows of this app and try again. If the issue persists, please manually delete app data to sign out.": [
+        ""
+      ]
+    },
+    "B2.NavSharedUI.Info": {
+      "${ component.displayName } would like to interact with your ${ permissionsString }": [
+        ""
+      ],
+      "Add a passcode or create an account to require authentication to view this ${ itemTypeLabel }.": [
+        ""
+      ],
+      "Authenticate to view this ${ itemTypeLabel }.": [
+        ""
+      ],
+      "Enable the Hosted option for this component by opening the Preferences > General > Advanced Settings menu and toggling 'Use hosted when local is unavailable' under this component's options. Then press Reload.": [
+        ""
+      ],
+      "If you wish to go back to a stable version, make sure to sign out of this beta app first.": [
+        ""
+      ],
+      "In order to access your note immediately, please switch from ${ componentName } to the Plain Editor.": [
+        ""
+      ],
+      "Initializing...": [
+        ""
+      ],
+      "Loading": [
+        ""
+      ],
+      "Locally-installed components are not available in the web application.": [
+        ""
+      ],
+      "No items found": [
+        ""
+      ],
+      "No results found": [
+        ""
+      ],
+      "No vaults found": [
+        ""
+      ],
+      "Please contact ${ SupportEmail } to remedy this issue.": [
+        ""
+      ],
+      "Plugins use an offline messaging system to communicate and can only access the current note.": [
+        ""
+      ],
+      "Preparing demo...": [
+        ""
+      ],
+      "This item is protected. Please authorize first.": [
+        ""
+      ],
+      "To continue, choose from the following options:": [
+        ""
+      ],
+      "Use the desktop application.": [
+        ""
+      ],
+      "We have received your request. Please check your email for further instructions.": [
+        ""
+      ],
+      "You are using a beta version of the app": [
+        ""
+      ],
+      "You have restricted this component to not use a hosted version.": [
+        ""
+      ]
+    },
+    "B2.NavSharedUI.Label": {
+      "${ SuperName } notes": [
+        ""
+      ],
+      "Account": [
+        ""
+      ],
+      "all": [
+        ""
+      ],
+      "All commands": [
+        ""
+      ],
+      "Appearance": [
+        ""
+      ],
+      "Camera (${ abbreviatedDeviceId })": [
+        ""
+      ],
+      "Captured photo": [
+        ""
+      ],
+      "commands": [
+        ""
+      ],
+      "Current note": [
+        ""
+      ],
+      "Default": [
+        ""
+      ],
+      "Device:": [
+        ""
+      ],
+      "Encryption upgrade available.": [
+        ""
+      ],
+      "Error": [
+        ""
+      ],
+      "File name:": [
+        ""
+      ],
+      "files": [
+        ""
+      ],
+      "Focus Mode": [
+        ""
+      ],
+      "Formatting": [
+        ""
+      ],
+      "General": [
+        ""
+      ],
+      "Go to vaults menu": [
+        ""
+      ],
+      "Last edited by": [
+        ""
+      ],
+      "Multiple": [
+        ""
+      ],
+      "New update available.": [
+        ""
+      ],
+      "notes": [
+        ""
+      ],
+      "Notes list": [
+        ""
+      ],
+      "One": [
+        ""
+      ],
+      "Open account menu": [
+        ""
+      ],
+      "Open vault selection menu": [
+        ""
+      ],
+      "Photo Capture Device": [
+        ""
+      ],
+      "Preview:": [
+        ""
+      ],
+      "Protected overlay": [
+        ""
+      ],
+      "Recent": [
+        ""
+      ],
+      "Search": [
+        ""
+      ],
+      "Shared by": [
+        ""
+      ],
+      "Shared by contact": [
+        ""
+      ],
+      "Shared in vault": [
+        ""
+      ],
+      "Show Notes Panel": [
+        ""
+      ],
+      "Show Tags Panel": [
+        ""
+      ],
+      "tags": [
+        ""
+      ],
+      "Tools": [
+        ""
+      ],
+      "Vault name": [
+        ""
+      ],
+      "Vault options": [
+        ""
+      ],
+      "Vault options menu": [
+        ""
+      ],
+      "Vault selection menu": [
+        ""
+      ]
+    },
+    "B2.NavSharedUI.Modal.Action": {
+      "Cancel": [
+        ""
+      ]
+    },
+    "B2.NavSharedUI.Placeholder": {
+      "Search notes, files, commands, etc...": [
+        ""
+      ],
+      "Search...": [
+        ""
+      ],
+      "Untitled": [
+        ""
+      ]
+    },
+    "B2.NavSharedUI.Status": {
+      "${ selectedRows.length } selected": [
+        ""
+      ],
+      "${ stats.localDataCurrent }/${ stats.localDataTotal } items...": [
+        ""
+      ],
+      "Copied!": [
+        ""
+      ],
+      "Decrypting ${ notesString }": [
+        ""
+      ],
+      "Download Complete.": [
+        ""
+      ],
+      "Downloading ${ stats.downloadCount } items. Keep app open.": [
+        ""
+      ],
+      "Loading ${ notesString }": [
+        ""
+      ],
+      "Offline": [
+        ""
+      ],
+      "Potentially Out of Sync": [
+        ""
+      ],
+      "Processing your request...": [
+        ""
+      ],
+      "Syncing ${ stats.uploadTotalCount } items (${ stringPercentage } complete)": [
+        ""
+      ],
+      "Syncing...": [
+        ""
+      ],
+      "Syncing…": [
+        ""
+      ]
+    },
+    "B2.NavSharedUI.Title": {
+      "Activate Plugin": [
+        ""
+      ],
+      "Advanced": [
+        ""
+      ],
+      "Info": [
+        ""
+      ],
+      "Keyboard shortcuts": [
+        ""
+      ],
+      "Move to vault": [
+        ""
+      ],
+      "Quick settings": [
+        ""
+      ],
+      "Record a video": [
+        ""
+      ],
+      "Take a photo": [
+        ""
+      ],
+      "This ${ itemTypeLabel } is protected": [
+        ""
+      ],
+      "Vault options": [
+        ""
+      ]
+    },
+    "B2.NavSharedUI.Warning": {
+      "${ LegacyAppHost } is no longer maintained. Please switch to": [
+        ""
+      ],
+      "The extension you are attempting to install comes from an untrusted source. Untrusted extensions may lower the security of your data. Do you want to continue?": [
+        ""
+      ],
+      "This extension is deprecated.": [
+        ""
+      ]
+    },
+    "B3.Notes.EditorToolbar.Action": {
+      "Add column header": [
+        ""
+      ],
+      "Add row header": [
+        ""
+      ],
+      "Align center": [
+        ""
+      ],
+      "Align justify": [
+        ""
+      ],
+      "Align left": [
+        ""
+      ],
+      "Align right": [
+        ""
+      ],
+      "Apply": [
+        ""
+      ],
+      "Bold": [
+        ""
+      ],
+      "Cancel": [
+        ""
+      ],
+      "Cancel editing": [
+        ""
+      ],
+      "Center align": [
+        ""
+      ],
+      "Collapsible": [
+        ""
+      ],
+      "Confirm": [
+        ""
+      ],
+      "Copy link": [
+        ""
+      ],
+      "Current date": [
+        ""
+      ],
+      "Current date and time": [
+        ""
+      ],
+      "Current time": [
+        ""
+      ],
+      "Delete column": [
+        ""
+      ],
+      "Delete row": [
+        ""
+      ],
+      "Delete table": [
+        ""
+      ],
+      "Dismiss keyboard": [
+        ""
+      ],
+      "Divider": [
+        ""
+      ],
+      "Edit link": [
+        ""
+      ],
+      "Generate ${ length }-character cryptographically secure password": [
+        ""
+      ],
+      "Generate cryptographically secure password": [
+        ""
+      ],
+      "Go to next search result": [
+        ""
+      ],
+      "Go to previous search result": [
+        ""
+      ],
+      "Highlight": [
+        ""
+      ],
+      "Image from URL": [
+        ""
+      ],
+      "Indent": [
+        ""
+      ],
+      "Inline Code": [
+        ""
+      ],
+      "Insert ${ selectionCounts.columns } columns left": [
+        ""
+      ],
+      "Insert ${ selectionCounts.columns } columns right": [
+        ""
+      ],
+      "Insert column right": [
+        ""
+      ],
+      "Insert row above": [
+        ""
+      ],
+      "Insert row below": [
+        ""
+      ],
+      "Insert Table": [
+        ""
+      ],
+      "Italic": [
+        ""
+      ],
+      "Justify": [
+        ""
+      ],
+      "Left align": [
+        ""
+      ],
+      "Link": [
+        ""
+      ],
+      "Merge cells": [
+        ""
+      ],
+      "Outdent": [
+        ""
+      ],
+      "Redo": [
+        ""
+      ],
+      "Remove column header": [
+        ""
+      ],
+      "Remove link": [
+        ""
+      ],
+      "Remove row header": [
+        ""
+      ],
+      "Replace": [
+        ""
+      ],
+      "Replace all": [
+        ""
+      ],
+      "Right align": [
+        ""
+      ],
+      "Save link": [
+        ""
+      ],
+      "Search": [
+        ""
+      ],
+      "Search and replace in current note": [
+        ""
+      ],
+      "Search in current note": [
+        ""
+      ],
+      "Show markdown preview for current note": [
+        ""
+      ],
+      "Strikethrough": [
+        ""
+      ],
+      "Subscript": [
+        ""
+      ],
+      "Superscript": [
+        ""
+      ],
+      "Table": [
+        ""
+      ],
+      "Text formatting options": [
+        ""
+      ],
+      "Toggle ${ SuperName } note toolbar": [
+        ""
+      ],
+      "Toggle checklist item": [
+        ""
+      ],
+      "Underline": [
+        ""
+      ],
+      "Undo": [
+        ""
+      ],
+      "Unmerge cells": [
+        ""
+      ],
+      "Upload file": [
+        ""
+      ]
+    },
+    "B3.Notes.EditorToolbar.Error": {
+      "Cannot upload file \"${ fileName }\"": [
+        ""
+      ],
+      "Search failed": [
+        ""
+      ]
+    },
+    "B3.Notes.EditorToolbar.Info": {
+      "Create new note from selection": [
+        ""
+      ],
+      "Creates a new note containing the current selection and replaces the selection with a link to the new note.": [
+        ""
+      ],
+      "May lead to performance degradation, especially on large documents.": [
+        ""
+      ],
+      "This editor does not support search result highlighting yet.": [
+        ""
+      ]
+    },
+    "B3.Notes.EditorToolbar.Label": {
+      "${ rows }x${ columns } Table": [
+        ""
+      ],
+      "Alignment": [
+        ""
+      ],
+      "Block picker": [
+        ""
+      ],
+      "Block style": [
+        ""
+      ],
+      "Bulleted List": [
+        ""
+      ],
+      "Case sensitive": [
+        ""
+      ],
+      "Case sensitive (${ caseSensitivityShortcut })": [
+        ""
+      ],
+      "Change code block language": [
+        ""
+      ],
+      "Check List": [
+        ""
+      ],
+      "Clear formatting": [
+        ""
+      ],
+      "Close (${ closeShortcut })": [
+        ""
+      ],
+      "Close (${ searchToggleShortcut })": [
+        ""
+      ],
+      "Close search": [
+        ""
+      ],
+      "Code Block": [
+        ""
+      ],
+      "Columns:": [
+        ""
+      ],
+      "Formatting options": [
+        ""
+      ],
+      "Heading 1": [
+        ""
+      ],
+      "Heading 2": [
+        ""
+      ],
+      "Heading 3": [
+        ""
+      ],
+      "Heading 4": [
+        ""
+      ],
+      "Heading 5": [
+        ""
+      ],
+      "Heading 6": [
+        ""
+      ],
+      "Highlight all results": [
+        ""
+      ],
+      "Highlight all unavailable": [
+        ""
+      ],
+      "Insert": [
+        ""
+      ],
+      "Insert ${ selectionCounts.rows } rows above": [
+        ""
+      ],
+      "Insert ${ selectionCounts.rows } rows below": [
+        ""
+      ],
+      "Insert column left": [
+        ""
+      ],
+      "Insert image from URL": [
+        ""
+      ],
+      "Insert Table": [
+        ""
+      ],
+      "Next result": [
+        ""
+      ],
+      "Next result (Enter)": [
+        ""
+      ],
+      "No headings found": [
+        ""
+      ],
+      "Normal": [
+        ""
+      ],
+      "Numbered List": [
+        ""
+      ],
+      "Open table actions menu": [
+        ""
+      ],
+      "Paragraph": [
+        ""
+      ],
+      "Plain Text": [
+        ""
+      ],
+      "Previous result": [
+        ""
+      ],
+      "Previous result (Shift + Enter)": [
+        ""
+      ],
+      "Quote": [
+        ""
+      ],
+      "Replace": [
+        ""
+      ],
+      "Replace (Ctrl + Enter)": [
+        ""
+      ],
+      "Replace (Enter)": [
+        ""
+      ],
+      "Replace all (Ctrl + Alt + Enter)": [
+        ""
+      ],
+      "Rows:": [
+        ""
+      ],
+      "Search": [
+        ""
+      ],
+      "Search status": [
+        ""
+      ],
+      "Table actions": [
+        ""
+      ],
+      "Table actions menu": [
+        ""
+      ],
+      "Table of contents": [
+        ""
+      ],
+      "Table of Contents": [
+        ""
+      ],
+      "Text formatting options": [
+        ""
+      ],
+      "Text style": [
+        ""
+      ],
+      "Toggle Replace Mode": [
+        ""
+      ],
+      "Toggle Replace Mode (${ replaceShortcut })": [
+        ""
+      ],
+      "Toggle Replace Mode (${ toggleReplaceShortcut })": [
+        ""
+      ]
+    },
+    "B3.Notes.NoteActions.Action": {
+      "${ count } selected notes": [
+        ""
+      ],
+      "Archive": [
+        ""
+      ],
+      "Archive ${ noteCommandTarget }": [
+        ""
+      ],
+      "Cancel": [
+        ""
+      ],
+      "Cancel multiple selection": [
+        ""
+      ],
+      "Compare JSON instead": [
+        ""
+      ],
+      "Delete ${ noteCommandTarget } permanently": [
+        ""
+      ],
+      "delete others": [
+        ""
+      ],
+      "Delete others permanently": [
+        ""
+      ],
+      "Delete permanently": [
+        ""
+      ],
+      "Duplicate": [
+        ""
+      ],
+      "Duplicate ${ noteCommandTarget }": [
+        ""
+      ],
+      "Empty Trash": [
+        ""
+      ],
+      "Export ${ noteCommandTarget }": [
+        ""
+      ],
+      "Keep selected,": [
+        ""
+      ],
+      "Move others to trash": [
+        ""
+      ],
+      "Move to trash": [
+        ""
+      ],
+      "Open": [
+        ""
+      ],
+      "Pin ${ noteCommandTarget }": [
+        ""
+      ],
+      "Pin to top": [
+        ""
+      ],
+      "Pin/unpin selected note(s)": [
+        ""
+      ],
+      "Preview": [
+        ""
+      ],
+      "Restore": [
+        ""
+      ],
+      "Restore ${ noteCommandTarget }": [
+        ""
+      ],
+      "Star": [
+        ""
+      ],
+      "Star ${ noteCommandTarget }": [
+        ""
+      ],
+      "Star/unstar selected note(s)": [
+        ""
+      ],
+      "Trash ${ noteCommandTarget }": [
+        ""
+      ],
+      "trash others": [
+        ""
+      ],
+      "Unarchive": [
+        ""
+      ],
+      "Unarchive ${ noteCommandTarget }": [
+        ""
+      ],
+      "Unpin": [
+        ""
+      ],
+      "Unpin ${ noteCommandTarget }": [
+        ""
+      ],
+      "Unstar": [
+        ""
+      ],
+      "Unstar ${ noteCommandTarget }": [
+        ""
+      ]
+    },
+    "B3.Notes.NoteActions.Confirmation": {
+      "Are you sure you want to delete ${ itemCount } item?": [
+        "",
+        ""
+      ],
+      "Are you sure you want to move ${ noteTitle } to the trash?": [
+        ""
+      ],
+      "Are you sure you want to move these files to the trash?": [
+        ""
+      ],
+      "Are you sure you want to move these notes to the trash?": [
+        ""
+      ],
+      "Are you sure you want to permanently delete ${ count } note?": [
+        "",
+        ""
+      ],
+      "Are you sure you want to permanently delete ${ noteTitle }?": [
+        ""
+      ],
+      "Are you sure you want to permanently delete these files?": [
+        ""
+      ],
+      "Are you sure you want to permanently delete these notes?": [
+        ""
+      ]
+    },
+    "B3.Notes.NoteActions.Error": {
+      "Could not export notes": [
+        ""
+      ],
+      "Sync Unreachable": [
+        ""
+      ],
+      "The item you are trying to delete cannot be found.": [
+        ""
+      ]
+    },
+    "B3.Notes.NoteActions.Info": {
+      "${ characters } characters": [
+        ""
+      ],
+      "${ paragraphs } paragraphs": [
+        ""
+      ],
+      "${ SuperName } notes use JSON under the hood to create rich and flexible documents. While neatly organized, it's not ideal to read or compare manually. Instead, this diff compares a Markdown rendition of the notes.": [
+        ""
+      ],
+      "${ trashedNotesCount } notes in Trash": [
+        ""
+      ],
+      "${ words } words": [
+        ""
+      ],
+      "Duplicated note \"${ duplicated.title }\"": [
+        ""
+      ],
+      "Exporting ${ notes.length } ${ noteWord }...": [
+        ""
+      ],
+      "It will be synced less often. Changes will be saved offline normally.": [
+        ""
+      ],
+      "One or more of these notes have editing disabled. If you'd like to ${ archiveAction } them, make sure editing is enabled on all of them, and try again.": [
+        ""
+      ],
+      "One or more of these notes have editing disabled. If you'd like to delete them, make sure editing is enabled on all of them, and try again.": [
+        ""
+      ],
+      "Only the selected version will be kept; others will be deleted permanently.": [
+        ""
+      ],
+      "Only the selected version will be kept; others will be moved to trash.": [
+        ""
+      ],
+      "This note had editing disabled. If you'd like to delete it, enable editing, and try again.": [
+        ""
+      ],
+      "This note has editing disabled. If you'd like to ${ archiveAction } it, enable editing, and try again.": [
+        ""
+      ],
+      "This note has editing disabled. If you'd like to archive it, enable editing, and try again.": [
+        ""
+      ],
+      "This note has editing disabled. If you'd like to delete it, enable editing, and try again.": [
+        ""
+      ],
+      "This note has editing disabled. If you'd like to edit its options, enable editing, and try again.": [
+        ""
+      ],
+      "This note has editing disabled. If you'd like to restore it to a previous revision, enable editing and try again.": [
+        ""
+      ],
+      "This note has editing disabled. If you'd like to unarchive it, enable editing, and try again.": [
+        ""
+      ],
+      "This note is a placeholder and cannot be deleted. To remove from your list, simply navigate to a different note.": [
+        ""
+      ],
+      "This will keep only the selected versions and delete the other versions permanently. Are you sure?": [
+        ""
+      ],
+      "This will keep only the selected versions and move the other versions to the trash. Are you sure?": [
+        ""
+      ]
+    },
+    "B3.Notes.NoteActions.Label": {
+      "Actions will be performed on all selected notes.": [
+        ""
+      ],
+      "archive": [
+        ""
+      ],
+      "conflict": [
+        ""
+      ],
+      "Conflicted Copy": [
+        ""
+      ],
+      "conflicts": [
+        ""
+      ],
+      "Created": [
+        ""
+      ],
+      "current note": [
+        ""
+      ],
+      "Current version": [
+        ""
+      ],
+      "Diff Mode": [
+        ""
+      ],
+      "Last modified": [
+        ""
+      ],
+      "List": [
+        ""
+      ],
+      "note": [
+        ""
+      ],
+      "Note context menu": [
+        ""
+      ],
+      "Note ID": [
+        ""
+      ],
+      "Note options": [
+        ""
+      ],
+      "Note options menu": [
+        ""
+      ],
+      "notes": [
+        ""
+      ],
+      "Pin note (${ shortcut })": [
+        ""
+      ],
+      "Pin selected notes": [
+        ""
+      ],
+      "Preview Mode": [
+        ""
+      ],
+      "Scrolling is not synced. Click to sync.": [
+        ""
+      ],
+      "Scrolling is synced": [
+        ""
+      ],
+      "selected note(s)": [
+        ""
+      ],
+      "this note": [
+        ""
+      ],
+      "unarchive": [
+        ""
+      ],
+      "Unpin note (${ shortcut })": [
+        ""
+      ],
+      "Version ${ versionNumber }": [
+        ""
+      ]
+    },
+    "B3.Notes.NoteActions.Status": {
+      "All changes saved": [
+        ""
+      ],
+      "All changes saved offline": [
+        ""
+      ],
+      "Changes saved offline": [
+        ""
+      ],
+      "Note is too large": [
+        ""
+      ]
+    },
+    "B3.Notes.NoteActions.Title": {
+      "Conflict options": [
+        ""
+      ],
+      "Delete Permanently": [
+        ""
+      ],
+      "Keep only selected versions?": [
+        ""
+      ],
+      "Move to Trash": [
+        ""
+      ],
+      "Resolve conflicts": [
+        ""
+      ]
+    },
+    "B3.Notes.NoteList.Action": {
+      "Archived": [
+        ""
+      ],
+      "Clear all filters": [
+        ""
+      ],
+      "Clear tag filters": [
+        ""
+      ],
+      "Create a new note in the selected tag ${ shortcut }": [
+        ""
+      ],
+      "Create new note": [
+        ""
+      ],
+      "Editing Disabled": [
+        ""
+      ],
+      "Go to next item": [
+        ""
+      ],
+      "Go to previous item": [
+        ""
+      ],
+      "Open display options menu": [
+        ""
+      ],
+      "Options": [
+        ""
+      ],
+      "Reset": [
+        ""
+      ],
+      "Select all items": [
+        ""
+      ],
+      "Show archived": [
+        ""
+      ],
+      "Show date": [
+        ""
+      ],
+      "Show icon": [
+        ""
+      ],
+      "Show pinned": [
+        ""
+      ],
+      "Show protected": [
+        ""
+      ],
+      "Show tags": [
+        ""
+      ],
+      "Show trashed": [
+        ""
+      ],
+      "Starred": [
+        ""
+      ],
+      "Take photo": [
+        ""
+      ],
+      "Toggle global search": [
+        ""
+      ],
+      "Trashed": [
+        ""
+      ],
+      "Upload file": [
+        ""
+      ],
+      "Upload file ${ shortcut }": [
+        ""
+      ]
+    },
+    "B3.Notes.NoteList.AriaLabel": {
+      "Cancel multiple selection": [
+        ""
+      ],
+      "Display options menu": [
+        ""
+      ],
+      "Go to items list": [
+        ""
+      ],
+      "Hide items list": [
+        ""
+      ],
+      "Notes & Files": [
+        ""
+      ],
+      "Search": [
+        ""
+      ],
+      "Search filters": [
+        ""
+      ],
+      "Select all items": [
+        ""
+      ],
+      "Show items list": [
+        ""
+      ]
+    },
+    "B3.Notes.NoteList.Info": {
+      "${ resultCount } search result": [
+        "",
+        ""
+      ],
+      "${ selectedItemsCount } selected": [
+        ""
+      ],
+      "${ titleFormatOptionsLink }. Use ${ bracketsLiteral } to escape formatting.": [
+        ""
+      ],
+      "and ${ additionalLinksCount } more...": [
+        ""
+      ],
+      "Drop your files to upload and link them to tag \"${ tagTitle }\"": [
+        "Ziehe deine Dateien hierher, um sie hochzuladen und mit dem Tag „${ tagTitle }“ zu verknüpfen\""
+      ],
+      "Drop your files to upload and link them to the current note": [
+        ""
+      ],
+      "File is backed up locally": [
+        ""
+      ],
+      "File is protected": [
+        ""
+      ],
+      "Loading ${ localDataCurrent }/${ localDataTotal } items...": [
+        ""
+      ],
+      "No ${ ListedName } accounts found": [
+        ""
+      ],
+      "No actions available": [
+        ""
+      ],
+      "No items.": [
+        ""
+      ],
+      "Preview: ${ titleFormatPreview }": [
+        ""
+      ],
+      "Upgrade for per-tag preferences": [
+        ""
+      ]
+    },
+    "B3.Notes.NoteList.Label": {
+      "${ ListedName } actions": [
+        ""
+      ],
+      "Add item": [
+        ""
+      ],
+      "Add item menu": [
+        ""
+      ],
+      "April": [
+        ""
+      ],
+      "Attached to": [
+        ""
+      ],
+      "August": [
+        ""
+      ],
+      "Capture new notes daily with a calendar-based layout": [
+        ""
+      ],
+      "Create powerful workflows and organizational layouts with per-tag display preferences and the all-new Daily Notebook calendar layout.": [
+        ""
+      ],
+      "Create powerful workflows and organizational layouts with per-tag display preferences.": [
+        ""
+      ],
+      "Creation date": [
+        ""
+      ],
+      "Current date and time": [
+        ""
+      ],
+      "Current note count": [
+        ""
+      ],
+      "Current Streak": [
+        ""
+      ],
+      "Custom format": [
+        ""
+      ],
+      "Daily Notebook": [
+        ""
+      ],
+      "Date modified": [
+        ""
+      ],
+      "Day": [
+        ""
+      ],
+      "Days": [
+        ""
+      ],
+      "December": [
+        ""
+      ],
+      "Display the notes and files in the current tag in a table layout": [
+        ""
+      ],
+      "e.g. ${ NOTE_TITLE_FORMAT_PATTERN_EXAMPLE }": [
+        ""
+      ],
+      "Empty": [
+        ""
+      ],
+      "Excluding pinned": [
+        ""
+      ],
+      "Excluding pinned and protected": [
+        ""
+      ],
+      "Excluding protected": [
+        ""
+      ],
+      "February": [
+        ""
+      ],
+      "File context menu": [
+        ""
+      ],
+      "File is backed up locally": [
+        ""
+      ],
+      "File is protected": [
+        ""
+      ],
+      "File options": [
+        ""
+      ],
+      "Files": [
+        ""
+      ],
+      "Filter by tag": [
+        ""
+      ],
+      "Fr": [
+        ""
+      ],
+      "Global": [
+        ""
+      ],
+      "Include": [
+        ""
+      ],
+      "January": [
+        ""
+      ],
+      "July": [
+        ""
+      ],
+      "June": [
+        ""
+      ],
+      "Labs": [
+        ""
+      ],
+      "March": [
+        ""
+      ],
+      "May": [
+        ""
+      ],
+      "Mo": [
+        ""
+      ],
+      "Modified": [
+        ""
+      ],
+      "Name": [
+        ""
+      ],
+      "New note defaults": [
+        ""
+      ],
+      "Note ${ noteNumber }": [
+        ""
+      ],
+      "Note context menu": [
+        ""
+      ],
+      "Note Type": [
+        ""
+      ],
+      "Notes list options menu": [
+        ""
+      ],
+      "November": [
+        ""
+      ],
+      "Now": [
+        ""
+      ],
+      "October": [
+        ""
+      ],
+      "Options": [
+        ""
+      ],
+      "Other": [
+        ""
+      ],
+      "Preferences for": [
+        ""
+      ],
+      "Protected": [
+        ""
+      ],
+      "Protected Contents": [
+        ""
+      ],
+      "Record video": [
+        ""
+      ],
+      "Sa": [
+        ""
+      ],
+      "Search titles only": [
+        ""
+      ],
+      "Select the default note type": [
+        ""
+      ],
+      "Select the format for the note title": [
+        ""
+      ],
+      "September": [
+        ""
+      ],
+      "Show note preview": [
+        ""
+      ],
+      "Size": [
+        ""
+      ],
+      "Sort by": [
+        ""
+      ],
+      "Su": [
+        ""
+      ],
+      "Table view": [
+        ""
+      ],
+      "Th": [
+        ""
+      ],
+      "Title": [
+        ""
+      ],
+      "Title Format": [
+        ""
+      ],
+      "Tu": [
+        ""
+      ],
+      "Upload date": [
+        ""
+      ],
+      "View": [
+        ""
+      ],
+      "We": [
+        ""
+      ]
+    },
+    "B3.Notes.NoteList.Placeholder": {
+      "Search...": [
+        ""
+      ]
+    },
+    "B3.Notes.NoteList.Status": {
+      "Loading...": [
+        ""
+      ],
+      "Potentially Out of Sync": [
+        ""
+      ],
+      "Syncing...": [
+        ""
+      ]
+    },
+    "B3.Notes.NoteList.Title": {
+      "Display options": [
+        ""
+      ],
+      "Search filters": [
+        ""
+      ]
+    },
+    "B4.Notes.EditingUI.Action": {
+      "Back": [
+        ""
+      ],
+      "Cancel": [
+        ""
+      ],
+      "Change note type": [
+        ""
+      ],
+      "Confirm": [
+        ""
+      ],
+      "Convert": [
+        ""
+      ],
+      "Convert As-Is": [
+        ""
+      ],
+      "Copied": [
+        ""
+      ],
+      "Copy": [
+        ""
+      ],
+      "Disable status updates": [
+        ""
+      ],
+      "Discard": [
+        ""
+      ],
+      "Done": [
+        ""
+      ],
+      "Enable editing": [
+        ""
+      ],
+      "Enable status updates": [
+        ""
+      ],
+      "Manage Plugins": [
+        ""
+      ],
+      "Reset": [
+        ""
+      ],
+      "Save image to Files": [
+        ""
+      ],
+      "Save to Files": [
+        ""
+      ],
+      "Sync now": [
+        ""
+      ],
+      "Upload": [
+        ""
+      ]
+    },
+    "B4.Notes.EditingUI.AriaLabel": {
+      "Note sync status": [
+        ""
+      ]
+    },
+    "B4.Notes.EditingUI.Confirmation": {
+      "Are you sure you want to change this note's type?": [
+        ""
+      ],
+      "Are you sure you want to discard this clip?": [
+        ""
+      ],
+      "Are you sure?": [
+        ""
+      ],
+      "Doing so might result in minor formatting changes.": [
+        ""
+      ],
+      "Yes, change it": [
+        ""
+      ]
+    },
+    "B4.Notes.EditingUI.Error": {
+      "${ AppName } is trying to communicate with ${ componentDisplayName }, but an error is occurring. Please restart this extension and try again.": [
+        ""
+      ],
+      "${ componentDisplayName } is trying to save, but it is in a locked state and cannot accept changes.": [
+        ""
+      ],
+      "${ imgResponse.status }: Could not fetch image": [
+        ""
+      ],
+      "A component is trying to communicate with ${ AppName }, but there is an error establishing a bridge. Please restart the app and try again.": [
+        ""
+      ],
+      "An unexpected error occurred": [
+        ""
+      ],
+      "Changes not saved": [
+        ""
+      ],
+      "Offline Saving Issue": [
+        ""
+      ],
+      "The item you are attempting to save has editing disabled.": [
+        ""
+      ],
+      "The items you are attempting to save have editing disabled.": [
+        ""
+      ],
+      "The note you are attempting to save has editing disabled": [
+        ""
+      ],
+      "The notes you are attempting to save have editing disabled.": [
+        ""
+      ],
+      "There was an error saving your note. Please try again.": [
+        ""
+      ],
+      "Unable to find component with ID ${ componentIdentifier }. Please restart the app and try again.": [
+        ""
+      ],
+      "Unable to find system editor for this note. Select Manage Plugins to reinstall this editor.": [
+        ""
+      ]
+    },
+    "B4.Notes.EditingUI.Info": {
+      "An invalid change was made inside the ${ SuperName } editor. Your change was not saved. Please report this error to the team: ${ errorDetails }": [
+        ""
+      ],
+      "If this is not the case, cancel this prompt.": [
+        ""
+      ],
+      "Note status updates are disabled": [
+        ""
+      ],
+      "On macOS: ⌘ + ⌃ + Space bar to bring up emoji picker.": [
+        ""
+      ],
+      "On Windows: Windows key + . to bring up emoji picker.": [
+        ""
+      ],
+      "Please enable Camera permissions for ${ AppName } to enable Moments.": [
+        ""
+      ],
+      "The following is a preview of how your note will look when converted to ${ SuperName }. ${ SuperName } notes use a custom format under the hood. Converting your note will transition it from plaintext to the custom ${ SuperName } format.": [
+        ""
+      ],
+      "This format is not human-readable. If you want to convert the note to a human-readable format, please use the \"Convert\" option instead.": [
+        ""
+      ],
+      "This option is useful if you switched this note's type from ${ SuperName } to another plaintext-based format, and want to return to ${ SuperName }.": [
+        ""
+      ],
+      "This option is useful if you want to edit the note's content which is in ${ SuperName }'s JSON format directly.": [
+        ""
+      ],
+      "To use this option, the preview in the convert window should display a language format known as JSON.": [
+        ""
+      ],
+      "Unable to find item ${ itemUuid }": [
+        ""
+      ],
+      "Use your keyboard to enter or paste in an emoji character.": [
+        ""
+      ],
+      "Uses ${ action.access_type } access to this note.": [
+        ""
+      ]
+    },
+    "B4.Notes.EditingUI.Label": {
+      "${ MarkdownEditorName } text": [
+        ""
+      ],
+      "Change note type": [
+        ""
+      ],
+      "Change note type (${ shortcutLabel })": [
+        ""
+      ],
+      "Change note type menu": [
+        ""
+      ],
+      "Choose a note type": [
+        ""
+      ],
+      "Convert to ${ SuperName } note": [
+        ""
+      ],
+      "Convert to ${ uiFeature.displayName }": [
+        ""
+      ],
+      "Emoji": [
+        ""
+      ],
+      "Empty note.": [
+        ""
+      ],
+      "Icon": [
+        ""
+      ],
+      "Labs": [
+        ""
+      ],
+      "Markdown Preview": [
+        ""
+      ],
+      "Moment ${ date }.png": [
+        ""
+      ],
+      "Note": [
+        ""
+      ],
+      "Others": [
+        ""
+      ],
+      "Plain text": [
+        ""
+      ],
+      "Recommended": [
+        ""
+      ],
+      "Select item": [
+        ""
+      ],
+      "Type ${ slashKey } for commands...": [
+        ""
+      ],
+      "Unable to find file ${ fileUuid }": [
+        ""
+      ],
+      "URL:": [
+        ""
+      ],
+      "You don't have permission to edit this note": [
+        ""
+      ],
+      "YouTube video": [
+        ""
+      ]
+    },
+    "B4.Notes.EditingUI.Status": {
+      "Capturing Moment...": [
+        ""
+      ],
+      "Conversion from ${ SuperName }'s format to Markdown/Plaintext can be lossy. Please review the converted note before saving.": [
+        ""
+      ],
+      "Last synced ${ lastSyncedRelativeTime }": [
+        ""
+      ],
+      "Note editing disabled.": [
+        ""
+      ],
+      "Saving...": [
+        ""
+      ],
+      "Uploading file \"${ uploadProgress.file.name }\" (${ progress }%)": [
+        ""
+      ]
+    },
+    "B4.Notes.EditingUI.Title": {
+      "Change note type": [
+        ""
+      ],
+      "Items have Editing Disabled": [
+        ""
+      ],
+      "Note has Editing Disabled": [
+        ""
+      ],
+      "Upload File": [
+        ""
+      ]
+    },
+    "B4.Notes.EditingUI.Warning": {
+      "Sync taking too long": [
+        ""
+      ]
+    },
+    "B4.Notes.EditorOptions.Action": {
+      "Apply": [
+        ""
+      ],
+      "Cancel": [
+        ""
+      ],
+      "Change editor width": [
+        ""
+      ],
+      "Done": [
+        ""
+      ],
+      "Editor width": [
+        ""
+      ],
+      "Embedded files": [
+        ""
+      ],
+      "Export": [
+        ""
+      ],
+      "Export separately": [
+        ""
+      ],
+      "Find in note": [
+        ""
+      ],
+      "Prevent editing": [
+        ""
+      ],
+      "Share": [
+        ""
+      ],
+      "Show Markdown": [
+        ""
+      ],
+      "Show preview": [
+        ""
+      ],
+      "Spellcheck": [
+        ""
+      ]
+    },
+    "B4.Notes.EditorOptions.Error": {
+      "Could not export note": [
+        ""
+      ],
+      "Could not import note. Check error console for details.": [
+        ""
+      ]
+    },
+    "B4.Notes.EditorOptions.Info": {
+      "${ words } words · ${ characters } characters · ${ paragraphs } paragraphs": [
+        ""
+      ],
+      "Max. ${ EditorMaxWidths[value] }": [
+        ""
+      ],
+      "Note that conversion to Markdown is not lossless. Some features like collapsible blocks and formatting like superscript/subscript may not be correctly converted.": [
+        ""
+      ],
+      "Set globally (will not apply to current note)": [
+        ""
+      ],
+      "Spellcheck cannot be controlled for this editor.": [
+        ""
+      ]
+    },
+    "B4.Notes.EditorOptions.Label": {
+      "${ AppName } ${ exportLabel } - ${ formattedDate }.zip": [
+        ""
+      ],
+      "${ AppName } Export - ${ formattedDate }.zip": [
+        ""
+      ],
+      "${ count } minute": [
+        ""
+      ],
+      "${ count } minutes": [
+        ""
+      ],
+      "${ SuperName } (.json)": [
+        ""
+      ],
+      "< 1 minute": [
+        ""
+      ],
+      "A3": [
+        ""
+      ],
+      "A4": [
+        ""
+      ],
+      "Choose export format": [
+        ""
+      ],
+      "Choose export format for ${ SuperName } notes": [
+        ""
+      ],
+      "Created:": [
+        ""
+      ],
+      "Dynamic": [
+        ""
+      ],
+      "Embedded files": [
+        ""
+      ],
+      "Export": [
+        ""
+      ],
+      "Export format": [
+        ""
+      ],
+      "Export notes": [
+        ""
+      ],
+      "Export with frontmatter": [
+        ""
+      ],
+      "Full width": [
+        ""
+      ],
+      "HTML": [
+        ""
+      ],
+      "Inline": [
+        ""
+      ],
+      "Keep as reference": [
+        ""
+      ],
+      "Last modified:": [
+        ""
+      ],
+      "Legal": [
+        ""
+      ],
+      "Letter": [
+        ""
+      ],
+      "Markdown (.md)": [
+        ""
+      ],
+      "N/A": [
+        ""
+      ],
+      "Narrow": [
+        ""
+      ],
+      "Note ID:": [
+        ""
+      ],
+      "Page size": [
+        ""
+      ],
+      "Password protect": [
+        ""
+      ],
+      "PDF": [
+        ""
+      ],
+      "Read time:": [
+        ""
+      ],
+      "Set globally": [
+        ""
+      ],
+      "Size:": [
+        ""
+      ],
+      "Tabloid": [
+        ""
+      ],
+      "Wide": [
+        ""
+      ]
+    },
+    "B4.Notes.EditorOptions.Status": {
+      "This note may have trouble syncing to the mobile application due to its size.": [
+        ""
+      ]
+    },
+    "B4.Notes.EditorOptions.Title": {
+      "Set editor width": [
+        ""
+      ]
+    },
+    "B4.Notes.History.Action": {
+      "Cancel": [
+        ""
+      ],
+      "Close": [
+        ""
+      ],
+      "Delete revision": [
+        ""
+      ],
+      "Delete this revision": [
+        ""
+      ],
+      "Discover plans": [
+        ""
+      ],
+      "Done": [
+        ""
+      ],
+      "History": [
+        ""
+      ],
+      "Note history": [
+        ""
+      ],
+      "Open note history": [
+        ""
+      ],
+      "Restore as a copy": [
+        ""
+      ],
+      "Restore version": [
+        ""
+      ]
+    },
+    "B4.Notes.History.Error": {
+      "Could not fetch revision": [
+        ""
+      ],
+      "Could not find revision action url": [
+        ""
+      ],
+      "This revision is missing its key and cannot be recovered.": [
+        ""
+      ],
+      "We were unable to decrypt this revision using your current keys, and this revision is missing metadata that would allow us to try different keys to decrypt it. This can likely be fixed with some manual intervention. Please email ${ SupportEmail } for assistance.": [
+        ""
+      ]
+    },
+    "B4.Notes.History.Info": {
+      "Unable to find key for revision. Please enter the account password you may have used at the time of the revision.": [
+        ""
+      ]
+    },
+    "B4.Notes.History.Label": {
+      "${ revision.payload.content.title } (copy)": [
+        ""
+      ],
+      "30 days": [
+        ""
+      ],
+      "365 days": [
+        ""
+      ],
+      "Advanced": [
+        ""
+      ],
+      "Are you sure you want to delete this revision?": [
+        ""
+      ],
+      "Are you sure you want to replace the current note's contents with what you see in this preview?": [
+        ""
+      ],
+      "Can't access this version": [
+        ""
+      ],
+      "Content": [
+        ""
+      ],
+      "Delete revision?": [
+        ""
+      ],
+      "free": [
+        ""
+      ],
+      "Learn more about our other plans to upgrade your history capacity.": [
+        ""
+      ],
+      "Legacy": [
+        ""
+      ],
+      "List": [
+        ""
+      ],
+      "More Than A Year Ago": [
+        ""
+      ],
+      "No legacy history found": [
+        ""
+      ],
+      "No remote history found": [
+        ""
+      ],
+      "No revision selected": [
+        ""
+      ],
+      "No session history found": [
+        ""
+      ],
+      "Note revision history": [
+        ""
+      ],
+      "Remote": [
+        ""
+      ],
+      "Session": [
+        ""
+      ],
+      "the current session's changes": [
+        ""
+      ],
+      "This Week": [
+        ""
+      ],
+      "Today": [
+        ""
+      ],
+      "Version history is limited to ${ duration } in the ${ plan } plan": [
+        ""
+      ]
+    },
+    "B4.Notes.LinkedItems.Action": {
+      "Delete permanently": [
+        ""
+      ],
+      "Download": [
+        ""
+      ],
+      "Preview file": [
+        ""
+      ],
+      "Rename": [
+        ""
+      ],
+      "Upload and link file(s)": [
+        ""
+      ]
+    },
+    "B4.Notes.LinkedItems.Label": {
+      "Note linking": [
+        ""
+      ],
+      "Password protect": [
+        ""
+      ]
+    },
+    "B4.Notes.TagsLinkedItems.Action": {
+      "Add another condition": [
+        ""
+      ],
+      "Add Smart View": [
+        ""
+      ],
+      "Add subtag": [
+        ""
+      ],
+      "Add tag": [
+        ""
+      ],
+      "Archived": [
+        ""
+      ],
+      "Change icon": [
+        ""
+      ],
+      "Change the icon for a tag": [
+        ""
+      ],
+      "Conflict Of": [
+        ""
+      ],
+      "Create & add tag": [
+        ""
+      ],
+      "Create a new smart view": [
+        ""
+      ],
+      "Create a new tag (${ shortcut })": [
+        ""
+      ],
+      "Create new tag": [
+        ""
+      ],
+      "Created At": [
+        ""
+      ],
+      "Delete": [
+        ""
+      ],
+      "Edit": [
+        ""
+      ],
+      "Favorite": [
+        ""
+      ],
+      "Link items to current note": [
+        ""
+      ],
+      "Link tags, notes, files": [
+        ""
+      ],
+      "Linked": [
+        ""
+      ],
+      "Move the tag here to": [
+        ""
+      ],
+      "Note Type": [
+        ""
+      ],
+      "Open linked items panel": [
+        ""
+      ],
+      "Protected": [
+        ""
+      ],
+      "Remove condition": [
+        ""
+      ],
+      "remove it from its folder.": [
+        ""
+      ],
+      "Save": [
+        ""
+      ],
+      "Save tag name": [
+        ""
+      ],
+      "Starred": [
+        ""
+      ],
+      "Trash": [
+        ""
+      ],
+      "Trashed": [
+        ""
+      ],
+      "Unfavorite": [
+        ""
+      ],
+      "Unlink": [
+        ""
+      ],
+      "User Modified Date": [
+        ""
+      ],
+      "Validate": [
+        ""
+      ],
+      "Views": [
+        ""
+      ]
+    },
+    "B4.Notes.TagsLinkedItems.AriaLabel": {
+      "Go to items list": [
+        ""
+      ],
+      "Locks application and wipes unencrypted data from memory.": [
+        ""
+      ]
+    },
+    "B4.Notes.TagsLinkedItems.Confirmation": {
+      "Are you sure you want to delete this tag? Deleting a tag will not delete its subtags or its notes.": [
+        ""
+      ],
+      "Delete tag \"${ tagTitle }\"?": [
+        ""
+      ]
+    },
+    "B4.Notes.TagsLinkedItems.Error": {
+      "A tag with the name ${ tag.title } already exists at this destination. Please rename this tag before moving and try again.": [
+        ""
+      ],
+      "Invalid JSON. Double check your entry and try again.": [
+        ""
+      ],
+      "The items you are trying to link belong to different vaults and cannot be linked": [
+        ""
+      ],
+      "We are missing a System Tag.": [
+        ""
+      ]
+    },
+    "B4.Notes.TagsLinkedItems.Info": {
+      "1. List notes that are conflicted copies of another note:": [
+        ""
+      ],
+      "A tag with this name already exists.": [
+        ""
+      ],
+      "and ${ nonVisibleItems } more...": [
+        ""
+      ],
+      "Drop your files to upload and link them to tag \"${ tag.title }\"": [
+        ""
+      ],
+      "To get all the items created before June 2022, you can use": [
+        ""
+      ],
+      "To get all the items modified within the last 7 days, you can use": [
+        ""
+      ]
+    },
+    "B4.Notes.TagsLinkedItems.Label": {
+      "2. List notes that have the tag `todo` but not the tag `completed`:": [
+        ""
+      ],
+      "AND": [
+        ""
+      ],
+      "Authorized For ${ ListedName }": [
+        ""
+      ],
+      "Builder": [
+        ""
+      ],
+      "Choose icon": [
+        ""
+      ],
+      "Conflicted Copy": [
+        ""
+      ],
+      "Conflicts": [
+        ""
+      ],
+      "Created At": [
+        ""
+      ],
+      "Created at:": [
+        ""
+      ],
+      "Created:": [
+        ""
+      ],
+      "Custom (JSON)": [
+        ""
+      ],
+      "Date Examples:": [
+        ""
+      ],
+      "Editor Identifier": [
+        ""
+      ],
+      "Examples": [
+        ""
+      ],
+      "False": [
+        ""
+      ],
+      "Favorites": [
+        ""
+      ],
+      "Files": [
+        ""
+      ],
+      "Files Linking To Current File": [
+        ""
+      ],
+      "Focus input to add a link (${ shortcut })": [
+        ""
+      ],
+      "Folders": [
+        ""
+      ],
+      "Go to account menu": [
+        ""
+      ],
+      "Hide Preview": [
+        ""
+      ],
+      "Icon:": [
+        ""
+      ],
+      "ID:": [
+        ""
+      ],
+      "Last modified:": [
+        ""
+      ],
+      "Link tags, notes or files": [
+        ""
+      ],
+      "Link tags, notes, files...": [
+        ""
+      ],
+      "Linked By:": [
+        ""
+      ],
+      "Linked Files": [
+        ""
+      ],
+      "Linked items": [
+        ""
+      ],
+      "Linked items panel": [
+        ""
+      ],
+      "Linked Notes": [
+        ""
+      ],
+      "Linked Tags": [
+        ""
+      ],
+      "Locked": [
+        ""
+      ],
+      "Modified at:": [
+        ""
+      ],
+      "Name": [
+        ""
+      ],
+      "No smart views found. Try a different search.": [
+        ""
+      ],
+      "No tags found. Try a different search.": [
+        ""
+      ],
+      "No tags or folders. Create one using the add button above.": [
+        ""
+      ],
+      "Notes": [
+        ""
+      ],
+      "Notes Linking To This Note": [
+        ""
+      ],
+      "Options": [
+        ""
+      ],
+      "OR": [
+        ""
+      ],
+      "Pinned": [
+        ""
+      ],
+      "Predicate:": [
+        ""
+      ],
+      "Search items to link...": [
+        ""
+      ],
+      "Search tags...": [
+        ""
+      ],
+      "Server Updated At": [
+        ""
+      ],
+      "Should match ALL conditions": [
+        ""
+      ],
+      "Should match ANY conditions": [
+        ""
+      ],
+      "Size:": [
+        ""
+      ],
+      "Spellcheck": [
+        ""
+      ],
+      "Starred": [
+        ""
+      ],
+      "Tag context menu": [
+        ""
+      ],
+      "Tag ID:": [
+        ""
+      ],
+      "Tag options": [
+        ""
+      ],
+      "Tag selection menu": [
+        ""
+      ],
+      "Tags": [
+        ""
+      ],
+      "Text": [
+        ""
+      ],
+      "Text Length": [
+        ""
+      ],
+      "Title": [
+        ""
+      ],
+      "Title Length": [
+        ""
+      ],
+      "Title:": [
+        ""
+      ],
+      "Toggle linked items container": [
+        ""
+      ],
+      "True": [
+        ""
+      ],
+      "Unlinked": [
+        ""
+      ],
+      "Untagged": [
+        ""
+      ],
+      "User Modified Date": [
+        ""
+      ]
+    },
+    "B4.Notes.TagsLinkedItems.Placeholder": {
+      "Add tag...": [
+        ""
+      ]
+    },
+    "B4.Notes.TagsLinkedItems.Title": {
+      "Linked items": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.Autolock.Info": {
+      "Authentication is required to change autolock timer duration": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.Autolock.Label": {
+      "10m": [
+        ""
+      ],
+      "1h": [
+        ""
+      ],
+      "1m": [
+        ""
+      ],
+      "5m": [
+        ""
+      ],
+      "Immediately": [
+        ""
+      ],
+      "Off": [
+        ""
+      ],
+      "On Quit": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.Biometrics.Info": {
+      "Authentication is required to disable biometrics": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.Challenge.Action": {
+      "Authenticate Device": [
+        ""
+      ],
+      "Submit": [
+        ""
+      ],
+      "Switch workspace": [
+        ""
+      ],
+      "Tap to use biometrics": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.Challenge.Error": {
+      "Failed to obtain device response": [
+        ""
+      ],
+      "Incorrect credentials entered. Please try again.": [
+        ""
+      ],
+      "Invalid authentication, please try again.": [
+        ""
+      ],
+      "This item cannot be recovered.": [
+        ""
+      ],
+      "Unable to find key ${ keyId } for this item. You may try signing out and back in; if that doesn't help, check your backup files for a key with this ID and import it.": [
+        ""
+      ],
+      "Unable to recover your key with the attempted password. Please try again.": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.Challenge.Info": {
+      "Authentication is required to access this file": [
+        ""
+      ],
+      "Authentication is required to add a passcode": [
+        ""
+      ],
+      "Authentication is required to approve this note for ${ ListedName }": [
+        ""
+      ],
+      "Authentication is required to change your passcode": [
+        ""
+      ],
+      "Authentication is required to delete your account": [
+        ""
+      ],
+      "Authentication is required to disable two-factor authentication": [
+        ""
+      ],
+      "Authentication is required to export a backup": [
+        ""
+      ],
+      "Authentication is required to import a backup file": [
+        ""
+      ],
+      "Authentication is required to remove your passcode": [
+        ""
+      ],
+      "Authentication is required to revoke a session": [
+        ""
+      ],
+      "Authentication is required to search protected contents": [
+        ""
+      ],
+      "Authentication is required to select a protected note": [
+        ""
+      ],
+      "Authentication is required to unlock the application": [
+        ""
+      ],
+      "Authentication is required to unprotect a file": [
+        ""
+      ],
+      "Authentication is required to unprotect a note": [
+        ""
+      ],
+      "Authentication is required to view this note": [
+        ""
+      ],
+      "Biometrics successful": [
+        ""
+      ],
+      "Delete ${ vaultName }": [
+        ""
+      ],
+      "Enter your account password after it was changed on ${ dateString }.": [
+        ""
+      ],
+      "Enter your account password as it was when you changed your email on ${ dateString }.": [
+        ""
+      ],
+      "Enter your account password as it was when you registered ${ dateString }.": [
+        ""
+      ],
+      "Enter your account password as it was when you upgraded your encryption version on ${ dateString }.": [
+        ""
+      ],
+      "Enter your application passcode after it was changed on ${ dateString }.": [
+        ""
+      ],
+      "Enter your application passcode as it was when you created it on ${ dateString }.": [
+        ""
+      ],
+      "Obtained Device Response": [
+        ""
+      ],
+      "Unlock ${ vaultName }": [
+        ""
+      ],
+      "You must enter your passcode in order to save your new credentials.": [
+        ""
+      ],
+      "Your account password is required to recover an encryption key.": [
+        ""
+      ],
+      "Your account password is required to revalidate your session.": [
+        ""
+      ],
+      "Your application passcode is required to perform an upgrade of your local data storage structure.": [
+        ""
+      ],
+      "Your credentials have successfully been updated.": [
+        ""
+      ],
+      "Your key has successfully been recovered.": [
+        ""
+      ],
+      "Your passcode is required in order to register for an account.": [
+        ""
+      ],
+      "Your passcode is required in order to sign in to your account.": [
+        ""
+      ],
+      "Your passcode is required to process your credentials change.": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.Challenge.Label": {
+      "Account Password": [
+        ""
+      ],
+      "Allow protected access for": [
+        ""
+      ],
+      "Application Passcode": [
+        ""
+      ],
+      "Biometrics": [
+        ""
+      ],
+      "Cancel": [
+        ""
+      ],
+      "Enter the account password associated with the import file": [
+        ""
+      ],
+      "Enter the password for this vault": [
+        ""
+      ],
+      "Enter your account password": [
+        ""
+      ],
+      "Enter your application passcode": [
+        ""
+      ],
+      "Enter your application passcode to continue": [
+        ""
+      ],
+      "Enter your credentials to download a decrypted backup": [
+        ""
+      ],
+      "Enter your credentials to perform encryption upgrade": [
+        ""
+      ],
+      "Passcode Required": [
+        ""
+      ],
+      "Previous Password": [
+        ""
+      ],
+      "Remember For": [
+        ""
+      ],
+      "Security Key": [
+        ""
+      ],
+      "Two-factor Authentication Code": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.Challenge.Placeholder": {
+      "Account Password": [
+        ""
+      ],
+      "Application Passcode": [
+        ""
+      ],
+      "Two-factor authentication code": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.Challenge.Status": {
+      "Generating Keys...": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.Challenge.Title": {
+      "Authenticate": [
+        ""
+      ],
+      "Authentication Required": [
+        ""
+      ],
+      "Storage Update": [
+        ""
+      ],
+      "Switch workspace": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.Info": {
+      "Access to this note will not be restricted until you set up a passcode or account.": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.KeyStorage.Confirmation": {
+      "This will delete the previously saved offline key.": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.KeyStorage.Error": {
+      "Invalid Credentials": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.KeyStorage.Info": {
+      "The email or password you entered is incorrect.\n\nPlease note that this sign-in request is made against the default server. If you are using a custom server, you must uninstall the app then reinstall, and sign back into your account.": [
+        ""
+      ],
+      "We've detected that your keychain has been wiped. This can happen when restoring your device from a backup. Please enter your account password for \"${ email }\" to restore your account keys.": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.KeyStorage.Title": {
+      "Restore Keychain": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.Mfa.Error": {
+      "Incorrect two-factor authentication code. Please try again.": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.Mfa.Info": {
+      "Your sign in request has been canceled.": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.Passcode.Action": {
+      "Delete local data": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.Passcode.Confirmation": {
+      "A passcode change is in progress. You may lose data if you quit the app. Are you sure you want to quit?": [
+        ""
+      ],
+      "A passcode removal is in progress. You may lose data if you quit the app. Are you sure you want to quit?": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.Passcode.Error": {
+      "Please enter a passcode.": [
+        ""
+      ],
+      "The two passcodes you entered do not match. Please try again.": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.Passcode.Info": {
+      "If you forgot your local passcode, your only option is to clear your local data from this device and sign back in to your account.": [
+        ""
+      ],
+      "Your keys are currently stored in your operating system's ${ keychainName }. Adding a passcode prevents even your operating system from reading them.": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.Passcode.Label": {
+      "credential manager": [
+        ""
+      ],
+      "keychain": [
+        ""
+      ],
+      "password manager": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.Passcode.Status": {
+      "Changing passcode…": [
+        ""
+      ],
+      "Removing passcode…": [
+        ""
+      ],
+      "Setting passcode…": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.Passcode.Title": {
+      "Forgot passcode?": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.Passcode.Warning": {
+      "Do not close the application until this process completes.": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.Protections.Error": {
+      "Secure memory has destroyed this application instance. Close this browser tab and open a new one to continue.": [
+        ""
+      ],
+      "Secure memory has destroyed this application instance. Restart the app to continue.": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.Protections.Label": {
+      "1 Hour": [
+        ""
+      ],
+      "1 Minute": [
+        ""
+      ],
+      "1 Week": [
+        ""
+      ],
+      "5 Minutes": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.Sync.Action": {
+      "Close": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.Sync.Error": {
+      "There was an error while trying to save your items. Please contact support and share this message: ${ message }.": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.Sync.Info": {
+      "Quit the application and re-open it. Sometimes, this may resolve the issue.": [
+        ""
+      ],
+      "Sign out of your account, then sign back in. This will ensure your data is consistent with the server. Be sure to download a backup of your data before doing so.": [
+        ""
+      ],
+      "We've detected that the data in the current application session may not match the data on the server. An attempt was made to auto-resolve the issue, but it was unable to reconcile the differences.": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.Sync.Status": {
+      "Saving…": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.Sync.Subtitle": {
+      "Option 1 — Restart Application:": [
+        ""
+      ],
+      "Option 2 — Sign Out and Back In:": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.Sync.Title": {
+      "Out of Sync": [
+        ""
+      ]
+    },
+    "B5.SecuritySync.U2F.Label": {
+      "U2F": [
+        ""
+      ]
+    },
+    "B6.Preferences.Account.Action": {
+      "Cancel": [
+        ""
+      ],
+      "Change email": [
+        ""
+      ],
+      "Change password": [
+        ""
+      ],
+      "Clear workspace": [
+        ""
+      ],
+      "Continue": [
+        ""
+      ],
+      "Create free account": [
+        ""
+      ],
+      "Delete my account": [
+        ""
+      ],
+      "Finish": [
+        ""
+      ],
+      "Generating Keys...": [
+        ""
+      ],
+      "Manage sessions": [
+        ""
+      ],
+      "Sign in": [
+        ""
+      ],
+      "Sign out other sessions": [
+        ""
+      ],
+      "Sign out workspace": [
+        ""
+      ],
+      "Sync now": [
+        ""
+      ]
+    },
+    "B6.Preferences.Account.Error": {
+      "Cannot close window until pending tasks are complete.": [
+        ""
+      ],
+      "Please enter your current password.": [
+        ""
+      ],
+      "The current password you entered is not correct. Please try again.": [
+        ""
+      ],
+      "There was an error when attempting to redirect you to the subscription page.": [
+        ""
+      ]
+    },
+    "B6.Preferences.Account.Info": {
+      "${ filesQuotaUsedLabel } of ${ filesQuotaTotalLabel } used": [
+        "",
+        ""
+      ],
+      "Already have an account? ${ loginLink }": [
+        ""
+      ],
+      "Current password was set on ${ passwordDateSpan }": [
+        ""
+      ],
+      "Disables email notifications when a new sign-in occurs on your account. (Email notifications are available only to paid subscribers).": [
+        ""
+      ],
+      "Disables email notifications with special deals and promotions.": [
+        ""
+      ],
+      "Files": [
+        ""
+      ],
+      "Last synced ${ lastSyncSpan }": [
+        ""
+      ],
+      "on ${ lastSyncDate }": [
+        ""
+      ],
+      "Please ensure you are running the latest version of ${ AppName } on all platforms to ensure maximum compatibility.": [
+        ""
+      ],
+      "Redirecting you to the subscription page...": [
+        ""
+      ],
+      "Remove all data related to the current workspace from the application.": [
+        ""
+      ],
+      "Sign in to sync your notes and preferences across all your devices and enable end-to-end encryption.": [
+        ""
+      ],
+      "Sign-in notification emails are available only on a subscription plan. Please upgrade in order to enable sign-in notifications.": [
+        ""
+      ],
+      "Storage Quota": [
+        ""
+      ],
+      "This action is irreversible. After deletion completes, you will be signed out on all devices.": [
+        ""
+      ],
+      "Want to sign out on all devices except this one?": [
+        ""
+      ],
+      "You're signed in as ${ emailSpan }": [
+        ""
+      ],
+      "Your email has been successfully changed.": [
+        ""
+      ]
+    },
+    "B6.Preferences.Account.Label": {
+      "Current Password": [
+        ""
+      ],
+      "Files storage used": [
+        ""
+      ],
+      "Learn More": [
+        ""
+      ],
+      "New Email": [
+        ""
+      ],
+      "Upgrade": [
+        ""
+      ]
+    },
+    "B6.Preferences.Account.Subtitle": {
+      "Email": [
+        ""
+      ],
+      "Mute marketing notification emails": [
+        ""
+      ],
+      "Mute sign-in notification emails": [
+        ""
+      ],
+      "Other devices": [
+        ""
+      ],
+      "Password": [
+        ""
+      ],
+      "This workspace": [
+        ""
+      ]
+    },
+    "B6.Preferences.Account.Title": {
+      "Change Email": [
+        ""
+      ],
+      "Clear workspace": [
+        ""
+      ],
+      "Credentials": [
+        ""
+      ],
+      "Delete account": [
+        ""
+      ],
+      "Email": [
+        ""
+      ],
+      "Sign out": [
+        ""
+      ],
+      "Sync": [
+        ""
+      ],
+      "You're not signed in": [
+        ""
+      ]
+    },
+    "B6.Preferences.Appearance.Action": {
+      "Select the font size for plaintext notes": [
+        ""
+      ],
+      "Select the line height for plaintext notes": [
+        ""
+      ],
+      "Sets the font size in plaintext and ${ SuperName } notes": [
+        ""
+      ],
+      "Sets the line height (leading) in plaintext and ${ SuperName } notes": [
+        ""
+      ],
+      "Sets the max editor width for all notes": [
+        ""
+      ]
+    },
+    "B6.Preferences.Appearance.Info": {
+      "Automatically change active theme based on your system settings.": [
+        ""
+      ],
+      "Theme to be used for system dark mode:": [
+        ""
+      ],
+      "Theme to be used for system light mode:": [
+        ""
+      ],
+      "Toggles the font style in plaintext and ${ SuperName } notes": [
+        ""
+      ],
+      "Use opaque style for UI elements instead of translucency": [
+        ""
+      ]
+    },
+    "B6.Preferences.Appearance.Label": {
+      "Default": [
+        ""
+      ],
+      "Extra small": [
+        ""
+      ],
+      "Large": [
+        ""
+      ],
+      "Loose": [
+        ""
+      ],
+      "Medium": [
+        ""
+      ],
+      "None": [
+        ""
+      ],
+      "Normal": [
+        ""
+      ],
+      "Relaxed": [
+        ""
+      ],
+      "Select the automatic dark theme": [
+        ""
+      ],
+      "Select the automatic light theme": [
+        ""
+      ],
+      "Small": [
+        ""
+      ],
+      "Snug": [
+        ""
+      ],
+      "Tight": [
+        ""
+      ]
+    },
+    "B6.Preferences.Appearance.Subtitle": {
+      "Automatic Dark Theme": [
+        ""
+      ],
+      "Automatic Light Theme": [
+        ""
+      ],
+      "Disable translucent UI": [
+        ""
+      ],
+      "Editor width": [
+        ""
+      ],
+      "Font size": [
+        ""
+      ],
+      "Line height": [
+        ""
+      ],
+      "Monospace Font": [
+        ""
+      ],
+      "Use system color scheme": [
+        ""
+      ]
+    },
+    "B6.Preferences.Appearance.Title": {
+      "Editor": [
+        ""
+      ],
+      "Themes": [
+        ""
+      ]
+    },
+    "B6.Preferences.Backups.Action": {
+      "Attempting to decrypt metadata file...": [
+        ""
+      ],
+      "Change Location": [
+        ""
+      ],
+      "Choose": [
+        ""
+      ],
+      "Download backup": [
+        ""
+      ],
+      "Import backup": [
+        ""
+      ],
+      "Open Location": [
+        ""
+      ],
+      "Save": [
+        ""
+      ],
+      "Select email frequency": [
+        ""
+      ],
+      "Select file": [
+        ""
+      ]
+    },
+    "B6.Preferences.Backups.Error": {
+      "Unable to save file to local directory. This may be caused by failure to decrypt, or failure to save the file locally.": [
+        ""
+      ],
+      "Unable to save local backup.": [
+        ""
+      ]
+    },
+    "B6.Preferences.Backups.Info": {
+      "${ decryptedFileNameBold } has been successfully decrypted and saved to your chosen directory.": [
+        ""
+      ],
+      "Automatically save encrypted and decrypted backups of your note and tag data.": [
+        ""
+      ],
+      "Backups are saved automatically throughout the day. You can perform a one-time backup now below.": [
+        ""
+      ],
+      "Daily": [
+        ""
+      ],
+      "Do not edit this file.": [
+        ""
+      ],
+      "Drag and drop this metadata file into the File Backups preferences pane in the ${ AppName } desktop or web application interface.": [
+        ""
+      ],
+      "Files backups are enabled. When you upload a new file on any device and open this application, files will be backed up in encrypted form to:": [
+        ""
+      ],
+      "How often to receive backups.": [
+        ""
+      ],
+      "No email backups": [
+        ""
+      ],
+      "Please drag the metadata file instead of the encrypted data file.": [
+        ""
+      ],
+      "Receive daily encrypted email backups of all your notes directly in your email inbox.": [
+        ""
+      ],
+      "The file and key data below is encrypted with your account password.": [
+        ""
+      ],
+      "To decrypt a backup file, drag and drop the file's respective ${ metadataFileName } file here or select it below.": [
+        ""
+      ],
+      "To enable file backups, use the ${ AppName } desktop application.": [
+        ""
+      ],
+      "To enable plaintext backups, use the ${ AppName } desktop application.": [
+        ""
+      ],
+      "To enable text backups, use the ${ AppName } desktop application.": [
+        ""
+      ],
+      "Weekly": [
+        ""
+      ]
+    },
+    "B6.Preferences.Backups.Label": {
+      "${ AppName } Backup - ${ formattedDate }": [
+        ""
+      ],
+      "${ AppName } Backup - ${ formattedDate }.zip": [
+        ""
+      ],
+      "${ AppName } Backup and Import File": [
+        ""
+      ],
+      "${ AppName } Encrypted Backup and Import File - ${ formattedDate }": [
+        ""
+      ],
+      "${ AppName } Encrypted Backup and Import File - ${ formattedDate }.txt": [
+        ""
+      ],
+      "Automatic text backups": [
+        ""
+      ],
+      "Decrypted": [
+        ""
+      ],
+      "Encrypted": [
+        ""
+      ],
+      "File Backups": [
+        ""
+      ],
+      "Perform Backup": [
+        ""
+      ],
+      "Plaintext Backups": [
+        ""
+      ],
+      "Text Backups": [
+        ""
+      ]
+    },
+    "B6.Preferences.Backups.Status": {
+      "File backups are not enabled. Enable to choose where your files are backed up.": [
+        ""
+      ],
+      "Plaintext backups are enabled and saved to:": [
+        ""
+      ],
+      "Plaintext backups are not enabled. Enable to choose where your data is backed up.": [
+        ""
+      ],
+      "Saving local backup…": [
+        ""
+      ],
+      "Successfully saved backup.": [
+        ""
+      ],
+      "Text backups are enabled and saved to:": [
+        ""
+      ],
+      "Text backups are not enabled. Enable to choose where your data is backed up.": [
+        ""
+      ]
+    },
+    "B6.Preferences.Backups.Subtitle": {
+      "1. Choose related data file": [
+        ""
+      ],
+      "2. Decrypt and save file to your computer": [
+        ""
+      ],
+      "Automatically save backups of all your notes into plaintext, non-encrypted folders.": [
+        ""
+      ],
+      "Automatically save backups of all your notes to this computer into plaintext, non-encrypted folders.": [
+        ""
+      ],
+      "Automatically save encrypted backups of your files.": [
+        ""
+      ],
+      "Automatically save encrypted backups of your uploaded files to this computer.": [
+        ""
+      ],
+      "Automatically save encrypted text backups of all your note and tag data to this computer.": [
+        ""
+      ],
+      "Download a backup of all your text-based data": [
+        ""
+      ],
+      "Frequency": [
+        ""
+      ],
+      "Import a previously saved backup file": [
+        ""
+      ]
+    },
+    "B6.Preferences.Backups.Title": {
+      "Automatic Encrypted Text Backups": [
+        ""
+      ],
+      "Automatic file backups": [
+        ""
+      ],
+      "Automatic plaintext backups": [
+        ""
+      ],
+      "Backup Decryption": [
+        ""
+      ],
+      "Data backups": [
+        ""
+      ],
+      "Email backups": [
+        ""
+      ]
+    },
+    "B6.Preferences.Error": {
+      "Failed to get settings.": [
+        ""
+      ],
+      "Failed to update settings.": [
+        ""
+      ],
+      "Unable to register for ${ ListedName }. Please try again later.": [
+        ""
+      ]
+    },
+    "B6.Preferences.General.Action": {
+      "Cancel": [
+        ""
+      ],
+      "Change icon": [
+        ""
+      ],
+      "Create Smart View": [
+        ""
+      ],
+      "Create smart views to organize your notes according to conditions you define.": [
+        ""
+      ],
+      "Delete": [
+        ""
+      ],
+      "Edit": [
+        ""
+      ],
+      "Learn more": [
+        ""
+      ],
+      "Options": [
+        ""
+      ],
+      "Remove offline key": [
+        ""
+      ],
+      "Remove Offline Key": [
+        ""
+      ],
+      "Save": [
+        ""
+      ],
+      "Select the format for the note title": [
+        ""
+      ],
+      "Submit": [
+        ""
+      ]
+    },
+    "B6.Preferences.General.Confirmation": {
+      "Cancel": [
+        ""
+      ],
+      "Remove offline key?": [
+        ""
+      ]
+    },
+    "B6.Preferences.General.Info": {
+      ". Use [] to escape formatting.": [
+        ""
+      ],
+      "Allows using gestures to navigate": [
+        ""
+      ],
+      "Control whether the animated saving status is shown while editing. Error statuses are always shown regardless of preference.": [
+        ""
+      ],
+      "Default image alignment in ${ SuperName } notes": [
+        ""
+      ],
+      "Invalid JSON. Double check your entry and try again.": [
+        ""
+      ],
+      "Moments lets you capture photos of yourself throughout the day, creating a visual record of your life, one photo at a time. Using your webcam or mobile selfie-cam, Moments takes a photo of you every half hour. All photos are end-to-end encrypted and stored in your files. Enable Moments on a per-device basis to get started.": [
+        ""
+      ],
+      "No experimental features available.": [
+        ""
+      ],
+      "Only applies to web and desktop apps. On mobile, notes don't open automatically at launch.": [
+        ""
+      ],
+      "The default spellcheck value for new notes. Spellcheck can be configured per note from the note context menu. Spellcheck may degrade overall typing performance with long notes.": [
+        ""
+      ],
+      "The first note in the list": [
+        ""
+      ],
+      "When enabled, adding a nested tag to a note will automatically add all associated parent tags.": [
+        ""
+      ],
+      "When enabled, the ${ SuperName } toolbar will always be shown at the top of the note. It can be temporarily toggled using Cmd/Ctrl+Shift+K. When disabled, the ${ SuperName } toolbar will only be shown as a floating toolbar when text is selected.": [
+        ""
+      ],
+      "Whether a confirmation dialog should be shown before closing the app.": [
+        ""
+      ],
+      "Your offline subscription code has been successfully activated.": [
+        ""
+      ],
+      "Your offline subscription code has been successfully removed.": [
+        ""
+      ]
+    },
+    "B6.Preferences.General.Label": {
+      "Capture Present Moment": [
+        ""
+      ],
+      "Center align": [
+        ""
+      ],
+      "Icon:": [
+        ""
+      ],
+      "Labs": [
+        ""
+      ],
+      "Left align": [
+        ""
+      ],
+      "Offline activation": [
+        ""
+      ],
+      "Offline Subscription": [
+        ""
+      ],
+      "Offline Subscription Code": [
+        ""
+      ],
+      "Pane switch gestures": [
+        ""
+      ],
+      "Predicate:": [
+        ""
+      ],
+      "Preview:": [
+        ""
+      ],
+      "Right align": [
+        ""
+      ],
+      "Select the default note type": [
+        ""
+      ],
+      "The last viewed note": [
+        ""
+      ],
+      "Title:": [
+        ""
+      ]
+    },
+    "B6.Preferences.General.Labs.Localization.Description": {
+      "Use the app in your preferred language. Your browser language is used when no preference is set.": [
+        ""
+      ]
+    },
+    "B6.Preferences.General.Labs.Localization.Name": {
+      "Localization": [
+        ""
+      ]
+    },
+    "B6.Preferences.General.Language.Action": {
+      "Select the app language": [
+        ""
+      ]
+    },
+    "B6.Preferences.General.Language.Error": {
+      "Could not load the selected language.": [
+        ""
+      ],
+      "Failed to load language options. Please reload the app and try again.": [
+        ""
+      ]
+    },
+    "B6.Preferences.General.Language.Info": {
+      "Language switched to ${ languageName }": [
+        ""
+      ],
+      "Use the app in your preferred language. Your browser language is used when no preference is set.": [
+        ""
+      ],
+      "Use the app in your preferred language. Your OS language is used when no preference is set.": [
+        ""
+      ]
+    },
+    "B6.Preferences.General.Language.Spotlight.ActionDismiss": {
+      "Not now": [
+        ""
+      ]
+    },
+    "B6.Preferences.General.Language.Spotlight.ActionOpen": {
+      "Open language preferences": [
+        "Malfermi lingvajn preferojn"
+      ]
+    },
+    "B6.Preferences.General.Language.Spotlight.Info": {
+      "You can now use the app in your preferred language. Turn on this Labs feature in Preferences → General → Language. Your browser language is used when no preference is set.": [
+        "Vi nun povas uzi la apon en via preferata lingvo. Ŝaltu tiun ĉi Labs-funkcion en Preferoj → Ĝeneralaj → Lingvo. La lingvo de via retumilo estas uzata kiam estas neniu agordita prefero."
+      ],
+      "You can now use the app in your preferred language. Turn on this Labs feature in Preferences → General → Language. Your OS language is used when no preference is set.": [
+        "Vi nun povas uzi la apon en via preferata lingvo. Ŝaltu tiun ĉi Labs-funkcion en Preferoj → Ĝeneralaj → Lingvo. La lingvo de via sistemo estas uzata kiam estas neniu agordita prefero."
+      ]
+    },
+    "B6.Preferences.General.Language.Subtitle": {
+      "App language": [
+        "Lingvo de la apo"
+      ]
+    },
+    "B6.Preferences.General.Language.Title": {
+      "Language Preferences": [
+        "Lingvaj preferoj"
+      ]
+    },
+    "B6.Preferences.General.Placeholder": {
+      "e.g. ${ NOTE_TITLE_FORMAT_PATTERN_EXAMPLE }": [
+        ""
+      ],
+      "Select tag to save Moments to...": [
+        ""
+      ]
+    },
+    "B6.Preferences.General.Subtitle": {
+      "Activate": [
+        ""
+      ],
+      "Add all parent tags when adding a nested tag to a note": [
+        ""
+      ],
+      "Always ask before closing app (Android)": [
+        ""
+      ],
+      "Default image alignment in ${ SuperName } notes": [
+        ""
+      ],
+      "Note Type": [
+        ""
+      ],
+      "Show note saving status while editing": [
+        ""
+      ],
+      "Spellcheck": [
+        ""
+      ],
+      "Title Format": [
+        ""
+      ],
+      "Use always-visible toolbar in ${ SuperName } notes": [
+        ""
+      ],
+      "Your personal photo journal": [
+        ""
+      ]
+    },
+    "B6.Preferences.General.Title": {
+      "Choose icon": [
+        ""
+      ],
+      "Defaults": [
+        ""
+      ],
+      "Edit Smart View \"${ viewTitle }\"": [
+        ""
+      ],
+      "Labs": [
+        ""
+      ],
+      "Moments": [
+        ""
+      ],
+      "New Note Defaults": [
+        ""
+      ],
+      "Smart Views": [
+        ""
+      ],
+      "Tools": [
+        ""
+      ],
+      "Upgrade for smart views": [
+        ""
+      ],
+      "When opening the app, show...": [
+        ""
+      ]
+    },
+    "B6.Preferences.HomeServer.Action": {
+      "Activate Premium Features": [
+        ""
+      ],
+      "Apply & Restart": [
+        ""
+      ],
+      "Change Location": [
+        ""
+      ],
+      "Close": [
+        ""
+      ],
+      "MySQL website.": [
+        ""
+      ],
+      "Open Location": [
+        ""
+      ]
+    },
+    "B6.Preferences.HomeServer.Error": {
+      "${ locationError }. Restoring to initial location in a moment...": [
+        ""
+      ],
+      "Please start your home server before activating offline features.": [
+        ""
+      ]
+    },
+    "B6.Preferences.HomeServer.Info": {
+      "Accessible on local network at": [
+        ""
+      ],
+      "Activate the Tailscale VPN on your mobile device.": [
+        ""
+      ],
+      "Change your server's data location by selecting \"Change Location\" in the Home Server section above.": [
+        ""
+      ],
+      "Changing the port will require you to sign out of all existing sessions.": [
+        ""
+      ],
+      "Download Tailscale on your mobile device and sign into your Tailscale account.": [
+        ""
+      ],
+      "Enter your purchased offline subscription code to activate all the features offered by your home server, likes files support and ${ SuperName } notes.": [
+        ""
+      ],
+      "For automatic backups, you can place your server's data inside of a synced cloud folder, like Dropbox, Tresorit, or iCloud Drive.": [
+        ""
+      ],
+      "Home server is enabled. All data is stored at:": [
+        ""
+      ],
+      "In order to connect to a MySQL database, ensure that your system has MySQL installed. For detailed instructions, visit the": [
+        ""
+      ],
+      "Open ${ AppName } on your mobile device and sign into your home server by specifying the sync server URL during sign in. The URL will be the Tailscale-based IP address of this computer, followed by the port number of your home server. For example, if your computer Tailscale IP address is 100.112.45.106 and your home server is running on port 3127, your sync server URL will be http://100.112.45.106:3127.": [
+        ""
+      ],
+      "Restart your home server.": [
+        ""
+      ],
+      "Select a cloud drive to store your server's data in.": [
+        ""
+      ],
+      "You are not currently signed into your home server. To use your home server, sign in or register using ${ url }": [
+        ""
+      ],
+      "You are not currently signed into your home server. To use your home server, sign out of ${ email }, then sign in or register using ${ url }.": [
+        ""
+      ],
+      "Your ${ AppName } data is always end-to-end encrypted on disk, so your cloud provider will not be able to read your notes or files.": [
+        ""
+      ],
+      "Your home server is offline.": [
+        ""
+      ]
+    },
+    "B6.Preferences.HomeServer.Label": {
+      "Debug": [
+        ""
+      ],
+      "Error": [
+        ""
+      ],
+      "Home Server": [
+        ""
+      ],
+      "Info": [
+        ""
+      ],
+      "Labs": [
+        ""
+      ],
+      "Log level": [
+        ""
+      ],
+      "MySQL": [
+        ""
+      ],
+      "Register on ${ tailscaleLink } for free.": [
+        ""
+      ],
+      "SQLite": [
+        ""
+      ],
+      "Warning": [
+        ""
+      ]
+    },
+    "B6.Preferences.HomeServer.Placeholder": {
+      "Auth JWT Secret": [
+        ""
+      ],
+      "Encryption Server Key": [
+        ""
+      ],
+      "host": [
+        ""
+      ],
+      "JWT Secret": [
+        ""
+      ],
+      "name": [
+        ""
+      ],
+      "password": [
+        ""
+      ],
+      "port": [
+        ""
+      ],
+      "Port": [
+        ""
+      ],
+      "Pseudo Params Key": [
+        ""
+      ],
+      "username": [
+        ""
+      ],
+      "Valet Token Secret": [
+        ""
+      ]
+    },
+    "B6.Preferences.HomeServer.Status": {
+      "Applying changes and restarting...": [
+        ""
+      ],
+      "Download Tailscale on this computer and complete the Tailscale setup wizard until you are presented with the IP address of your computer. It should start with something like 100.xxx...": [
+        ""
+      ],
+      "Not Set": [
+        ""
+      ],
+      "Offline": [
+        ""
+      ],
+      "Online": [
+        ""
+      ],
+      "Shutting down...": [
+        ""
+      ],
+      "Starting...": [
+        ""
+      ],
+      "You are currently signed into your home server under ${ email }": [
+        ""
+      ]
+    },
+    "B6.Preferences.HomeServer.Subtitle": {
+      "Accessing your home server while on the go is easy and secure with Tailscale.": [
+        ""
+      ],
+      "Auth JWT Secret": [
+        ""
+      ],
+      "Database Host": [
+        ""
+      ],
+      "Database Name": [
+        ""
+      ],
+      "Database Password": [
+        ""
+      ],
+      "Database Port": [
+        ""
+      ],
+      "Database Username": [
+        ""
+      ],
+      "Encryption Server Key": [
+        ""
+      ],
+      "JWT Secret": [
+        ""
+      ],
+      "Log Level": [
+        ""
+      ],
+      "Port": [
+        ""
+      ],
+      "Pseudo Params Key": [
+        ""
+      ],
+      "Sync your data on a private cloud running on your home computer.": [
+        ""
+      ],
+      "Valet Token Secret": [
+        ""
+      ]
+    },
+    "B6.Preferences.HomeServer.Title": {
+      "Activate Premium Features": [
+        ""
+      ],
+      "Advanced settings": [
+        ""
+      ],
+      "Backing up your data": [
+        ""
+      ],
+      "Database": [
+        ""
+      ],
+      "Home Server": [
+        ""
+      ],
+      "Logs": [
+        ""
+      ],
+      "Remote access": [
+        ""
+      ]
+    },
+    "B6.Preferences.Listed.Action": {
+      "Create new author": [
+        ""
+      ],
+      "Later": [
+        ""
+      ],
+      "Learn more": [
+        ""
+      ],
+      "Open Settings": [
+        ""
+      ]
+    },
+    "B6.Preferences.Listed.Info": {
+      "${ ListedName } is a free blogging platform that allows you to create a public journal published directly from your notes.": [
+        ""
+      ],
+      "${ ListedName } will permanently shut down on December 31, 2026.": [
+        ""
+      ],
+      "Note: The ${ ListedName } platform will permanently shut down December 31, 2026. Your data published on ${ ListedName } will still be available in your personal ${ AppName } account.": [
+        ""
+      ],
+      "To get started, sign in or register for a ${ AppName } account.": [
+        ""
+      ],
+      "Your new ${ ListedName } blog has been successfully created! You can publish a new post to your blog from ${ AppName } via the <i>Actions</i> menu in the editor pane. Open your blog settings to begin setting it up.": [
+        ""
+      ]
+    },
+    "B6.Preferences.Listed.Status": {
+      "Creating account...": [
+        ""
+      ]
+    },
+    "B6.Preferences.Listed.Title": {
+      "Your blog on ${ ListedName }": [
+        ""
+      ],
+      "Your blogs on ${ ListedName }": [
+        ""
+      ]
+    },
+    "B6.Preferences.Other.Action": {
+      "Back": [
+        ""
+      ],
+      "Backups": [
+        ""
+      ],
+      "Cancel": [
+        ""
+      ],
+      "Close preferences": [
+        ""
+      ],
+      "Confirm": [
+        ""
+      ],
+      "Create a free ${ ListedName } author account to get started.": [
+        ""
+      ],
+      "Download URL": [
+        ""
+      ],
+      "Install": [
+        ""
+      ],
+      "Open Blog": [
+        ""
+      ],
+      "Open Downloads": [
+        ""
+      ],
+      "Open preferences": [
+        ""
+      ],
+      "Settings": [
+        ""
+      ],
+      "Uninstall": [
+        ""
+      ]
+    },
+    "B6.Preferences.Other.Error": {
+      "Failed to install plugin": [
+        ""
+      ],
+      "Plugins may not be actively maintained. ${ AppName } cannot attest to the quality or user experience of these plugins, and is not responsible for any data loss that may arise from their use.": [
+        ""
+      ]
+    },
+    "B6.Preferences.Other.Info": {
+      "Loading...": [
+        ""
+      ],
+      "No plugins installed.": [
+        ""
+      ],
+      "Your preferences for ${ AppName }": [
+        ""
+      ]
+    },
+    "B6.Preferences.Other.Label": {
+      "Accessibility": [
+        ""
+      ],
+      "Account": [
+        ""
+      ],
+      "Appearance": [
+        ""
+      ],
+      "Description": [
+        ""
+      ],
+      "Enter Plugin URL": [
+        ""
+      ],
+      "Extension Type": [
+        ""
+      ],
+      "General": [
+        ""
+      ],
+      "Get a free month": [
+        ""
+      ],
+      "Help & feedback": [
+        ""
+      ],
+      "Hosted URL": [
+        ""
+      ],
+      "Latest Version": [
+        ""
+      ],
+      "Name": [
+        ""
+      ],
+      "New": [
+        ""
+      ],
+      "Plugins": [
+        ""
+      ],
+      "Preferences Menu": [
+        ""
+      ],
+      "Rename": [
+        ""
+      ],
+      "Security": [
+        ""
+      ],
+      "Shortcuts": [
+        ""
+      ],
+      "Vaults": [
+        ""
+      ],
+      "Version": [
+        ""
+      ],
+      "What's New": [
+        ""
+      ],
+      "Your Version": [
+        ""
+      ]
+    },
+    "B6.Preferences.Other.Subtitle": {
+      "Bug Fixes": [
+        ""
+      ],
+      "Features": [
+        ""
+      ],
+      "Get Started": [
+        ""
+      ],
+      "What is ${ ListedName }?": [
+        ""
+      ]
+    },
+    "B6.Preferences.Other.Title": {
+      "About ${ ListedName }": [
+        ""
+      ],
+      "Browse Plugins": [
+        ""
+      ],
+      "Confirm Extension": [
+        ""
+      ],
+      "Install Custom Plugin": [
+        ""
+      ],
+      "Manage Plugins": [
+        ""
+      ],
+      "Preferences": [
+        ""
+      ]
+    },
+    "B6.Preferences.Plugins.Confirmation": {
+      "Are you sure you want to uninstall this plugin?": [
+        ""
+      ],
+      "Uninstall Plugin?": [
+        ""
+      ]
+    },
+    "B6.Preferences.Plugins.Info": {
+      "${ pluginName } has been successfully installed.": [
+        ""
+      ],
+      "Plugins run in a secure sandbox and can only access data you allow it. Note types allow specialized editing experiences, but in most cases, the built-in ${ SuperName } note type can encapsulate any functionality found in plugins.": [
+        ""
+      ]
+    },
+    "B6.Preferences.Plugins.Label": {
+      "by": [
+        ""
+      ],
+      "Uninstall": [
+        ""
+      ]
+    },
+    "B6.Preferences.Security.Action": {
+      "Add": [
+        ""
+      ],
+      "Add Device": [
+        ""
+      ],
+      "Add passcode": [
+        ""
+      ],
+      "add this secret key": [
+        ""
+      ],
+      "Attempt decryption": [
+        ""
+      ],
+      "Back": [
+        ""
+      ],
+      "Cancel": [
+        ""
+      ],
+      "Change Passcode": [
+        ""
+      ],
+      "Delete": [
+        ""
+      ],
+      "Delete all": [
+        ""
+      ],
+      "Disable Biometrics Lock": [
+        ""
+      ],
+      "Disable Multitasking Privacy": [
+        ""
+      ],
+      "Disable Multitasking/Screenshot Privacy": [
+        ""
+      ],
+      "Enable Biometrics Lock": [
+        ""
+      ],
+      "Enable Multitasking Privacy": [
+        ""
+      ],
+      "Enable Multitasking/Screenshot Privacy": [
+        ""
+      ],
+      "End Unprotected Access": [
+        ""
+      ],
+      "Export": [
+        ""
+      ],
+      "Export all": [
+        ""
+      ],
+      "Finish": [
+        ""
+      ],
+      "Learn more": [
+        ""
+      ],
+      "Next": [
+        ""
+      ],
+      "Remove Passcode": [
+        ""
+      ],
+      "Set Passcode": [
+        ""
+      ]
+    },
+    "B6.Preferences.Security.Confirmation": {
+      "Are you sure you want to permanently delete ${ count } item(s)?": [
+        ""
+      ],
+      "Delete": [
+        ""
+      ]
+    },
+    "B6.Preferences.Security.Error": {
+      "${ erroredItems.length } items are errored and could not be decrypted.": [
+        ""
+      ],
+      "Could not prepare security key registration": [
+        ""
+      ],
+      "Device name is required": [
+        ""
+      ],
+      "User not found": [
+        ""
+      ]
+    },
+    "B6.Preferences.Security.Info": {
+      "${ contentTypeDisplay } created on ${ createdAtString }": [
+        ""
+      ],
+      "Actions like viewing or searching protected notes, exporting decrypted backups, or revoking an active session require additional authentication such as entering your account password or application passcode.": [
+        ""
+      ],
+      "Add a passcode to lock the application and encrypt on-device key storage.": [
+        ""
+      ],
+      "An extra layer of security when logging in to your account.": [
+        ""
+      ],
+      "Authenticate with a hardware security key such as YubiKey.": [
+        ""
+      ],
+      "Incorrect authentication code, please try again.": [
+        ""
+      ],
+      "Incorrect secret key, please try again.": [
+        ""
+      ],
+      "Item ID: ${ itemUuid }": [
+        ""
+      ],
+      "Item of type ${ item.content_type }": [
+        ""
+      ],
+      "Last Modified: ${ updatedAtString }": [
+        ""
+      ],
+      "Passcode lock is enabled.": [
+        ""
+      ],
+      "Please visit the web app in order to add a hardware security key.": [
+        ""
+      ],
+      "Save your secret key ${ safeStorageLink }:": [
+        ""
+      ],
+      "Sign in or register for an account to configure 2FA.": [
+        ""
+      ],
+      "Sign in or register for an account to configure hardware security keys.": [
+        ""
+      ],
+      "Some apps, like Google Authenticator, do not back up and restore your secret keys if you lose your device or get a new one.": [
+        ""
+      ],
+      "somewhere safe": [
+        ""
+      ],
+      "The autolock timer begins when the window or tab loses focus.": [
+        ""
+      ],
+      "Two-factor authentication has been successfully enabled for your account.": [
+        ""
+      ],
+      "User agent logging allows you to identify the devices or browsers signed into your account. For increased privacy, you can disable this feature, which will remove all saved user agent values from our server, and disable future logging of this value.": [
+        ""
+      ],
+      "You can use this key to generate codes if you lose access to your authenticator app.": [
+        ""
+      ],
+      "You must enable two-factor authentication before adding a hardware security key.": [
+        ""
+      ]
+    },
+    "B6.Preferences.Security.Label": {
+      "${ archivedCount } archived note": [
+        "",
+        ""
+      ],
+      "${ deletedCount } trashed note": [
+        "",
+        ""
+      ],
+      "${ filesTotal } file": [
+        "",
+        ""
+      ],
+      "${ notesCount } note": [
+        "",
+        ""
+      ],
+      "${ tagsCount } tag": [
+        "",
+        ""
+      ],
+      "authentication code": [
+        ""
+      ],
+      "authenticator app": [
+        ""
+      ],
+      "Device Name": [
+        ""
+      ],
+      "Enter your ${ secretKeyBold }:": [
+        ""
+      ],
+      "Open your": [
+        ""
+      ],
+      "or": [
+        ""
+      ],
+      "Require Biometrics": [
+        ""
+      ],
+      "Require Passcode": [
+        ""
+      ],
+      "Scan this QR code": [
+        ""
+      ],
+      "secret key": [
+        ""
+      ],
+      "Verify the ${ authenticationCodeBold } generated by your authenticator app:": [
+        ""
+      ]
+    },
+    "B6.Preferences.Security.Placeholder": {
+      "Confirm Passcode": [
+        ""
+      ],
+      "Passcode": [
+        ""
+      ]
+    },
+    "B6.Preferences.Security.Status": {
+      "Protections are enabled.": [
+        ""
+      ],
+      "Unprotected access expires at ${ protectionsDisabledUntil }.": [
+        ""
+      ]
+    },
+    "B6.Preferences.Security.Subtitle": {
+      "Devices": [
+        ""
+      ],
+      "Session user agent logging": [
+        ""
+      ]
+    },
+    "B6.Preferences.Security.Title": {
+      "Add Security Key": [
+        ""
+      ],
+      "Autolock": [
+        ""
+      ],
+      "Biometrics Lock": [
+        ""
+      ],
+      "Copy to clipboard": [
+        ""
+      ],
+      "Download": [
+        ""
+      ],
+      "Encryption": [
+        ""
+      ],
+      "Error decrypting items": [
+        ""
+      ],
+      "Hardware security key authentication": [
+        ""
+      ],
+      "Hardware security key authentication not available": [
+        ""
+      ],
+      "Multitasking Privacy": [
+        ""
+      ],
+      "Multitasking/Screenshot Privacy": [
+        ""
+      ],
+      "Passcode Autolock": [
+        ""
+      ],
+      "Passcode lock": [
+        ""
+      ],
+      "Privacy": [
+        ""
+      ],
+      "Protections": [
+        ""
+      ],
+      "Step 1 of 3 - Scan QR code": [
+        ""
+      ],
+      "Step 2 of 3 - Save secret key": [
+        ""
+      ],
+      "Step 3 of 3 - Verification": [
+        ""
+      ],
+      "Successfully Enabled": [
+        ""
+      ],
+      "Two-factor authentication": [
+        ""
+      ],
+      "Two-factor authentication not available": [
+        ""
+      ]
+    },
+    "B6.Preferences.Security.Warning": {
+      "Adding a passcode is not supported in temporary sessions. Please sign out, then sign back in with the \"Stay signed in\" option checked.": [
+        ""
+      ]
+    },
+    "B6.Preferences.Subscription.Confirmation": {
+      "All uploaded files of this user will be removed. This action cannot be undone.": [
+        ""
+      ],
+      "Are you sure you want to cancel this invitation?": [
+        ""
+      ],
+      "Cancel Invitation": [
+        ""
+      ]
+    },
+    "B6.Preferences.Subscription.Error": {
+      "An error occurred while sending the invite. Please try again or contact support if the issue persists.": [
+        ""
+      ],
+      "Cancelation already in progress.": [
+        ""
+      ],
+      "Cannot close window until pending tasks are complete.": [
+        ""
+      ],
+      "Could not cancel invitation. Please try again or contact support if the issue persists.": [
+        ""
+      ],
+      "The email you entered has an invalid format. Please review your input and try again.": [
+        ""
+      ],
+      "There was an error when attempting to redirect you to the subscription page.": [
+        ""
+      ]
+    },
+    "B6.Preferences.Subscription.Info": {
+      "Active Invites": [
+        ""
+      ],
+      "If an account is found with that email, they will receive an email with your invitation.": [
+        ""
+      ],
+      "Invitee Email": [
+        ""
+      ],
+      "Make your first subscription invite below.": [
+        ""
+      ],
+      "Note:": [
+        ""
+      ],
+      "Redirecting you to the subscription page...": [
+        ""
+      ],
+      "Subscription": [
+        ""
+      ],
+      "Subscription sharing": [
+        ""
+      ],
+      "Subscription sharing is available only on the ${ ProfessionalPlanName } plan. Please upgrade in order to share your subscription.": [
+        ""
+      ],
+      "The invitee must have an existing account with ${ AppName }. If they do not have an account yet, instruct them to make an account first.": [
+        ""
+      ],
+      "This subscription has been shared with you and can only be managed by the owner.": [
+        ""
+      ],
+      "You don't have a ${ AppName } subscription yet.": [
+        ""
+      ],
+      "You've used ${ usedInvitationsCount } out of ${ allowedInvitationsCount } subscription invite.": [
+        "",
+        ""
+      ],
+      "Your ${ appNameBold }${ subscriptionTierBold } subscription expired on ${ expirationDateBold }. You may resubscribe below if you wish.": [
+        ""
+      ],
+      "Your ${ appNameBold }${ subscriptionTierBold } subscription has been canceled and expired on ${ expirationDateBold }. You may resubscribe below if you wish.": [
+        ""
+      ],
+      "Your ${ appNameBold }${ subscriptionTierBold } subscription has been canceled but will remain valid until ${ expirationDateBold }. You may resubscribe below if you wish.": [
+        ""
+      ],
+      "Your ${ appNameBold }${ subscriptionTierBold } subscription will be renewed on ${ expirationDateBold }.": [
+        ""
+      ]
+    },
+    "B6.Preferences.Subscription.Label": {
+      "Cancel": [
+        ""
+      ],
+      "Invite": [
+        ""
+      ],
+      "Learn More": [
+        ""
+      ],
+      "Manage subscription": [
+        ""
+      ],
+      "Subscribe": [
+        ""
+      ]
+    },
+    "B6.Preferences.Subscription.Status": {
+      "Invite processed successfully.": [
+        ""
+      ]
+    },
+    "B6.Preferences.Subscription.Title": {
+      "Share Your Subscription": [
+        ""
+      ]
+    },
+    "B6.Preferences.Vaults.Action": {
+      "Accept Invite": [
+        ""
+      ],
+      "Add Contact": [
+        ""
+      ],
+      "Add New Contact": [
+        ""
+      ],
+      "Add Trusted Contact": [
+        ""
+      ],
+      "Cancel": [
+        ""
+      ],
+      "Cancel Invite": [
+        ""
+      ],
+      "Choose icon": [
+        ""
+      ],
+      "Copy ID": [
+        ""
+      ],
+      "Create Shared Vault": [
+        ""
+      ],
+      "Create Vault": [
+        ""
+      ],
+      "Delete": [
+        ""
+      ],
+      "Delete contact": [
+        ""
+      ],
+      "Designate survivor": [
+        ""
+      ],
+      "Edit": [
+        ""
+      ],
+      "Edit contact": [
+        ""
+      ],
+      "Enable Collaboration": [
+        ""
+      ],
+      "Enable Vault Sharing": [
+        ""
+      ],
+      "Invite Selected Contacts": [
+        ""
+      ],
+      "Remove From Vault": [
+        ""
+      ],
+      "Save Contact": [
+        ""
+      ],
+      "Save Vault": [
+        ""
+      ],
+      "Update Account": [
+        ""
+      ]
+    },
+    "B6.Preferences.Vaults.Confirmation": {
+      "All items and files in this vault will be removed from your account.": [
+        ""
+      ],
+      "Are you sure you want to delete this contact?": [
+        ""
+      ],
+      "Are you sure you want to delete this vault?": [
+        ""
+      ],
+      "Are you sure you want to leave this vault?": [
+        ""
+      ],
+      "Deleting a vault will permanently delete all its items and files.": [
+        ""
+      ]
+    },
+    "B6.Preferences.Vaults.Error": {
+      "Failed to copy to clipboard": [
+        ""
+      ],
+      "One or more subtags are in other vaults. Please remove those subtags from the vaults or move them to this vault first.": [
+        ""
+      ],
+      "This item is linked to other items that are not in the same vault. Please move those items to this vault first.": [
+        ""
+      ],
+      "Unable to create contact. Please try again.": [
+        ""
+      ],
+      "Unable to delete vault. Please try again.": [
+        ""
+      ],
+      "Unable to leave vault. Please try again.": [
+        ""
+      ]
+    },
+    "B6.Preferences.Vaults.Info": {
+      "Ask your contact for their ${ AppName } CollaborationID via secure email or chat. Then, enter it here to add them as a contact.": [
+        ""
+      ],
+      "Choose your own key for your vault. This is an advanced option and is not recommended for most users.": [
+        ""
+      ],
+      "No contacts available to invite.": [
+        ""
+      ],
+      "Please upgrade in order to increase your vault limit.": [
+        ""
+      ],
+      "The sender of this invite is not trusted. To accept this invite, first add the sender as a trusted contact.": [
+        ""
+      ],
+      "The vault name and description are end-to-end encrypted.": [
+        ""
+      ],
+      "Vault is locked.": [
+        ""
+      ],
+      "Vaults that have no designated survivor will be deleted when the owner account is deleted. In order to ensure that no data is lost, please designate a survivor who will be transferred ownership of the vault.": [
+        ""
+      ],
+      "Your vault key will be encrypted and saved locally on this device. You will need to manually enter your vault key on your other devices.": [
+        ""
+      ],
+      "Your vault key will be encrypted and synced to your account and automatically available on your other devices.": [
+        ""
+      ],
+      "Your vault key will be randomly generated and synced to your account.": [
+        ""
+      ],
+      "Your vault key will only be stored in memory and will be forgotten when you close the app. You will need to manually enter your vault key on your other devices.": [
+        ""
+      ]
+    },
+    "B6.Preferences.Vaults.Label": {
+      "Advanced options": [
+        ""
+      ],
+      "CollaborationID": [
+        ""
+      ],
+      "Contact Name": [
+        ""
+      ],
+      "Custom (Advanced)": [
+        ""
+      ],
+      "Designated survivor": [
+        ""
+      ],
+      "Ephemeral": [
+        ""
+      ],
+      "File storage used:": [
+        ""
+      ],
+      "Invite Contacts": [
+        ""
+      ],
+      "Leave Vault": [
+        ""
+      ],
+      "Local": [
+        ""
+      ],
+      "No designated survivor": [
+        ""
+      ],
+      "Pending Invites": [
+        ""
+      ],
+      "Permission:": [
+        ""
+      ],
+      "Randomized (Recommended)": [
+        ""
+      ],
+      "Sender CollaborationID:": [
+        ""
+      ],
+      "Synced (Recommended)": [
+        ""
+      ],
+      "Trusted": [
+        ""
+      ],
+      "Trusted Sender:": [
+        ""
+      ],
+      "Unnamed contact": [
+        ""
+      ],
+      "Untrusted": [
+        ""
+      ],
+      "Vault Description:": [
+        ""
+      ],
+      "Vault ID:": [
+        ""
+      ],
+      "Vault Info": [
+        ""
+      ],
+      "Vault Members": [
+        ""
+      ],
+      "Vault Name:": [
+        ""
+      ]
+    },
+    "B6.Preferences.Vaults.Placeholder": {
+      "Choose a password": [
+        ""
+      ],
+      "Vault description": [
+        ""
+      ],
+      "Vault Name": [
+        ""
+      ]
+    },
+    "B6.Preferences.Vaults.Status": {
+      "Copied to clipboard": [
+        ""
+      ],
+      "Loading collaboration info...": [
+        ""
+      ]
+    },
+    "B6.Preferences.Vaults.Subtitle": {
+      "In order to use Vaults, you must update your account to use the latest data encryption version.": [
+        ""
+      ],
+      "Share your CollaborationID with collaborators to join their vaults.": [
+        ""
+      ]
+    },
+    "B6.Preferences.Vaults.Title": {
+      "Account update required": [
+        ""
+      ],
+      "Add New Contact": [
+        ""
+      ],
+      "Cannot move item to vault": [
+        ""
+      ],
+      "Choose icon": [
+        ""
+      ],
+      "CollaborationID": [
+        ""
+      ],
+      "Contacts": [
+        ""
+      ],
+      "Create New Vault": [
+        ""
+      ],
+      "Designate survivor": [
+        ""
+      ],
+      "Edit Contact": [
+        ""
+      ],
+      "Edit Vault": [
+        ""
+      ],
+      "Incoming Invites": [
+        ""
+      ],
+      "Vault Key Storage Mode": [
+        ""
+      ],
+      "Vault Key Type": [
+        ""
+      ],
+      "Vaults": [
+        ""
+      ]
+    },
+    "B7.FilesSubscriptionHelp.Files.Action": {
+      "Cancel multiple selection": [
+        ""
+      ],
+      "Configure file backups": [
+        ""
+      ],
+      "Delete permanently": [
+        ""
+      ],
+      "Download": [
+        ""
+      ],
+      "Download as archive": [
+        ""
+      ],
+      "Hide file info": [
+        ""
+      ],
+      "Hide links section": [
+        ""
+      ],
+      "Open account menu": [
+        ""
+      ],
+      "Open file preview": [
+        ""
+      ],
+      "Show file info": [
+        ""
+      ],
+      "Show links section": [
+        ""
+      ],
+      "Upload files": [
+        ""
+      ]
+    },
+    "B7.FilesSubscriptionHelp.Files.Confirmation": {
+      "Delete Anyway": [
+        ""
+      ],
+      "This file could not be deleted from the server, possibly because you are attempting to delete a file item that was imported from another account. Would you like to remove this file item from your account anyway? If you're sure the file is yours and still exists on the server, do not choose this option, and instead try to delete it again.": [
+        ""
+      ],
+      "Unable to Delete": [
+        ""
+      ]
+    },
+    "B7.FilesSubscriptionHelp.Files.Error": {
+      "Could not attach file because selected note was deleted": [
+        ""
+      ],
+      "Could not close upload session": [
+        ""
+      ],
+      "Could not create valet token": [
+        ""
+      ],
+      "Could not move file": [
+        ""
+      ],
+      "Could not start upload session": [
+        ""
+      ],
+      "Encrypted file storage requires an active subscription. Upgrade your plan to download and upload files.": [
+        ""
+      ],
+      "Encrypted files are unavailable because your subscription has expired. Renew your subscription to download and upload files again.": [
+        ""
+      ],
+      "Failed to close an upload session.": [
+        ""
+      ],
+      "Failed to create file token.": [
+        ""
+      ],
+      "Failed to delete file.": [
+        ""
+      ],
+      "Failed to download file chunk.": [
+        ""
+      ],
+      "Failed to download files as archive": [
+        ""
+      ],
+      "Failed to push file bytes to server": [
+        ""
+      ],
+      "Failed to start an upload session.": [
+        ""
+      ],
+      "Failed to upload file chunk.": [
+        ""
+      ],
+      "File is not in a shared vault": [
+        ""
+      ],
+      "Files cannot be uploaded because your subscription has expired. Renew your subscription to use encrypted file storage again.": [
+        ""
+      ],
+      "Files cannot be uploaded without an active subscription. Upgrade your plan to use encrypted file storage.": [
+        ""
+      ],
+      "Please use ${ FileSafeName } or the ${ BoldName } Editor to attach images and files. Learn more at ${ FileSafeHelpUrl }.": [
+        ""
+      ],
+      "There was an error loading the file. Try again, or download the file and open it using another application.": [
+        ""
+      ],
+      "There was an error while downloading the file": [
+        ""
+      ],
+      "There was an error while uploading the file": [
+        ""
+      ],
+      "This file cannot be downloaded because your subscription has expired. Renew your subscription to access your files again.": [
+        ""
+      ],
+      "This file cannot be downloaded without an active subscription. Upgrade your plan to access encrypted files.": [
+        ""
+      ],
+      "This file exceeds the limits supported in this browser. To upload files greater than ${ maxFileSizeInMegabytes }MB, please use the desktop application or the Chrome browser.": [
+        ""
+      ]
+    },
+    "B7.FilesSubscriptionHelp.Files.Info": {
+      "${ count } selected files": [
+        ""
+      ],
+      "Actions will be performed on all selected files.": [
+        ""
+      ],
+      "Add a passcode or create an account to require authentication to view this file.": [
+        ""
+      ],
+      "Attach to note": [
+        ""
+      ],
+      "Authenticate": [
+        ""
+      ],
+      "Authenticate to view this file.": [
+        ""
+      ],
+      "Backed up on ${ backedUpOn }": [
+        ""
+      ],
+      "Created:": [
+        ""
+      ],
+      "Decrease size": [
+        ""
+      ],
+      "Decrypted Size:": [
+        ""
+      ],
+      "Deleted file \"${ fileName }\"": [
+        ""
+      ],
+      "Deleting file \"${ fileName }\"...": [
+        ""
+      ],
+      "Detach from note": [
+        ""
+      ],
+      "Downloading \"${ truncatedFileName }\"": [
+        ""
+      ],
+      "Downloading ${ fileCount } files as archive": [
+        ""
+      ],
+      "Downloading file \"${ fileName }\"": [
+        ""
+      ],
+      "Downloading file \"${ fileName }\" (0%)": [
+        ""
+      ],
+      "Drop your files to upload and link them to the current file": [
+        ""
+      ],
+      "Drop your files to upload them": [
+        ""
+      ],
+      "Encrypted Size:": [
+        ""
+      ],
+      "File context menu": [
+        ""
+      ],
+      "File ID:": [
+        ""
+      ],
+      "File information": [
+        ""
+      ],
+      "File not backed up locally": [
+        ""
+      ],
+      "File options panel": [
+        ""
+      ],
+      "Files attached to your notes appear here. You can also upload files directly from this page.": [
+        ""
+      ],
+      "Increase size": [
+        ""
+      ],
+      "Last Modified:": [
+        ""
+      ],
+      "Loading...": [
+        ""
+      ],
+      "No files selected": [
+        ""
+      ],
+      "Password protect": [
+        ""
+      ],
+      "Preparing archive...": [
+        ""
+      ],
+      "Rename": [
+        ""
+      ],
+      "Size": [
+        ""
+      ],
+      "Size:": [
+        ""
+      ],
+      "Successfully downloaded ${ fileCount } files as archive": [
+        ""
+      ],
+      "Successfully downloaded file": [
+        ""
+      ],
+      "Successfully downloaded file \"${ fileName }\"": [
+        ""
+      ],
+      "Successfully downloaded file from local backup": [
+        ""
+      ],
+      "This file can only be previewed in an external app": [
+        ""
+      ],
+      "This file can't be previewed.": [
+        ""
+      ],
+      "This file is protected.": [
+        ""
+      ],
+      "This file is readonly": [
+        ""
+      ],
+      "This video can't be previewed.": [
+        ""
+      ],
+      "To view this file, download it and open it using another application.": [
+        ""
+      ],
+      "Total Size:": [
+        ""
+      ],
+      "Try again": [
+        ""
+      ],
+      "Type:": [
+        ""
+      ],
+      "Uploaded file \"${ uploadedFileName }\"": [
+        ""
+      ],
+      "Uploading file \"${ fileName }\"": [
+        ""
+      ],
+      "Uploading file \"${ fileName }\" (${ percentComplete }%)": [
+        ""
+      ],
+      "View file": [
+        ""
+      ],
+      "You don't have any files yet": [
+        ""
+      ],
+      "ZIP file": [
+        ""
+      ],
+      "Zoom": [
+        ""
+      ],
+      "Zoom In": [
+        ""
+      ],
+      "Zoom Out": [
+        ""
+      ]
+    },
+    "B7.FilesSubscriptionHelp.Files.Label": {
+      "Center align": [
+        ""
+      ],
+      "Close modal": [
+        ""
+      ],
+      "Done": [
+        ""
+      ],
+      "File": [
+        ""
+      ],
+      "file": [
+        ""
+      ],
+      "File context menu": [
+        ""
+      ],
+      "File information panel": [
+        ""
+      ],
+      "File options": [
+        ""
+      ],
+      "File options menu": [
+        ""
+      ],
+      "File preview modal": [
+        ""
+      ],
+      "Left align": [
+        ""
+      ],
+      "Open": [
+        ""
+      ],
+      "Rename file": [
+        ""
+      ],
+      "Right align": [
+        ""
+      ],
+      "Show file info": [
+        ""
+      ],
+      "Show file options": [
+        ""
+      ],
+      "Show linked items": [
+        ""
+      ],
+      "Submit": [
+        ""
+      ]
+    },
+    "B7.FilesSubscriptionHelp.Files.Title": {
+      "Details": [
+        ""
+      ],
+      "File options": [
+        ""
+      ],
+      "Open": [
+        ""
+      ]
+    },
+    "B7.FilesSubscriptionHelp.Help.Action": {
+      "Capture visible": [
+        ""
+      ],
+      "Clip article": [
+        ""
+      ],
+      "Clip as screenshot": [
+        ""
+      ],
+      "Clip full page": [
+        ""
+      ],
+      "Clip text selection": [
+        ""
+      ],
+      "Select elements to capture": [
+        ""
+      ],
+      "Select elements to clip": [
+        ""
+      ]
+    },
+    "B7.FilesSubscriptionHelp.Help.Confirmation": {
+      "Account related issue?": [
+        ""
+      ],
+      "Can I collaborate with others on a note?": [
+        ""
+      ],
+      "Can I use ${ AppName } totally offline?": [
+        ""
+      ],
+      "Can’t find your question here?": [
+        ""
+      ],
+      "Who can read my private notes?": [
+        ""
+      ]
+    },
+    "B7.FilesSubscriptionHelp.Help.Error": {
+      "No content to clip": [
+        ""
+      ]
+    },
+    "B7.FilesSubscriptionHelp.Help.Info": {
+      "${ AppName } can be used totally offline without an account, and without an internet connection. You can find ${ offlineHelpLink }": [
+        ""
+      ],
+      "Because of our encrypted architecture, ${ AppName } does not currently provide a real-time collaboration solution. Multiple users can share the same account however, but editing at the same time may result in sync conflicts, which may result in the duplication of notes.": [
+        ""
+      ],
+      "Community forum": [
+        ""
+      ],
+      "Discord server": [
+        ""
+      ],
+      "Frequently asked questions": [
+        ""
+      ],
+      "If you have an issue, found a bug or want to suggest a feature, you can browse or post to the forum. It’s recommended for non-account related issues.": [
+        ""
+      ],
+      "more details here.": [
+        ""
+      ],
+      "Note clipped successfully": [
+        ""
+      ],
+      "Privacy Manifesto.": [
+        ""
+      ],
+      "Quite simply: no one but you. Not us, not your ISP, not a hacker, and not a government agency. As long as you keep your password safe, and your password is reasonably strong, then you are the only person in the world with the ability to decrypt your notes. For more on how we handle your privacy and security, check out our easy to read ${ privacyPolicyLink }": [
+        ""
+      ],
+      "Send an email to ${ SupportEmail } and we’ll sort it out.": [
+        ""
+      ],
+      "Want to meet other passionate note-takers and privacy enthusiasts? Want to share your feedback with us? Join the ${ AppName } Discord for discussions on security, themes, editors and more.": [
+        ""
+      ]
+    },
+    "B7.FilesSubscriptionHelp.Help.Label": {
+      "Email us": [
+        ""
+      ],
+      "Extension menu": [
+        ""
+      ],
+      "Go to the forum": [
+        ""
+      ],
+      "Join our Discord": [
+        ""
+      ],
+      "Open FAQ": [
+        ""
+      ],
+      "Privacy Policy": [
+        ""
+      ],
+      "Remove default tag": [
+        ""
+      ],
+      "Terms of Use": [
+        ""
+      ]
+    },
+    "B7.FilesSubscriptionHelp.Help.Placeholder": {
+      "Select tag to save clipped notes to...": [
+        ""
+      ]
+    },
+    "B7.FilesSubscriptionHelp.Subscription.Action": {
+      "Continue": [
+        ""
+      ],
+      "Done": [
+        ""
+      ],
+      "Help": [
+        ""
+      ],
+      "Privacy": [
+        ""
+      ],
+      "Upgrade": [
+        ""
+      ],
+      "Upgrade Features": [
+        ""
+      ]
+    },
+    "B7.FilesSubscriptionHelp.Subscription.Error": {
+      "An unknown issue occurred during offline activation. Please download your activation code again and try once more.": [
+        ""
+      ],
+      "Could not accept invitation.": [
+        ""
+      ],
+      "Could not confirm IAP.": [
+        ""
+      ],
+      "Could not get purchase flow URL.": [
+        ""
+      ],
+      "Could not get subscription token.": [
+        ""
+      ],
+      "Could not load purchase flow URL.": [
+        ""
+      ],
+      "Failed to access purchase flow.": [
+        ""
+      ],
+      "Failed to get offline features.": [
+        ""
+      ],
+      "Failed to get subscription's information.": [
+        ""
+      ],
+      "There was an error confirming your purchase. Please contact support at ${ SupportEmail }.": [
+        ""
+      ],
+      "Your purchase was canceled or failed. Please try again.": [
+        ""
+      ]
+    },
+    "B7.FilesSubscriptionHelp.Subscription.Info": {
+      "${ BoldName } Editor": [
+        ""
+      ],
+      "${ feature.name } is in a read-only state.": [
+        ""
+      ],
+      "${ featureNameLabel } is valid and you should not be seeing this message": [
+        ""
+      ],
+      "${ ListedName } Custom Domain": [
+        ""
+      ],
+      "${ MarkdownEditorName } Alternative": [
+        ""
+      ],
+      "${ MarkdownEditorName } with Math": [
+        ""
+      ],
+      "100GB encrypted file storage": [
+        ""
+      ],
+      "365 days note history": [
+        ""
+      ],
+      "A ${ PlusPlanName } or ${ ProPlanName } plan is required to enable Tag folders.": [
+        ""
+      ],
+      "A beautiful split-pane Markdown editor with synced-scroll, LaTeX support, and colorful syntax.": [
+        ""
+      ],
+      "A fully featured Markdown editor that supports live preview, a styling toolbar, and split pane support.": [
+        ""
+      ],
+      "A Markdown editor with dynamic split-pane preview.": [
+        ""
+      ],
+      "A minimal Markdown editor with live rendering and in-text search via Ctrl/Cmd + F": [
+        ""
+      ],
+      "A powerful spreadsheet editor with formatting and formula support. Not recommended for large data sets, as encryption of such data may decrease editor performance.": [
+        ""
+      ],
+      "A simple and peaceful rich editor that helps you write and think clearly.": [
+        ""
+      ],
+      "A WYSIWYG-style Markdown editor that renders Markdown in preview-mode while you type without displaying any syntax.": [
+        ""
+      ],
+      "Access to all note types, including ${ SuperName }, ${ MarkdownEditorName }, ${ RichTextEditorName }, ${ AuthenticatorName }, ${ ChecklistEditorName }, and ${ SpreadsheetName }": [
+        ""
+      ],
+      "Access to Daily Notebooks and Moments journals": [
+        ""
+      ],
+      "Basic ${ MarkdownEditorName }": [
+        ""
+      ],
+      "Create smart filters for viewing notes matching specific criteria.": [
+        ""
+      ],
+      "Email backups": [
+        ""
+      ],
+      "Encrypt and protect your 2FA secrets for all your internet accounts. Authenticator handles your 2FA secrets so that you never lose them again, or have to start over when you get a new device.": [
+        ""
+      ],
+      "Encrypted attachments for your notes using your Dropbox, Google Drive, or WebDAV server. Limited to 50MB per file.": [
+        ""
+      ],
+      "Encrypted files": [
+        ""
+      ],
+      "Enjoy your new powered up experience.": [
+        ""
+      ],
+      "Files low storage tier": [
+        ""
+      ],
+      "Files maximum storage tier": [
+        ""
+      ],
+      "Files medium storage tier": [
+        ""
+      ],
+      "From highlighting to custom font sizes and colors, to tables and lists, this editor is perfect for crafting any document.": [
+        ""
+      ],
+      "Minimal ${ MarkdownEditorName }": [
+        ""
+      ],
+      "Nested folders for your tags": [
+        ""
+      ],
+      "Note history going back indefinitely": [
+        ""
+      ],
+      "Organize your tags into folders.": [
+        ""
+      ],
+      "Plain Text": [
+        ""
+      ],
+      "Please allow a few minutes for your subscription benefits to activate. You will see a confirmation alert in the app when your subscription is ready.": [
+        ""
+      ],
+      "Please upgrade your plan to access ${ featureNameLabel }": [
+        ""
+      ],
+      "Plugin Gallery": [
+        ""
+      ],
+      "Premium support": [
+        ""
+      ],
+      "Private vaults": [
+        ""
+      ],
+      "Private vaults allow you to store notes, files and tags into separate, encrypted vaults.": [
+        ""
+      ],
+      "Shared Vaults": [
+        ""
+      ],
+      "Sign up to sync": [
+        ""
+      ],
+      "Sign-in email alerts": [
+        ""
+      ],
+      "Smart Filters": [
+        ""
+      ],
+      "Smart Tags": [
+        ""
+      ],
+      "Syntax highlighting and convenient keyboard shortcuts for over 120 programming languages. Ideal for code snippets and procedures.": [
+        ""
+      ],
+      "Tag folders": [
+        ""
+      ],
+      "Tag Nesting": [
+        ""
+      ],
+      "The ${ ProfessionalPlanName } Plan costs $119.99/year and includes benefits like": [
+        ""
+      ],
+      "The best way to edit notes. Type / to bring up the block selection menu, or @ to embed images or link other tags and notes. Type - then space to start a list, or [] then space to start a checklist. Drag and drop an image or file to embed it in your note. Cmd/Ctrl + F to bring up search and replace.": [
+        ""
+      ],
+      "To take advantage of ${ featureNameBold } and other advanced features, upgrade your current plan.": [
+        ""
+      ],
+      "To take advantage of all the advanced features ${ AppName } has to offer, upgrade your current plan.": [
+        ""
+      ],
+      "Two factor authentication": [
+        ""
+      ],
+      "U2F authentication": [
+        ""
+      ],
+      "Unlimited note history": [
+        ""
+      ],
+      "Unlock features": [
+        ""
+      ],
+      "You do not have an active subscription": [
+        ""
+      ],
+      "Your purchase was successful!": [
+        ""
+      ],
+      "Your subscription expired on ${ expiredDateString }": [
+        ""
+      ],
+      "Your subscription expired.": [
+        ""
+      ]
+    },
+    "B7.FilesSubscriptionHelp.Subscription.Label": {
+      "${ SuperName } notes": [
+        ""
+      ],
+      "Encrypted File Storage": [
+        ""
+      ],
+      "Manage subscription": [
+        ""
+      ]
+    },
+    "B7.FilesSubscriptionHelp.Subscription.Status": {
+      "A great way to manage short-term and long-term to-do\"s. You can mark tasks as completed, change their order, and edit the text naturally in place.": [
+        ""
+      ]
+    },
+    "B7.FilesSubscriptionHelp.Subscription.Title": {
+      "Enable Advanced Features": [
+        ""
+      ],
+      "Try out ${ SuperName }": [
+        ""
+      ],
+      "Upgrade": [
+        ""
+      ]
+    },
+    "B8.MobileDesktopShared.Desktop.Info": {
+      "A new update is ready to install. Please use the top-level 'Updates' menu to manage installation.": [
+        ""
+      ]
+    },
+    "B8.MobileDesktopShared.Mobile.Error": {
+      "Could not download ${ filename }": [
+        ""
+      ]
+    },
+    "B8.MobileDesktopShared.Mobile.Info": {
+      "Downloaded ${ filename }": [
+        ""
+      ],
+      "Downloading ${ filename }..": [
+        ""
+      ],
+      "Fetching image from link...": [
+        ""
+      ],
+      "Successfully created note from shared text": [
+        ""
+      ]
+    }
+  }
+}
