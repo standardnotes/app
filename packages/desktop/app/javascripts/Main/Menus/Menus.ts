@@ -393,6 +393,18 @@ function updateMenu(window: BrowserWindow, appState: AppState) {
           void showUpdateInstallationDialog(window, appState)
         },
       })
+    } else if (updateState.downloadingUpdate) {
+      submenu.push({
+        label: str().downloadingUpdate,
+        enabled: false,
+      })
+    } else if (updateState.updateNeeded) {
+      submenu.push({
+        label: str().manuallyDownloadUpdate,
+        click() {
+          openChangelog(updateState)
+        },
+      })
     }
 
     submenu.push({
