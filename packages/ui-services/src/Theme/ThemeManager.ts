@@ -22,7 +22,7 @@ import { Uuid } from '@standardnotes/domain-core'
 import { ActiveThemeList } from './ActiveThemeList'
 import { Color } from './Color'
 
-const CachedThemesKey = 'cachedThemes'
+export const CachedThemesKey = 'cachedThemes'
 const DefaultThemeIdentifier = 'Default'
 
 export class ThemeManager extends AbstractUIService {
@@ -316,13 +316,7 @@ export class ThemeManager extends AbstractUIService {
 
     this.themesActiveInTheUI.add(theme.uniqueIdentifier)
 
-    const link = document.createElement('link')
-    link.href = url
-    link.type = 'text/css'
-    link.rel = 'stylesheet'
-    link.media = 'screen,print'
-    link.id = theme.uniqueIdentifier.value
-    link.onload = () => {
+    const onLoad = () => {
       this.syncThemeColorMetadata()
 
       if (this.application.isNativeMobileWeb()) {
@@ -335,6 +329,22 @@ export class ThemeManager extends AbstractUIService {
 
       this.toggleTranslucentUIColors()
     }
+
+    const preloadedLink = document.getElementById(theme.uniqueIdentifier.value) as HTMLLinkElement | null
+    if (preloadedLink) {
+      /** It may have loaded already, in which case the load event will not fire again. */
+      preloadedLink.onload = onLoad
+      onLoad()
+      return
+    }
+
+    const link = document.createElement('link')
+    link.href = url
+    link.type = 'text/css'
+    link.rel = 'stylesheet'
+    link.media = 'screen,print'
+    link.id = theme.uniqueIdentifier.value
+    link.onload = onLoad
     document.getElementsByTagName('head')[0].appendChild(link)
   }
 
