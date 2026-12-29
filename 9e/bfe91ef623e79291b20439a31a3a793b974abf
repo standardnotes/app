@@ -22,6 +22,20 @@ packages/web/src/javascripts/Components/NoteView/PlainEditor/search/buildPlainSe
       "human_author": null
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 37,
+    "ai_accepted": 37,
+    "git_diff_deleted_lines": 2,
+    "git_diff_added_lines": 37,
+    "tool_model_breakdown": {
+      "cursor::claude-opus-5-6": {
+        "ai_additions": 37,
+        "ai_accepted": 37
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -73,6 +87,9 @@ packages/web/src/javascripts/Components/NoteView/PlainEditor/search/buildPlainSe
         "cache_read_input_tokens": 1669578
       }
     }
+  },
+  "activity": {
+    "checkpoints": 1
   },
   "proton_build": "1.7.6-proton.8"
 }
