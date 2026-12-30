@@ -1,0 +1,102 @@
+packages/services/src/Domain/Component/ComponentManagerInterface.ts
+  s_5045a8575a4582::t_67ba8c02fdf6c6 33
+packages/web/src/javascripts/Application/Dependencies/WebDependencies.ts
+  s_5045a8575a4582::t_87c12ceeaabc14 324
+packages/web/src/javascripts/Controllers/Localization/LocalizationController.spec.ts
+  s_5045a8575a4582::t_bdedf9acd3dcfe 91
+  s_5045a8575a4582::t_76f6fa0b8d7c88 40,48
+packages/models/src/Domain/Abstract/Component/MessageData.ts
+  s_5045a8575a4582::t_8f436f5124bcbf 19-20
+packages/snjs/lib/Services/ComponentManager/ComponentManager.ts
+  s_5045a8575a4582::t_fba5bee60e074e 398-406
+  s_5045a8575a4582::t_630b44a700fd5e 209
+  s_5045a8575a4582::t_fc565c3c15d65f 79
+  s_de40eeb958b609::t_144438a0c4a3fc 407-408
+packages/web/src/javascripts/Controllers/Localization/LocalizationController.ts
+  s_5045a8575a4582::t_83c9c54e75bce1 26
+  s_5045a8575a4582::t_aca0b21518daa8 180
+  s_5045a8575a4582::t_0b7cc8d467c399 266
+  s_5045a8575a4582::t_8c03644108f4e0 44
+packages/snjs/lib/Services/ComponentManager/ComponentViewer.ts
+  s_5045a8575a4582::t_eee17a770fe4e3 634-641
+  s_5045a8575a4582::t_57caec88943652 608
+  s_de40eeb958b609::t_791b5feea9e123 642-643
+packages/snjs/lib/Services/ComponentManager/ComponentViewerRequiresComponentManagerFunctions.ts
+  s_5045a8575a4582::t_07ad1646931fec 9
+packages/web/web.webpack.dev.js
+  s_5045a8575a4582::t_0c300411339502 32
+packages/web/package.json
+  s_5045a8575a4582::t_c421c03d78cc82 34,36-37,43-44,49-50,54
+packages/features/src/Domain/Component/ComponentAction.ts
+  s_5045a8575a4582::t_725516903e3993 14
+packages/services/src/Domain/Component/ComponentViewerInterface.ts
+  s_5045a8575a4582::t_1402cb47c4688f 40
+yarn.lock
+  s_de40eeb958b609::t_b870874c143655 9707-9709,9711,9714,9725-9727,9730,9734-9736,9738,9740,9782-9796,9952-9962,10211-10213,10216,10220-10222,10224,10226,10419-10421,10423,10425,10507-10509,10511,10513,10655-10657,10659,10661,10837,10839-10840,10848-10849,10854-10855,10859
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "672903467351fc38337ff856eece3b3e68d36053",
+  "prompts": {},
+  "sessions": {
+    "s_5045a8575a4582": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "3330d0b4-baa6-462b-97d4-e9cc97b5f5b5",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": null
+    },
+    "s_de40eeb958b609": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "232d75a2-0371-4879-b6a7-46fe473e7604",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Antonella Sgarlatta <anto@standardnotes.com>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 426,
+        "output_tokens": 42172,
+        "cache_creation_input_tokens": 552841,
+        "cache_read_input_tokens": 2484516
+      },
+      "by_tool_model": {
+        "cursor::claude-opus-5-6": {
+          "input_tokens": 426,
+          "output_tokens": 42172,
+          "cache_creation_input_tokens": 552841,
+          "cache_read_input_tokens": 2484516
+        }
+      },
+      "tool_uses": {
+        "grep": 4,
+        "mcp:atlassianuserinfo": 1,
+        "mcp:getaccessibleatlassianresources": 1,
+        "mcp:searchjiraissuesusingjql": 1,
+        "read": 4,
+        "shell": 28,
+        "write": 2
+      }
+    },
+    "by_prompt": {
+      "s_5045a8575a4582": {
+        "input_tokens": 390,
+        "output_tokens": 10131,
+        "cache_creation_input_tokens": 414042,
+        "cache_read_input_tokens": 1503134
+      },
+      "s_de40eeb958b609": {
+        "input_tokens": 36,
+        "output_tokens": 32041,
+        "cache_creation_input_tokens": 138799,
+        "cache_read_input_tokens": 981382
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
