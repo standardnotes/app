@@ -9704,14 +9704,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@standardnotes/authenticator@npm:^2.6.0":
-  version: 2.6.0
-  resolution: "@standardnotes/authenticator@npm:2.6.0"
+"@standardnotes/authenticator@npm:^2.6.1":
+  version: 2.6.1
+  resolution: "@standardnotes/authenticator@npm:2.6.1"
   dependencies:
-    "@standardnotes/editor-kit": "github:standardnotes/editor-kit#48f0da24b887f3b4ce6fd262e3c84bf1c3b3bb95"
+    "@standardnotes/editor-kit": "github:standardnotes/editor-kit#7ea81f7eb1990e06c14fd5b2f87ce31e42a989d7"
     "@standardnotes/styles": 1.6.1
     ttag: ^1.8.12
-  checksum: d2c45c7075a2a3e3c5e58fdb0ed14fa21f6f1fdfacbaa14c2bf40006165b61e46203128c4dca83fbc584ac561c1081db87a5b2a1587cc31af715be9d7d68c780
+  checksum: 562a206da412a269248fbc2e6ecab1463e29dbc0f40d6c42ac12479aec5e973d9774b492db9217fb8139a928c42fe8da51d2465bbfe177180a338b0fb109eb73
   languageName: node
   linkType: hard
 
@@ -9722,22 +9722,22 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@standardnotes/bold-editor@npm:^1.9.0":
-  version: 1.9.0
-  resolution: "@standardnotes/bold-editor@npm:1.9.0"
+"@standardnotes/bold-editor@npm:^1.9.1":
+  version: 1.9.1
+  resolution: "@standardnotes/bold-editor@npm:1.9.1"
   dependencies:
     ttag: ^1.8.12
-  checksum: ff0afb5330aaca44c5c3cd9de406c907305d0a19423b69e63977dd8cbb86e1d4a068c05d9691737485f62b44d39bc4b34600f75707e7d8d316d199c979c190ea
+  checksum: 97eb81d68f717bb70ce381e63131ff5797e9a4cb3a5f1015e369df00be7880278c02a42e6753e3018519977f1f73fc3850150714e7fd405a347d85da943de511
   languageName: node
   linkType: hard
 
-"@standardnotes/classic-code-editor@npm:^1.8.0":
-  version: 1.8.0
-  resolution: "@standardnotes/classic-code-editor@npm:1.8.0"
+"@standardnotes/classic-code-editor@npm:^1.8.1":
+  version: 1.8.1
+  resolution: "@standardnotes/classic-code-editor@npm:1.8.1"
   dependencies:
-    "@standardnotes/component-relay": "github:standardnotes/component-relay#3f0df92e95a099b39f9694bd5b437a6f3ade752a"
+    "@standardnotes/component-relay": "github:standardnotes/component-relay#1b9bc5663d259bc6b69a10a80bd7dc96ec63abc9"
     ttag: ^1.8.12
-  checksum: 9a8c7ae8ef8db821c9c04775b57aeb7d618102be6219a24bf40387279ba6354bc89aec8ca9755130600b7c5fa6792e3b57e74e836aae08ab798a50c43ecac8b7
+  checksum: 00bca2d95dbff960d44304045372659c6fac6ffb3306bcbc3076b15293c6aca00f82b5e30551d7881adb88e8259ec19a6149b7e6b87e1f4fd3b1fad37130943d
   languageName: node
   linkType: hard
 
@@ -9779,9 +9779,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@standardnotes/component-relay@github:standardnotes/component-relay#3f0df92e95a099b39f9694bd5b437a6f3ade752a, @standardnotes/component-relay@standardnotes/component-relay#3f0df92e95a099b39f9694bd5b437a6f3ade752a":
+"@standardnotes/component-relay@github:standardnotes/component-relay#1b9bc5663d259bc6b69a10a80bd7dc96ec63abc9, @standardnotes/component-relay@standardnotes/component-relay#1b9bc5663d259bc6b69a10a80bd7dc96ec63abc9":
   version: 2.4.1
-  resolution: "@standardnotes/component-relay@https://github.com/standardnotes/component-relay.git#commit=3f0df92e95a099b39f9694bd5b437a6f3ade752a"
+  resolution: "@standardnotes/component-relay@https://github.com/standardnotes/component-relay.git#commit=1b9bc5663d259bc6b69a10a80bd7dc96ec63abc9"
   dependencies:
     "@standardnotes/common": ^1.43.0
     "@standardnotes/features": 1.54.0
@@ -9789,21 +9789,7 @@ __metadata:
     "@standardnotes/sncrypto-common": 1.13.0
     "@standardnotes/snjs": 2.147.2
     ttag: ^1.8.12
-  checksum: f01aea783dd664634a998d72ae3afcb0453727c29ee7922d21062c2e73c78f126a786bce7c2e693df2aa967f414da210fd44fd0405e7b03f72c1aa16b62a3871
-  languageName: node
-  linkType: hard
-
-"@standardnotes/component-relay@standardnotes/component-relay#632daf1ac731e77bb1bc0ef8db21160868de6048":
-  version: 2.4.1
-  resolution: "@standardnotes/component-relay@https://github.com/standardnotes/component-relay.git#commit=632daf1ac731e77bb1bc0ef8db21160868de6048"
-  dependencies:
-    "@standardnotes/common": ^1.43.0
-    "@standardnotes/features": 1.54.0
-    "@standardnotes/models": 1.34.3
-    "@standardnotes/sncrypto-common": 1.13.0
-    "@standardnotes/snjs": 2.147.2
-    ttag: ^1.8.12
-  checksum: 319096eabc42bb6ece0c33746e41a9359c79a39e639aac3f8865972a562c0d19b36c5a918ec476a09a11dee8aa2806310121c30cac986e9d0fe2665f18a4ad89
+  checksum: 3a997457ec5c0961abee26fb7f4e26e2db71be931b443d8a486f5f8944d883b16444df25f38925fd046da569f983d6570ad7f6b5c41395f1dc75f7f5eaf3d0c4
   languageName: node
   linkType: hard
 
@@ -9949,25 +9935,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@standardnotes/editor-kit@github:standardnotes/editor-kit#48f0da24b887f3b4ce6fd262e3c84bf1c3b3bb95":
+"@standardnotes/editor-kit@github:standardnotes/editor-kit#7ea81f7eb1990e06c14fd5b2f87ce31e42a989d7":
   version: 2.5.0
-  resolution: "@standardnotes/editor-kit@https://github.com/standardnotes/editor-kit.git#commit=48f0da24b887f3b4ce6fd262e3c84bf1c3b3bb95"
+  resolution: "@standardnotes/editor-kit@https://github.com/standardnotes/editor-kit.git#commit=7ea81f7eb1990e06c14fd5b2f87ce31e42a989d7"
   dependencies:
-    "@standardnotes/component-relay": "standardnotes/component-relay#3f0df92e95a099b39f9694bd5b437a6f3ade752a"
+    "@standardnotes/component-relay": "standardnotes/component-relay#1b9bc5663d259bc6b69a10a80bd7dc96ec63abc9"
     "@standardnotes/models": 1.34.3
     "@standardnotes/snjs": 2.147.2
-  checksum: 42886e1895d84b49b7957875dfc0e4ad2a8f4afb230ceea31156443de826a03f7dd026076ebca3e054a31e1a4bf16a05b6198c5906cca730a7ccb479eb8de6fc
-  languageName: node
-  linkType: hard
-
-"@standardnotes/editor-kit@github:standardnotes/editor-kit#fc7d1121f553cbb4cfb577d46c44cae07c87a511":
-  version: 2.5.0
-  resolution: "@standardnotes/editor-kit@https://github.com/standardnotes/editor-kit.git#commit=fc7d1121f553cbb4cfb577d46c44cae07c87a511"
-  dependencies:
-    "@standardnotes/component-relay": "standardnotes/component-relay#632daf1ac731e77bb1bc0ef8db21160868de6048"
-    "@standardnotes/models": 1.34.3
-    "@standardnotes/snjs": 2.147.2
-  checksum: c10dfa06cbf83085fa3beaff16c8bba9b53bab5125a8ebc990cd35bca778b62348503b5d314ba6acfcf694c8eeae477ae93ee2a485a70770927d1cdd893cd2ba
+  checksum: d211f3c2261f28fe9913aae907f65dd88e9c287eeb6afea1c7aaf189f481712e8b87aec5886ecd71ace438086a949cb30c554da76f85971815eb78359a9ff3a6
   languageName: node
   linkType: hard
 
@@ -10208,46 +10183,46 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@standardnotes/markdown-basic@npm:^1.9.0":
-  version: 1.9.0
-  resolution: "@standardnotes/markdown-basic@npm:1.9.0"
+"@standardnotes/markdown-basic@npm:^1.9.1":
+  version: 1.9.1
+  resolution: "@standardnotes/markdown-basic@npm:1.9.1"
   dependencies:
     ttag: ^1.8.12
-  checksum: 51a0175cbdbed6f3ae8421ce5e82ed5724850c6629ffa7c427b5cfc837ee4dce890558768e6c3210a4ad4c4ce963917643ccc518ec16c34b02a220c87346f192
+  checksum: 5c0212a566234b78295e0ac959ea831af2c07354f4138883953a6a60ef7c5ee2567f4d089f402e7abd1cd54b655a602620ce3ae811023dd7140a76ca6fa44105
   languageName: node
   linkType: hard
 
-"@standardnotes/markdown-hybrid@npm:^1.10.0":
-  version: 1.10.0
-  resolution: "@standardnotes/markdown-hybrid@npm:1.10.0"
+"@standardnotes/markdown-hybrid@npm:^1.10.1":
+  version: 1.10.1
+  resolution: "@standardnotes/markdown-hybrid@npm:1.10.1"
   dependencies:
-    "@standardnotes/component-relay": "github:standardnotes/component-relay#3f0df92e95a099b39f9694bd5b437a6f3ade752a"
+    "@standardnotes/component-relay": "github:standardnotes/component-relay#1b9bc5663d259bc6b69a10a80bd7dc96ec63abc9"
     ttag: ^1.8.12
-  checksum: 60f8300596c61f3ccd56359a95d1560f21c80552343dfe681ce7360c63b649e6c9b9af1760478b07731af4aed5ff398acdd91efca3bd3f80ca39e727c23283f5
+  checksum: bb16c9854a4ab166b3cb7dcc2cf6f4655930d0f22f77b8c59eb6a0782ff13a7811754c30b1f304820ef7218881b08dee126d32c7366dc4456cabe6b39efa6b9d
   languageName: node
   linkType: hard
 
-"@standardnotes/markdown-math@npm:^1.6.0":
-  version: 1.6.0
-  resolution: "@standardnotes/markdown-math@npm:1.6.0"
-  checksum: 3c9a51c05cf61c521530d0e54e7ee5c6bb75d838e1c2724ea3161626091a3802a650a082ce3387fbdf22c3348e7692317b1b20f8d725c42a7a33359b5201297f
+"@standardnotes/markdown-math@npm:^1.7.1":
+  version: 1.7.1
+  resolution: "@standardnotes/markdown-math@npm:1.7.1"
+  checksum: 877192e1b8080a68b1a7c8f65f14e33c3dcf00bce155dea73812555c19e3038e2bcde992afc95f97a7c0d34d105fa644243d9509b8ea7248694b2b351a793d03
   languageName: node
   linkType: hard
 
-"@standardnotes/markdown-minimal@npm:^1.5.0":
-  version: 1.5.0
-  resolution: "@standardnotes/markdown-minimal@npm:1.5.0"
-  checksum: 0246ca028c0e357c54af028c5a033f91aa8db404dc8c753056c56863771f1bf1a64a71c79a16cbfe2599de287ffa41a4d463f306e6e30aeb321f9f04b9e90951
+"@standardnotes/markdown-minimal@npm:^1.6.1":
+  version: 1.6.1
+  resolution: "@standardnotes/markdown-minimal@npm:1.6.1"
+  checksum: 79e0820883721a96eb060c793de67868a93b0caedbfc6f96de3b7b180942c8e7802a30a820b2ec979bc6be38a91daec971c6eee0b6942f0bb14458244be1c7f7
   languageName: node
   linkType: hard
 
-"@standardnotes/markdown-visual@npm:^1.5.0":
-  version: 1.5.0
-  resolution: "@standardnotes/markdown-visual@npm:1.5.0"
+"@standardnotes/markdown-visual@npm:^1.6.1":
+  version: 1.6.1
+  resolution: "@standardnotes/markdown-visual@npm:1.6.1"
   dependencies:
-    "@standardnotes/editor-kit": "github:standardnotes/editor-kit#fc7d1121f553cbb4cfb577d46c44cae07c87a511"
+    "@standardnotes/editor-kit": "github:standardnotes/editor-kit#7ea81f7eb1990e06c14fd5b2f87ce31e42a989d7"
     "@standardnotes/styles": 1.6.1
-  checksum: b184651c836151a84f2668080c15015c53dab0fa50848190113624e196def775a79a2741aeb3ddca972e44bf726946c3d7b2cae7f433a9179beef8f5cbc50e32
+  checksum: eaac396b5271350cb0ca0e6bf8e3a5732c48513de12888ed6a3c7eac4bac00bb510f69a72f594a11f8d599532603f62a7e18280a5107cecd0313e942ab019053
   languageName: node
   linkType: hard
 
@@ -10416,13 +10391,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@standardnotes/rich-text@npm:^1.11.0":
-  version: 1.11.0
-  resolution: "@standardnotes/rich-text@npm:1.11.0"
+"@standardnotes/rich-text@npm:^1.11.1":
+  version: 1.11.1
+  resolution: "@standardnotes/rich-text@npm:1.11.1"
   dependencies:
-    "@standardnotes/component-relay": "github:standardnotes/component-relay#3f0df92e95a099b39f9694bd5b437a6f3ade752a"
+    "@standardnotes/component-relay": "github:standardnotes/component-relay#1b9bc5663d259bc6b69a10a80bd7dc96ec63abc9"
     ttag: ^1.8.12
-  checksum: 72fea8754d56dad748d763a5b1d9672feb1fc7d240d7fa3b1eb0642466cf30be367f9388677a90a3da5500199c5f5f64663aa6bec3ba5ff2c8aa74b0d898aa36
+  checksum: 8488befd7ebb4b6fc6ef040eecfa469f0733e21805e9873ef0bb7055c539312a32d358dc4bf094eb9dcc0477f7144aa61201f9af5b1ef44e2896788540ce5511
   languageName: node
   linkType: hard
 
@@ -10504,13 +10479,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@standardnotes/simple-task-editor@npm:^1.8.0":
-  version: 1.8.0
-  resolution: "@standardnotes/simple-task-editor@npm:1.8.0"
+"@standardnotes/simple-task-editor@npm:^1.8.1":
+  version: 1.8.1
+  resolution: "@standardnotes/simple-task-editor@npm:1.8.1"
   dependencies:
-    "@standardnotes/component-relay": "github:standardnotes/component-relay#3f0df92e95a099b39f9694bd5b437a6f3ade752a"
+    "@standardnotes/component-relay": "github:standardnotes/component-relay#1b9bc5663d259bc6b69a10a80bd7dc96ec63abc9"
     ttag: ^1.8.12
-  checksum: 079b1ba4bccbecc5db10e09d3f6066d760d66bd443b77d15e41907861141f066c2c0be6be819802894fbe0794ba859d579575be9a0396189fc4dc7f0a2f69228
+  checksum: 7510d2b4356d1963133371d1c907bb7301d6c8764fc330ff4505cdc64f1ecfad35ab8e9513abc58899f664cda886c16558bb4db103d5a9a484d3f016af942845
   languageName: node
   linkType: hard
 
@@ -10652,13 +10627,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@standardnotes/spreadsheets@npm:^1.10.0":
-  version: 1.10.0
-  resolution: "@standardnotes/spreadsheets@npm:1.10.0"
+"@standardnotes/spreadsheets@npm:^1.10.1":
+  version: 1.10.1
+  resolution: "@standardnotes/spreadsheets@npm:1.10.1"
   dependencies:
-    "@standardnotes/component-relay": "github:standardnotes/component-relay#3f0df92e95a099b39f9694bd5b437a6f3ade752a"
+    "@standardnotes/component-relay": "github:standardnotes/component-relay#1b9bc5663d259bc6b69a10a80bd7dc96ec63abc9"
     ttag: ^1.8.12
-  checksum: b0eb35f72af94671fbcba216be903a101e591d6238599325447daa134014ffb325a422101304684df33ca68dbe509ef61cea50a11f5599ec307213bd4b9cfd00
+  checksum: c408edce01100ea1eff205011809f2889ac2ee7ea141740adbc9a6f6488538fd1ff4f59d01b62801d23e314a10aa9f856a1f3a553c39661d767bdd7b4b080392
   languageName: node
   linkType: hard
 
@@ -10834,10 +10809,10 @@ __metadata:
     "@radix-ui/react-slot": ^1.0.1
     "@react-pdf/renderer": ^4.4.1
     "@simplewebauthn/browser": ^8.0.2
-    "@standardnotes/authenticator": ^2.6.0
+    "@standardnotes/authenticator": ^2.6.1
     "@standardnotes/autobiography-theme": ^1.2.7
-    "@standardnotes/bold-editor": ^1.9.0
-    "@standardnotes/classic-code-editor": ^1.8.0
+    "@standardnotes/bold-editor": ^1.9.1
+    "@standardnotes/classic-code-editor": ^1.8.1
     "@standardnotes/dynamic-theme": ^1.2.8
     "@standardnotes/features": "workspace:*"
     "@standardnotes/filepicker": "workspace:*"
@@ -10845,18 +10820,18 @@ __metadata:
     "@standardnotes/futura-theme": ^1.4.6
     "@standardnotes/i18n": "workspace:*"
     "@standardnotes/icons": "workspace:*"
-    "@standardnotes/markdown-basic": ^1.9.0
-    "@standardnotes/markdown-hybrid": ^1.10.0
-    "@standardnotes/markdown-math": ^1.6.0
-    "@standardnotes/markdown-minimal": ^1.5.0
-    "@standardnotes/markdown-visual": ^1.5.0
+    "@standardnotes/markdown-basic": ^1.9.1
+    "@standardnotes/markdown-hybrid": ^1.10.1
+    "@standardnotes/markdown-math": ^1.7.1
+    "@standardnotes/markdown-minimal": ^1.6.1
+    "@standardnotes/markdown-visual": ^1.6.1
     "@standardnotes/midnight-theme": ^1.4.6
-    "@standardnotes/rich-text": ^1.11.0
-    "@standardnotes/simple-task-editor": ^1.8.0
+    "@standardnotes/rich-text": ^1.11.1
+    "@standardnotes/simple-task-editor": ^1.8.1
     "@standardnotes/sncrypto-web": "workspace:*"
     "@standardnotes/snjs": "workspace:*"
     "@standardnotes/solarized-dark-theme": ^1.4.6
-    "@standardnotes/spreadsheets": ^1.10.0
+    "@standardnotes/spreadsheets": ^1.10.1
     "@standardnotes/styles": "workspace:*"
     "@standardnotes/titanium-theme": ^1.4.7
     "@standardnotes/toast": "workspace:*"
