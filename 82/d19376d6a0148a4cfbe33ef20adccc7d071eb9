@@ -1,0 +1,58 @@
+packages/snjs/lib/Services/ComponentManager/ComponentManager.spec.ts
+  s_5045a8575a4582::t_3a8939bcecf07f 2-3,5-6
+  s_5045a8575a4582::t_f74634abd0c1cc 19
+  s_5045a8575a4582::t_20b019803d9738 92-164
+packages/snjs/lib/Services/ComponentManager/ComponentViewer.spec.ts
+  s_5045a8575a4582::t_7356faaa890bad 65
+packages/snjs/lib/Services/ComponentManager/ComponentViewerScroll.spec.ts
+  s_5045a8575a4582::t_c25a9dff6b3d71 110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "82d19376d6a0148a4cfbe33ef20adccc7d071eb9",
+  "prompts": {},
+  "sessions": {
+    "s_5045a8575a4582": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "3330d0b4-baa6-462b-97d4-e9cc97b5f5b5",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Antonella Sgarlatta <anto@standardnotes.com>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 20,
+        "output_tokens": 6759,
+        "cache_creation_input_tokens": 325585,
+        "cache_read_input_tokens": 1023192
+      },
+      "by_tool_model": {
+        "cursor::claude-opus-5-6": {
+          "input_tokens": 20,
+          "output_tokens": 6759,
+          "cache_creation_input_tokens": 325585,
+          "cache_read_input_tokens": 1023192
+        }
+      },
+      "tool_uses": {
+        "grep": 1,
+        "read": 5,
+        "shell": 5,
+        "write": 5
+      }
+    },
+    "by_prompt": {
+      "s_5045a8575a4582": {
+        "input_tokens": 20,
+        "output_tokens": 6759,
+        "cache_creation_input_tokens": 325585,
+        "cache_read_input_tokens": 1023192
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
