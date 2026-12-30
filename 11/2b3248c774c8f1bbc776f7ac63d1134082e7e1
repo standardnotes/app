@@ -1,0 +1,56 @@
+packages/web/package.json
+  s_1a2611f99af135::t_80fd453aed2ff1 34,36-37,43-47,49-50,54
+yarn.lock
+  s_1a2611f99af135::t_359de9c04f9d8a 9707-9709,9711,9714,9725-9727,9730,9734-9736,9738,9740,9782,9784,9792,9938,9940,9942,9945,10186-10188,10191,10195-10197,10199,10201,10205-10208,10212-10215,10219-10221,10223,10225,10394-10396,10398,10400,10482-10484,10486,10488,10630-10632,10634,10636,10812,10814-10815,10823-10827,10829-10830,10834
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "112b3248c774c8f1bbc776f7ac63d1134082e7e1",
+  "prompts": {},
+  "sessions": {
+    "s_1a2611f99af135": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "e35e1dcd-db43-4999-ba10-d3dd0a7a1fe3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Antonella Sgarlatta <anto@standardnotes.com>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 186,
+        "output_tokens": 20786,
+        "cache_creation_input_tokens": 251675,
+        "cache_read_input_tokens": 5895678
+      },
+      "by_tool_model": {
+        "cursor::gpt-6.3-astra": {
+          "input_tokens": 186,
+          "output_tokens": 20786,
+          "cache_creation_input_tokens": 251675,
+          "cache_read_input_tokens": 5895678
+        }
+      },
+      "tool_uses": {
+        "grep": 26,
+        "read": 42,
+        "readlints": 5,
+        "shell": 77,
+        "webfetch": 1,
+        "write": 6
+      }
+    },
+    "by_prompt": {
+      "s_1a2611f99af135": {
+        "input_tokens": 186,
+        "output_tokens": 20786,
+        "cache_creation_input_tokens": 251675,
+        "cache_read_input_tokens": 5895678
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
