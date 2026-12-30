@@ -107,6 +107,7 @@ describe('ComponentViewer scroll to end', () => {
     ;(viewer as unknown as { config: { componentManagerFunctions: object } }).config.componentManagerFunctions = {
       getComponentPreferences: () => undefined,
       urlsForActiveThemes: () => [],
+      getLocale: () => 'en_US',
     }
     const postMessage = jest.fn()
 

@@ -62,6 +62,7 @@ describe('ComponentViewer caret', () => {
     ;(viewer as unknown as { config: { componentManagerFunctions: object } }).config.componentManagerFunctions = {
       getComponentPreferences: () => undefined,
       urlsForActiveThemes: () => [],
+      getLocale: () => 'en_US',
     }
     const postMessage = jest.fn()
     viewer.setWindow({ postMessage } as unknown as Window)
