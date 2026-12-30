@@ -35,6 +35,15 @@ describe('preloadCachedThemes', () => {
     expect(link.href).toBe(`${window.location.origin}/components/assets/${DarkTheme}/index.css`)
   })
 
+  it('removes a stylesheet that fails to load', () => {
+    cacheThemes('second', [{ identifier: DarkTheme }])
+    preloadCachedThemes()
+
+    document.getElementById(DarkTheme)?.dispatchEvent(new Event('error'))
+
+    expect(preloadedThemes()).toEqual([])
+  })
+
   it('only reads the primary workspace', () => {
     cacheThemes('first', [{ identifier: DarkTheme }])
     cacheThemes('second', [])

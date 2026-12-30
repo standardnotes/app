@@ -9,7 +9,8 @@ function parseStoredValue<T>(key: string): T | undefined {
 /**
  * ThemeManager can only activate the cached themes once storage is ready, which is after the page was first painted in
  * the default light colors. This adds their stylesheets while the document head is still being parsed. ThemeManager
- * finds each link by its id and takes it over. Third-party themes are left to ThemeManager.
+ * finds each link by its id and takes it over. A link that fails before that is removed, so that ThemeManager adds its
+ * own. Third-party themes are left to ThemeManager.
  */
 export function preloadCachedThemes(): void {
   try {
@@ -35,6 +36,7 @@ export function preloadCachedThemes(): void {
       link.media = 'screen,print'
       link.href = `${window.location.origin}/components/assets/${theme.identifier}/${theme.index_path}`
       link.setAttribute('blocking', 'render')
+      link.onerror = () => link.remove()
       document.head.appendChild(link)
     }
   } catch (error) {

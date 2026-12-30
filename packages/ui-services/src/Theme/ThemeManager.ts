@@ -25,6 +25,9 @@ import { Color } from './Color'
 export const CachedThemesKey = 'cachedThemes'
 const DefaultThemeIdentifier = 'Default'
 
+const FirstStylesheetRetryDelay = 1_000
+const MaxStylesheetRetryDelay = 30_000
+
 export class ThemeManager extends AbstractUIService {
   private themesActiveInTheUI: ActiveThemeList
   private lastUseDeviceThemeSettings: boolean | undefined
@@ -333,7 +336,7 @@ export class ThemeManager extends AbstractUIService {
     const preloadedLink = document.getElementById(theme.uniqueIdentifier.value) as HTMLLinkElement | null
     if (preloadedLink) {
       /** It may have loaded already, in which case the load event will not fire again. */
-      preloadedLink.onload = onLoad
+      this.retryStylesheetUntilLoaded(preloadedLink, onLoad)
       onLoad()
       return
     }
@@ -344,8 +347,24 @@ export class ThemeManager extends AbstractUIService {
     link.rel = 'stylesheet'
     link.media = 'screen,print'
     link.id = theme.uniqueIdentifier.value
-    link.onload = onLoad
+    this.retryStylesheetUntilLoaded(link, onLoad)
     document.getElementsByTagName('head')[0].appendChild(link)
+  }
+
+  private retryStylesheetUntilLoaded(link: HTMLLinkElement, onLoad: () => void, delay = FirstStylesheetRetryDelay) {
+    link.onload = onLoad
+    link.onerror = () => {
+      setTimeout(() => {
+        const wasThemeDeactivated = !link.isConnected
+        if (wasThemeDeactivated) {
+          return
+        }
+
+        const newLink = link.cloneNode() as HTMLLinkElement
+        this.retryStylesheetUntilLoaded(newLink, onLoad, Math.min(delay * 2, MaxStylesheetRetryDelay))
+        link.replaceWith(newLink)
+      }, delay)
+    }
   }
 
   private deactivateThemeInTheUI(id: NativeFeatureIdentifier | Uuid) {
