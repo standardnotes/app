@@ -321,6 +321,7 @@ export class WebDependencies extends DependencyContainer {
         application.identifier,
         this.get<PreferencesController>(Web_TYPES.PreferencesController),
         application.routeService,
+        application.componentManager,
         application.events,
       )
     })

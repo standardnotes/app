@@ -76,6 +76,7 @@ export class ComponentManager
   extends AbstractService<ComponentManagerEvent, ComponentManagerEventData>
   implements ComponentManagerInterface
 {
+  private locale = 'en_US'
   private desktopManager?: DesktopManagerInterface
   private viewers: ComponentViewerInterface[] = []
 
@@ -205,6 +206,7 @@ export class ComponentManager
         componentManagerFunctions: {
           runWithPermissionsUseCase: this.runWithPermissionsUseCase,
           urlsForActiveThemes: this.urlsForActiveThemes.bind(this),
+          getLocale: () => this.locale,
           setComponentPreferences: this.setComponentPreferences.bind(this),
           getComponentPreferences: this.getComponentPreferences.bind(this),
         },
@@ -390,6 +392,17 @@ export class ComponentManager
   private postActiveThemesToAllViewers(): void {
     for (const viewer of this.viewers) {
       viewer.postActiveThemes()
+    }
+  }
+
+  public setLocale(locale: string): void {
+    if (locale === this.locale) {
+      return
+    }
+
+    this.locale = locale
+    for (const viewer of this.viewers) {
+      viewer.postLocale(locale)
     }
   }
 

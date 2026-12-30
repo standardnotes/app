@@ -16,6 +16,8 @@ export type MessageData = Partial<{
   uuid?: string
   environment?: string
   platform?: string
+  /** The app locale, sent during registration and when the language changes */
+  locale?: string
   activeThemeUrls?: string[]
   /** Related to set-size action */
   width?: string | number

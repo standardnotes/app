@@ -605,6 +605,7 @@ export class ComponentViewer implements ComponentViewerInterface {
         uuid: this.componentUniqueIdentifier.value,
         environment: environmentToString(this.config.environment),
         platform: platformToString(this.config.platform),
+        locale: this.config.componentManagerFunctions.getLocale(),
         activeThemeUrls: this.config.componentManagerFunctions.urlsForActiveThemes(),
         ...this.getCaretRestorationData(),
         handlesScrollToEndShortcut: this.handlesScrollToEndShortcut(),
@@ -628,6 +629,16 @@ export class ComponentViewer implements ComponentViewerInterface {
     }
 
     this.sendMessage(message, false)
+  }
+
+  public postLocale(locale: string): void {
+    this.sendMessage(
+      {
+        action: ComponentAction.LocaleChanged,
+        data: { locale },
+      },
+      false,
+    )
   }
 
   handleMessage(message: ComponentMessage): void {

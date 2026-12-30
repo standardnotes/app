@@ -37,6 +37,7 @@ describe('LocalizationController', () => {
       localizationEnabled = !localizationEnabled
     },
   }
+  const componentManager = { setLocale: jest.fn() }
 
   const createController = () =>
     new LocalizationController(
@@ -44,6 +45,7 @@ describe('LocalizationController', () => {
       workspaceIdentifier,
       {} as never,
       { getRoute: () => ({ type: 'none' }) } as never,
+      componentManager as never,
       { addEventHandler: jest.fn() } as never,
     )
 
@@ -86,6 +88,7 @@ describe('LocalizationController', () => {
     sessionStorage.clear()
     localizationStore.setAvailableLocales({})
     localizationStore.setCurrentLocale('en_US')
+    componentManager.setLocale.mockClear()
   })
 
   afterAll(() => {
