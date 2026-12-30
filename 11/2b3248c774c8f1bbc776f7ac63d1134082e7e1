@@ -18,6 +18,20 @@ yarn.lock
       "human_author": "Antonella Sgarlatta <anto@standardnotes.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 11,
+    "ai_accepted": 11,
+    "git_diff_deleted_lines": 11,
+    "git_diff_added_lines": 11,
+    "tool_model_breakdown": {
+      "cursor::gpt-6.3-astra": {
+        "ai_additions": 11,
+        "ai_accepted": 11
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -51,6 +65,11 @@ yarn.lock
         "cache_read_input_tokens": 5895678
       }
     }
+  },
+  "activity": {
+    "added_sloc": 11,
+    "deleted_sloc": 11,
+    "checkpoints": 1
   },
   "proton_build": "1.7.6-proton.8"
 }
