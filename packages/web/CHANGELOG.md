@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.203.8](https://github.com/standardnotes/app/compare/@standardnotes/web@3.203.7...@standardnotes/web@3.203.8) (2026-12-31)
+
+### Bug Fixes
+
+* Fixes misplaced cursor when editing plain text notes with search open ([#3096](https://github.com/standardnotes/app/issues/3096)) ([da89293](https://github.com/standardnotes/app/commit/da89293fd564dcd78af709f9682b173d267cca37))
+
 ## [3.203.7](https://github.com/standardnotes/app/compare/@standardnotes/web@3.203.6...@standardnotes/web@3.203.7) (2026-12-05)
 
 **Note:** Version bump only for package @standardnotes/web

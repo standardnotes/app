@@ -1,6 +1,20 @@
 {
   "versions": [
     {
+      "version": "3.203.8",
+      "title": "[3.203.8](https://github.com/standardnotes/app/compare/@standardnotes/web@3.203.7...@standardnotes/web@3.203.8) (2026-12-31)",
+      "date": null,
+      "body": "### Bug Fixes\n\n* Fixes misplaced cursor when editing plain text notes with search open ([#3096](https://github.com/standardnotes/app/issues/3096)) ([da89293](https://github.com/standardnotes/app/commit/da89293fd564dcd78af709f9682b173d267cca37))",
+      "parsed": {
+        "_": [
+          "Fixes misplaced cursor when editing plain text notes with search open (#3096) (da89293)"
+        ],
+        "Bug Fixes": [
+          "Fixes misplaced cursor when editing plain text notes with search open (#3096) (da89293)"
+        ]
+      }
+    },
+    {
       "version": "3.203.7",
       "title": "[3.203.7](https://github.com/standardnotes/app/compare/@standardnotes/web@3.203.6...@standardnotes/web@3.203.7) (2026-12-05)",
       "date": null,
