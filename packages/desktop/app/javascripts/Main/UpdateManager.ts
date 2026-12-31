@@ -1,5 +1,5 @@
 import { compareVersions } from 'compare-versions'
-import { BrowserWindow, dialog, shell } from 'electron'
+import { autoUpdater as nativeAutoUpdater, BrowserWindow, dialog, shell } from 'electron'
 import electronLog from 'electron-log'
 import { autoUpdater } from 'electron-updater'
 import { action, computed, makeObservable, observable } from 'mobx'
@@ -9,6 +9,7 @@ import { MessageToWebApp } from '../Shared/IpcMessages'
 import { StoreKeys } from './Store/StoreKeys'
 import { updates as str } from './Strings'
 import { autoUpdatingAvailable } from './Types/Constants'
+import { isMac } from './Types/Platforms'
 import { handleTestMessage } from './Utils/Testing'
 import { isTesting } from './Utils/Utils'
 
@@ -26,6 +27,8 @@ export class UpdateState {
   latestVersion: string | null = null
   enableAutoUpdate: boolean
   checkingForUpdate = false
+  downloadingUpdate = false
+  /** True once the update can be installed right away, not merely once its file has been downloaded. */
   autoUpdateDownloaded = false
   lastCheck: Date | null = null
 
@@ -35,6 +38,7 @@ export class UpdateState {
       latestVersion: observable,
       enableAutoUpdate: observable,
       checkingForUpdate: observable,
+      downloadingUpdate: observable,
       autoUpdateDownloaded: observable,
       lastCheck: observable,
 
@@ -42,7 +46,9 @@ export class UpdateState {
 
       toggleAutoUpdate: action,
       setCheckingForUpdate: action,
+      setDownloadingUpdate: action,
       autoUpdateHasBeenDownloaded: action,
+      autoUpdateFailed: action,
       checkedForUpdate: action,
     })
 
@@ -70,9 +76,20 @@ export class UpdateState {
     this.checkingForUpdate = checking
   }
 
+  setDownloadingUpdate(downloading: boolean): void {
+    this.downloadingUpdate = downloading
+  }
+
   autoUpdateHasBeenDownloaded(version: string | null): void {
+    this.downloadingUpdate = false
     this.autoUpdateDownloaded = true
     this.latestVersion = version
+  }
+
+  /** Allows the update to be checked for and downloaded again. */
+  autoUpdateFailed(): void {
+    this.downloadingUpdate = false
+    this.autoUpdateDownloaded = false
   }
 
   checkedForUpdate(latestVersion: string | null): void {
@@ -96,12 +113,37 @@ export function setupUpdates(window: BrowserWindow, appState: AppState): void {
 
   const updateState = appState.updates
 
-  autoUpdater.on('update-downloaded', (info: { version?: string }) => {
-    window.webContents.send(MessageToWebApp.UpdateAvailable, null)
-    updateState.autoUpdateHasBeenDownloaded(info.version || null)
+  const updateIsReadyToInstall = (version: string | null) => {
+    updateState.autoUpdateHasBeenDownloaded(version)
+    if (!window.isDestroyed()) {
+      window.webContents.send(MessageToWebApp.UpdateAvailable, null)
+    }
+  }
+
+  if (isMac()) {
+    /**
+     * On macOS, electron-updater emits 'update-downloaded' before handing the
+     * file over to Squirrel.Mac, which still has to unpack and verify it.
+     * Nothing can be installed until Squirrel.Mac emits its own event.
+     */
+    nativeAutoUpdater.on('update-downloaded', () => updateIsReadyToInstall(updateState.latestVersion))
+  } else {
+    autoUpdater.on('update-downloaded', (info: { version?: string }) => updateIsReadyToInstall(info.version || null))
+  }
+
+  /**
+   * Emitted on all platforms when quitting to install an update. On macOS,
+   * windows are closed before the app's 'before-quit' event, so the main window
+   * has to be told to actually close instead of hiding.
+   */
+  nativeAutoUpdater.on('before-quit-for-update', () => {
+    appState.willQuitApp = true
   })
 
-  autoUpdater.on('error', logError)
+  autoUpdater.on('error', (...error) => {
+    logError(...error)
+    updateState.autoUpdateFailed()
+  })
   autoUpdater.on(MessageToWebApp.UpdateAvailable, (info: { version?: string }) => {
     updateState.checkedForUpdate(info.version || null)
     if (updateState.enableAutoUpdate) {
@@ -109,6 +151,7 @@ export function setupUpdates(window: BrowserWindow, appState: AppState): void {
       autoUpdater.autoInstallOnAppQuit = canUpdate
       autoUpdater.autoDownload = canUpdate
     }
+    updateState.setDownloadingUpdate(autoUpdater.autoDownload)
   })
   autoUpdater.on('update-not-available', (info: { version?: string }) => {
     updateState.checkedForUpdate(info.version || null)
@@ -137,15 +180,6 @@ export function openChangelog(state: UpdateState): void {
   }
 }
 
-function quitAndInstall(window: BrowserWindow) {
-  setTimeout(() => {
-    // index.js prevents close event on some platforms
-    window.removeAllListeners('close')
-    window.close()
-    autoUpdater.quitAndInstall(false)
-  }, 0)
-}
-
 export async function showUpdateInstallationDialog(parentWindow: BrowserWindow, appState: AppState): Promise<void> {
   if (!appState.updates.latestVersion) {
     return
@@ -161,7 +195,19 @@ export async function showUpdateInstallationDialog(parentWindow: BrowserWindow, 
 
   const buttonIndex = result.response
   if (buttonIndex === 1) {
-    quitAndInstall(parentWindow)
+    autoUpdater.quitAndInstall(false)
+  }
+}
+
+function showUpdateProgressDialog(appState: AppState, state: UpdateState): void {
+  const window = appState.windowState?.window
+  if (state.autoUpdateDownloaded && window) {
+    void showUpdateInstallationDialog(window, appState)
+  } else if (state.latestVersion) {
+    void dialog.showMessageBox({
+      title: str().finishedChecking.title,
+      message: str().finishedChecking.updateAvailable(state.latestVersion),
+    })
   }
 }
 
@@ -170,11 +216,26 @@ export async function checkForUpdate(appState: AppState, state: UpdateState, use
     return
   }
 
+  /**
+   * Checking again would download or prepare the same update a second time,
+   * which breaks the one that is in progress or waiting to be installed.
+   */
+  if (state.downloadingUpdate || state.autoUpdateDownloaded) {
+    if (userTriggered) {
+      showUpdateProgressDialog(appState, state)
+    }
+    return
+  }
+
   if (state.enableAutoUpdate || userTriggered) {
     state.setCheckingForUpdate(true)
 
     try {
-      const result = userTriggered ? await autoUpdater.checkForUpdatesAndNotify() : await autoUpdater.checkForUpdates()
+      /**
+       * Not using checkForUpdatesAndNotify(), since on macOS it announces that
+       * the update is ready before it can be installed.
+       */
+      const result = await autoUpdater.checkForUpdates()
 
       if (!result) {
         return
