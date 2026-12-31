@@ -65,4 +65,42 @@ describe('buildPlainSearchHighlightHtml', () => {
 
     expect(html).toBe('hello <mark class="plain-search-highlight-active">hello</mark>')
   })
+
+  it('adds an extra newline when the text ends with one and there are matches', () => {
+    const html = buildPlainSearchHighlightHtml(
+      {
+        isOpen: true,
+        query: 'hello',
+        results: [{ id: '1', payload: { start: 0, end: 5 } }],
+        shouldHighlightAll: true,
+      },
+      () => 'hello\n',
+    )
+
+    expect(html).toBe('<mark class="plain-search-highlight">hello</mark>\n\n')
+  })
+
+  it('adds an extra newline when the text ends with one and there are no matches', () => {
+    const html = buildPlainSearchHighlightHtml(
+      {
+        isOpen: true,
+        query: 'x',
+        results: [],
+        shouldHighlightAll: true,
+      },
+      () => 'hello\n',
+    )
+
+    expect(html).toBe('hello\n\n')
+  })
+
+  it('does not add an extra newline when the text does not end with one', () => {
+    const state = { isOpen: true, query: 'hello', shouldHighlightAll: true }
+    const getText = () => 'hello\nworld'
+
+    expect(
+      buildPlainSearchHighlightHtml({ ...state, results: [{ id: '1', payload: { start: 0, end: 5 } }] }, getText),
+    ).toBe('<mark class="plain-search-highlight">hello</mark>\nworld')
+    expect(buildPlainSearchHighlightHtml({ ...state, results: [] }, getText)).toBe('hello\nworld')
+  })
 })

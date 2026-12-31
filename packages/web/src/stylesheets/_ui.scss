@@ -9,6 +9,8 @@
 
   .plain-editor-search-backdrop-scroll {
     overflow: hidden;
+    // Reserve the same space as the textarea's scrollbar so both layers wrap text identically.
+    scrollbar-gutter: stable;
   }
 
   .plain-editor-search-backdrop {

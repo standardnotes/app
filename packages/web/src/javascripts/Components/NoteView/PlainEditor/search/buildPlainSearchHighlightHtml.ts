@@ -12,6 +12,11 @@ function escapeHtml(text: string): string {
   return text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
 }
 
+/** A div doesn't render a line for a trailing newline, but a textarea does. An extra newline keeps their heights equal. */
+function getTrailingNewlineFiller(text: string): string {
+  return text.endsWith('\n') ? '\n' : ''
+}
+
 export function buildPlainSearchHighlightHtml(state: PlainSearchHighlightState, getText: () => string): string | null {
   if (!state.isOpen || !state.query) {
     return null
@@ -24,7 +29,7 @@ export function buildPlainSearchHighlightHtml(state: PlainSearchHighlightState, 
   const activeMatch = state.currentResult?.payload
 
   if (!matches.length) {
-    return escapeHtml(text)
+    return escapeHtml(text) + getTrailingNewlineFiller(text)
   }
 
   const sortedMatches = [...matches].sort((a, b) => a.start - b.start)
@@ -55,5 +60,5 @@ export function buildPlainSearchHighlightHtml(state: PlainSearchHighlightState, 
 
   html += escapeHtml(text.slice(lastEnd))
 
-  return html
+  return html + getTrailingNewlineFiller(text)
 }
