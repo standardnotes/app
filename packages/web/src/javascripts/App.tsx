@@ -40,6 +40,7 @@ import { WebApplication } from './Application/WebApplication'
 import { createRoot, Root } from 'react-dom/client'
 import { ElementIds } from './Constants/ElementIDs'
 import { setDefaultMonospaceFont } from './setDefaultMonospaceFont'
+import { preloadCachedThemes } from './Utils/PreloadCachedThemes'
 import { RouteParser, RouteType } from '@standardnotes/ui-services'
 import U2FAuthIframe from './Components/U2FAuthIframe/U2FAuthIframe'
 let keyCount = 0
@@ -113,6 +114,8 @@ const startApplication: StartApplication = async function startApplication(
 }
 
 if (IsWebPlatform) {
+  preloadCachedThemes()
+
   const ReactNativeWebViewInitializationTimeout = 0
 
   setTimeout(() => {
