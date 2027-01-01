@@ -29,6 +29,7 @@ module.exports = (env, argv) => {
         disableDotRule: true,
         rewrites: [
           { from: /^\/locales\//, to: (context) => context.parsedUrl.pathname },
+          { from: /^\/components\//, to: (context) => context.parsedUrl.pathname },
           { from: /./, to: '/index.html' },
         ],
       },

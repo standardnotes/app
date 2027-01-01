@@ -37,5 +37,6 @@ export interface ComponentViewerInterface {
   setHandlesScrollToEndShortcut(handles: () => boolean): void
   requestScrollToEnd(options: { moveCaret: boolean }): void
   postActiveThemes(): void
+  postLocale(locale: string): void
   handleMessage(message: ComponentMessage): void
 }

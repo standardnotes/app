@@ -6,6 +6,7 @@ export interface ComponentViewerRequiresComponentManagerProperties {
   runWithPermissionsUseCase: RunWithPermissionsUseCase
 
   urlsForActiveThemes: () => string[]
+  getLocale: () => string
 
   setComponentPreferences(
     component: UIFeature<IframeComponentFeatureDescription>,

@@ -23,6 +23,7 @@ import { c } from 'ttag'
 import { action, makeObservable, observable, runInAction } from 'mobx'
 import {
   ApplicationEvent,
+  ComponentManagerInterface,
   InternalEventBusInterface,
   InternalEventHandlerInterface,
   InternalEventInterface,
@@ -40,6 +41,7 @@ export class LocalizationController extends AbstractViewController implements In
     private readonly workspaceIdentifier: string,
     private readonly preferencesController: PreferencesController,
     private readonly routeService: RouteServiceInterface,
+    private readonly componentManager: ComponentManagerInterface,
     eventBus: InternalEventBusInterface,
   ) {
     super(eventBus)
@@ -175,6 +177,7 @@ export class LocalizationController extends AbstractViewController implements In
     })
 
     await localeService.loadAndActivateLocale(resolvedLocale)
+    this.componentManager.setLocale(resolvedLocale)
     return resolvedLocale
   }
 
@@ -260,6 +263,7 @@ export class LocalizationController extends AbstractViewController implements In
     }
 
     await this.syncDateFormatting(activeLocale)
+    this.componentManager.setLocale(localizationEnabled ? activeLocale : DEFAULT_LOCALE)
     localizationStore.setCurrentLocale(activeLocale)
     this.syncNativeShellLocalization(localizationEnabled, activeLocale)
     return false

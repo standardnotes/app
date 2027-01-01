@@ -30,6 +30,7 @@ export interface ComponentManagerInterface {
   ): ComponentViewerInterface
 
   setPermissionDialogUIHandler(handler: (dialog: PermissionDialog) => void): void
+  setLocale(locale: string): void
 
   findComponentWithPackageIdentifier(identifier: string): ComponentInterface | undefined
   editorForNote(note: SNNote): UIFeature<EditorFeatureDescription | IframeComponentFeatureDescription>

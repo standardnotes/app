@@ -11,6 +11,7 @@ export enum ComponentAction {
   DuplicateItem = 'duplicate-item',
   ComponentRegistered = 'component-registered',
   ActivateThemes = 'themes',
+  LocaleChanged = 'locale-changed',
   Reply = 'reply',
   ThemesActivated = 'themes-activated',
   KeyDown = 'key-down',
