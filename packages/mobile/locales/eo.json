@@ -1,0 +1,83 @@
+{
+  "headers": {
+    "plural-forms": "nplurals=2; plural=(n != 1);",
+    "language": "eo"
+  },
+  "contexts": {
+    "B8.MobileDesktopShared.Mobile.Database.Info": {
+      "The following items could not be loaded. This may happen if you are in low-memory conditions, or if the note is very large in size. We recommend breaking up large notes into smaller chunks using the desktop or web app.\n\nItems:\n${ items }": [
+        "La sekvaj eroj ne povis esti ŝargita. Tio eblas se vi havas maltro da memoro, aŭ se la noto estas tre granda. Ni rekomendas dividi grandajn notojn en pli malgrandajn partojn per la labortabla aŭ retumila apo.\n\nEroj:\n${ items }"
+      ]
+    },
+    "B8.MobileDesktopShared.Mobile.Database.Title": {
+      "Unable to load item(s)": [
+        "Ne eblis ŝargi erojn"
+      ]
+    },
+    "B8.MobileDesktopShared.Mobile.Device.Action": {
+      "Close": [
+        "Fermi"
+      ]
+    },
+    "B8.MobileDesktopShared.Mobile.Device.Confirmation": {
+      "Do you want to close the app?": [
+        "Ĉu vi volas fermi la apon?"
+      ]
+    },
+    "B8.MobileDesktopShared.Mobile.Device.Error": {
+      "Authentication failed. Tap to try again.": [
+        "Aŭtentigo malsukcesis. Tuŝetu por provi denove."
+      ],
+      "Authentication failed. Wait 30 seconds to try again.": [
+        "Aŭtentigo malsukcesis. Atendu 30 sekundojn antaŭ ol provi denove."
+      ],
+      "Unable to open URL ${ url }.": [
+        "Ne eblis malfermi retadreson ${ url }."
+      ]
+    },
+    "B8.MobileDesktopShared.Mobile.Device.Info": {
+      "Biometrics are required to access your notes.": [
+        "Biometrio postulata por atingi viajn notojn."
+      ],
+      "This is required to access your notes.": [
+        "Tiu ĉi estas postulata por atingi viajn notojn."
+      ]
+    },
+    "B8.MobileDesktopShared.Mobile.Device.Label": {
+      "Cancel": [
+        "Nuligi"
+      ]
+    },
+    "B8.MobileDesktopShared.Mobile.Device.Title": {
+      "Close app": [
+        "Fermi apon"
+      ],
+      "Unable to Open": [
+        "Ne eblis malfermi"
+      ],
+      "Unsuccessful": [
+        "Malsukcesis"
+      ]
+    },
+    "B8.MobileDesktopShared.Mobile.Notifications.Label": {
+      "File Upload/Download": [
+        "Dosieraj alŝutado kaj elŝutado"
+      ]
+    },
+    "B8.MobileDesktopShared.Mobile.WebView.Action": {
+      "Update": [
+        "Ĝisdatigi"
+      ]
+    },
+    "B8.MobileDesktopShared.Mobile.WebView.Info": {
+      "Please make sure your Android System Webview is updated to the latest version": [
+        "Bonvolu certigi ke via sistema retumilo-vido de Android estas ĝisdata al la plej nova versio"
+      ]
+    },
+    "B8.MobileDesktopShared.Mobile.WebView.Title": {
+      "Could not load app": [
+        "Ne eblis ŝargi apon"
+      ]
+    }
+  }
+}
